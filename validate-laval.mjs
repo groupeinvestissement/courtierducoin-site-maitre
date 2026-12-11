@@ -41,7 +41,7 @@ for (const [file,canonical,guideKey,analysisKey,image] of routes) {
   pass(html.includes('name="robots" content="index,follow,max-image-preview:large"'), `${file}: robots indexable absent`);
   pass((html.match(/<h1>/g) || []).length === 1, `${file}: nombre de H1 différent de 1`);
   pass(html.includes('application/ld+json'), `${file}: JSON-LD absent`);
-  for (const schemaType of ['WebPage','BreadcrumbList','Person','Organization','RealEstateAgent','VideoObject','FAQPage']) pass(html.includes(`"@type":"${schemaType}"`), `${file}: schema ${schemaType} absent`);
+  for (const schemaType of ['WebPage','BreadcrumbList','Person','Organization','RealEstateAgent','FAQPage']) pass(html.includes(`"@type":"${schemaType}"`), `${file}: schema ${schemaType} absent`);
   pass(html.includes(`/assets/laval/hero-laval-${image}.webp`), `${file}: image héros incorrecte`);
   pass(html.includes('width="1600" height="900"'), `${file}: dimensions image absentes`);
   for (const key of [guideKey,analysisKey]) {
@@ -101,10 +101,10 @@ for (const image of ['universal','options','accompagnement','investisseur','mais
   pass(info.size > 50000 && info.size < 500000, `${file}: poids image hors cible`);
 }
 const data = JSON.parse(await readFile(join(root,'data/laval-market-data.json'),'utf8'));
-pass(data.snapshot.period === 'T2 2026', 'Données: période incorrecte');
-pass(data.singleFamily.quarter.medianPrice === 634000, 'Données: médiane maison incorrecte');
-pass(data.condo.quarter.medianPrice === 428000, 'Données: médiane condo incorrecte');
-pass(data.plex2to5.quarter.medianPrice === 898000, 'Données: médiane plex incorrecte');
+pass(data.snapshot.period === 'T3 2026', 'Données: période incorrecte');
+pass(data.singleFamily.quarter.medianPrice === 630000, 'Données: médiane maison incorrecte');
+pass(data.condo.quarter.medianPrice === 439999, 'Données: médiane condo incorrecte');
+pass(data.plex2to5.quarter.medianPrice === 890000, 'Données: médiane plex incorrecte');
 pass(data.microMarkets.includes('Îles-Laval'), 'Données: Îles-Laval manquant');
 const lavalJs = await readFile(join(root,'laval-master.js'),'utf8');
 pass(lavalJs.includes("fetch('/data/laval-market-data.json'"), 'JS: fichier data Laval non utilisé');

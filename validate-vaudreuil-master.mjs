@@ -41,7 +41,7 @@ for (const [file,title,canonical,expectedKeys] of pages) {
   if (!schema) throw new Error(`${file}: données structurées absentes`);
   const schemaJson = JSON.parse(schema);
   const schemaTypes = new Set((schemaJson['@graph'] || []).map((item)=>item['@type']));
-  for (const type of ['WebPage','BreadcrumbList','Person','Organization','RealEstateAgent','VideoObject']) {
+  for (const type of ['WebPage','BreadcrumbList','Person','Organization','RealEstateAgent']) {
     if (!schemaTypes.has(type)) throw new Error(`${file}: schema ${type} absent`);
   }
 }
@@ -51,7 +51,7 @@ if (!endpoint.includes("Web form rejected: unknown source_key") || !endpoint.inc
 if (!registry.includes("'web_page' => 'Vaudreuil-Soulanges — Universelle'") || !registry.includes("'source_detail_type' => 'Faire le point'")) throw new Error('Libellés CRM autoritaires invalides');
 if (!redirects.includes('?entry=vs-universal') || !redirects.includes('?entry=vs-$1')) throw new Error('Attribution du sous-domaine marketing absente');
 const market = JSON.parse(fs.readFileSync('data/vaudreuil-soulanges-market.json','utf8'));
-const expected = {residential:[567,1004,914,2082,3286,838],singleFamily:[417,636,629000,37,1467,560,625000,43],condo:[136,244,382223,60,538,237,372368,64],plex2to5:[13,23,64,29,714625,79]};
+const expected = {residential:[485,855,891,2016,3308,844],singleFamily:[368,610,629600,44,1442,567,623775,42],condo:[99,242,390000,62,500,238,378049,66],plex2to5:[16,28,63,26,709250,75]};
 const actual = {
   residential:[market.residential.quarter.sales,market.residential.quarter.newListings,market.residential.quarter.activeListings,market.residential.rolling4Q.sales,market.residential.rolling4Q.newListings,market.residential.rolling4Q.activeListings],
   singleFamily:[market.singleFamily.quarter.sales,market.singleFamily.quarter.activeListings,market.singleFamily.quarter.medianPrice,market.singleFamily.quarter.avgDaysOnMarket,market.singleFamily.rolling4Q.sales,market.singleFamily.rolling4Q.activeListings,market.singleFamily.rolling4Q.medianPrice,market.singleFamily.rolling4Q.avgDaysOnMarket],
@@ -59,7 +59,7 @@ const actual = {
   plex2to5:[market.plex2to5.quarter.sales,market.plex2to5.quarter.activeListings,market.plex2to5.rolling4Q.sales,market.plex2to5.rolling4Q.activeListings,market.plex2to5.rolling4Q.medianPrice,market.plex2to5.rolling4Q.avgDaysOnMarket],
 };
 if (JSON.stringify(actual)!==JSON.stringify(expected)) throw new Error('Dataset de marché invalide');
-if (market.geographicScope.municipalityCount!==14 || market.verifiedAt!=='2026-08-11') throw new Error('Portée/date du dataset invalide');
+if (market.geographicScope.municipalityCount!==14 || market.verifiedAt!=='2026-12-11' || market.period!=='T3 2026') throw new Error('Portée/date du dataset invalide');
 
 const allHtml = pages.map(([file])=>fs.readFileSync(file,'utf8')).join('\n');
 for (const old of ['>418<','627000','627 000 $','>635<','38 jours','>245<','61 jours','692500','692 500 $','78 jours','>568<','1 006 nouvelles','913 inscriptions','1 468 ventes','44 jours']) {

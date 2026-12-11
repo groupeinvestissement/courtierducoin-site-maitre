@@ -6,58 +6,257 @@
     "marketingHost": "ndg.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-12",
+    "accessedAt": "2026-12-11",
     "geography": "Montréal (Côte-des-Neiges/Notre-Dame-de-Grâce), publiée par Centris",
-    "granularityNote": "La statistique publique regroupe Côte-des-Neiges et Notre-Dame-de-Grâce. Elle ne permet pas d'isoler NDG et ne comprend pas Montréal-Ouest. Les données de Montréal-Ouest ne sont pas fusionnées, car plusieurs résultats y sont masqués lorsque le nombre de transactions est insuffisant."
+    "granularityNote": "Les statistiques principales couvrent Côte-des-Neiges/Notre-Dame-de-Grâce. Montréal-Ouest est présenté séparément dans ce fichier; aucune moyenne ni médiane combinée n'est calculée."
   },
   "residential": {
-    "quarter": {"sales": 262, "newListings": 537, "activeListings": 617, "volumeThousands": 237615},
-    "rolling4Q": {"sales": 851, "newListings": 1782, "activeListings": 528, "volumeThousands": 757942}
+    "quarter": {
+      "sales": 181,
+      "salesVariation": "-5 %",
+      "newListings": 463,
+      "newListingsVariation": "7 %",
+      "activeListings": 592,
+      "activeListingsVariation": "22 %",
+      "volumeThousands": 161845,
+      "volumeVariation": "-3 %"
+    },
+    "rolling4Q": {
+      "sales": 841,
+      "salesVariation": "-6 %",
+      "newListings": 1811,
+      "newListingsVariation": "9 %",
+      "activeListings": 552,
+      "activeListingsVariation": "21 %",
+      "volumeThousands": 752256,
+      "volumeVariation": "-1 %"
+    }
   },
   "singleFamily": {
-    "quarter": {"sales": 67, "activeListings": 108, "medianPrice": 1275000, "avgDaysOnMarket": 35},
-    "rolling4Q": {"sales": 213, "activeListings": 90, "medianPrice": 1247000, "avgDaysOnMarket": 48}
+    "quarter": {
+      "sales": 42,
+      "salesVariation": "-19 %",
+      "activeListings": 109,
+      "activeListingsVariation": "25 %",
+      "medianPrice": 1289500,
+      "medianPriceVariation": "10 %",
+      "avgDaysOnMarket": 50,
+      "avgDaysOnMarketVariation": -4
+    },
+    "rolling4Q": {
+      "sales": 203,
+      "salesVariation": "0 %",
+      "activeListings": 95,
+      "activeListingsVariation": "17 %",
+      "medianPrice": 1278875,
+      "medianPriceVariation": "6 %",
+      "avgDaysOnMarket": 47,
+      "avgDaysOnMarketVariation": -10
+    }
   },
   "condo": {
-    "quarter": {"sales": 153, "activeListings": 393, "medianPrice": 540000, "avgDaysOnMarket": 47},
-    "rolling4Q": {"sales": 460, "activeListings": 328, "medianPrice": 538625, "avgDaysOnMarket": 58}
+    "quarter": {
+      "sales": 99,
+      "salesVariation": "4 %",
+      "activeListings": 369,
+      "activeListingsVariation": "27 %",
+      "medianPrice": 562000,
+      "medianPriceVariation": "6 %",
+      "avgDaysOnMarket": 71,
+      "avgDaysOnMarketVariation": 13
+    },
+    "rolling4Q": {
+      "sales": 464,
+      "salesVariation": "-13 %",
+      "activeListings": 345,
+      "activeListingsVariation": "28 %",
+      "medianPrice": 546875,
+      "medianPriceVariation": "-1 %",
+      "avgDaysOnMarket": 61,
+      "avgDaysOnMarketVariation": 2
+    }
   },
   "plex2to5": {
-    "quarter": {"sales": 42, "activeListings": 116, "medianPrice": 979444, "avgDaysOnMarket": 55},
-    "rolling4Q": {"sales": 178, "activeListings": 109, "medianPrice": 936611, "avgDaysOnMarket": 66}
+    "quarter": {
+      "sales": 40,
+      "salesVariation": "-9 %",
+      "activeListings": 114,
+      "activeListingsVariation": "8 %",
+      "medianPrice": 944500,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 60,
+      "avgDaysOnMarketVariation": 12
+    },
+    "rolling4Q": {
+      "sales": 174,
+      "salesVariation": "9 %",
+      "activeListings": 111,
+      "activeListingsVariation": "7 %",
+      "medianPrice": 943486,
+      "medianPriceVariation": "-2 %",
+      "avgDaysOnMarket": 69,
+      "avgDaysOnMarketVariation": 4
+    }
   },
-  "microMarkets": ["Notre-Dame-de-Grâce", "Village Monkland", "Loyola", "Benny Farm", "Westhaven", "Montréal-Ouest"],
+  "microMarkets": [
+    "Notre-Dame-de-Grâce",
+    "Village Monkland",
+    "Loyola",
+    "Benny Farm",
+    "Westhaven",
+    "Montréal-Ouest"
+  ],
   "localContext": {
     "propertyDiversityNote": "NDG réunit des rues de duplex et triplex en brique, des maisons avec grandes galeries, des secteurs familiaux établis et des copropriétés intégrées au tissu urbain. Montréal-Ouest ajoute un milieu de banlieue-jardin aux rues arborées et aux maisons unifamiliales. Les comparables doivent respecter la municipalité, le micro-marché et la typologie."
   },
   "sources": [
     {
-      "id": "centris-cdn-ndg-t2-2026",
+      "id": "centris-montreal-ouest-t3-2026",
+      "publisher": "Centris",
+      "title": "Montréal-Ouest — statistiques immobilières",
+      "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ouest",
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "montrealWest",
+        "scopeDisclosure"
+      ]
+    },
+    {
+      "id": "centris-cdn-ndg-t3-2026",
       "publisher": "Centris",
       "title": "Montréal (Côte-des-Neiges/Notre-Dame-de-Grâce) — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-cote-des-neiges-notre-dame-de-grace",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-12",
-      "supports": ["residential", "singleFamily", "condo", "plex2to5"]
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
     },
     {
       "id": "montreal-cdn-ndg-profile",
       "publisher": "Ville de Montréal",
       "title": "Côte-des-Neiges–Notre-Dame-de-Grâce",
       "url": "https://montreal.ca/apropos/cote-des-neiges-notre-dame-de-grace",
-      "accessedAt": "2026-08-12",
-      "supports": ["microMarkets", "visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "microMarkets",
+        "visualDirection",
+        "localContext"
+      ]
     },
     {
       "id": "montreal-west-profile",
       "publisher": "Ville de Montréal-Ouest",
       "title": "Profil et histoire de Montréal-Ouest",
       "url": "https://montreal-ouest.ca/fr/notre-ville/profil-et-histoire/",
-      "accessedAt": "2026-08-12",
-      "supports": ["microMarkets", "visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "microMarkets",
+        "visualDirection",
+        "localContext"
+      ]
     }
   ],
-  "rules": {"missingValue": null, "noCombinedMedian": true, "notAnAutomatedValuation": true, "visibleStatisticsMustResolveFromThisFile": true}
+  "rules": {
+    "missingValue": null,
+    "noCombinedMedian": true,
+    "notAnAutomatedValuation": true,
+    "visibleStatisticsMustResolveFromThisFile": true
+  },
+  "montrealWest": {
+    "residential": {
+      "quarter": {
+        "sales": 9,
+        "salesVariation": null,
+        "newListings": 19,
+        "newListingsVariation": null,
+        "activeListings": 34,
+        "activeListingsVariation": "17 %",
+        "volumeThousands": null,
+        "volumeVariation": null
+      },
+      "rolling4Q": {
+        "sales": 44,
+        "salesVariation": "-6 %",
+        "newListings": 81,
+        "newListingsVariation": "-3 %",
+        "activeListings": 27,
+        "activeListingsVariation": null,
+        "volumeThousands": 50399,
+        "volumeVariation": "-9 %"
+      }
+    },
+    "singleFamily": {
+      "quarter": {
+        "sales": 8,
+        "salesVariation": null,
+        "activeListings": 18,
+        "activeListingsVariation": null,
+        "medianPrice": null,
+        "medianPriceVariation": null,
+        "avgDaysOnMarket": null,
+        "avgDaysOnMarketVariation": null
+      },
+      "rolling4Q": {
+        "sales": 37,
+        "salesVariation": "-7 %",
+        "activeListings": 14,
+        "activeListingsVariation": null,
+        "medianPrice": 1215625,
+        "medianPriceVariation": "5 %",
+        "avgDaysOnMarket": 65,
+        "avgDaysOnMarketVariation": -8
+      }
+    },
+    "condo": {
+      "quarter": {
+        "sales": 1,
+        "salesVariation": null,
+        "activeListings": 10,
+        "activeListingsVariation": null,
+        "medianPrice": null,
+        "medianPriceVariation": null,
+        "avgDaysOnMarket": null,
+        "avgDaysOnMarketVariation": null
+      },
+      "rolling4Q": {
+        "sales": 5,
+        "salesVariation": null,
+        "activeListings": 8,
+        "activeListingsVariation": null,
+        "medianPrice": null,
+        "medianPriceVariation": null,
+        "avgDaysOnMarket": null,
+        "avgDaysOnMarketVariation": null
+      }
+    },
+    "plex2to5": {
+      "quarter": {
+        "sales": 0,
+        "salesVariation": null,
+        "activeListings": 5,
+        "activeListingsVariation": null,
+        "medianPrice": null,
+        "medianPriceVariation": null,
+        "avgDaysOnMarket": null,
+        "avgDaysOnMarketVariation": null
+      },
+      "rolling4Q": {
+        "sales": 2,
+        "salesVariation": null,
+        "activeListings": 3,
+        "activeListingsVariation": null,
+        "medianPrice": null,
+        "medianPriceVariation": null,
+        "avgDaysOnMarket": null,
+        "avgDaysOnMarketVariation": null
+      }
+    }
+  }
 }

@@ -6,68 +6,438 @@
     "marketingHost": "outremont-westmount-vmr.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-12",
+    "accessedAt": "2026-12-11",
     "geography": "Montréal (Outremont), publiée par Centris",
     "granularityNote": "Outremont sert de repère statistique vérifiable. Westmount et Mont-Royal possèdent leurs propres profils Centris et ne sont ni additionnés ni moyennés avec Outremont."
   },
   "residential": {
-    "quarter": {"sales": 67, "newListings": 125, "activeListings": 162, "volumeThousands": 91956},
-    "rolling4Q": {"sales": 239, "newListings": 444, "activeListings": 153, "volumeThousands": 336015}
+    "quarter": {
+      "sales": 36,
+      "salesVariation": "-14 %",
+      "newListings": 96,
+      "newListingsVariation": "-1 %",
+      "activeListings": 156,
+      "activeListingsVariation": "5 %",
+      "volumeThousands": 53721,
+      "volumeVariation": "-9 %"
+    },
+    "rolling4Q": {
+      "sales": 233,
+      "salesVariation": "8 %",
+      "newListings": 443,
+      "newListingsVariation": "16 %",
+      "activeListings": 155,
+      "activeListingsVariation": "5 %",
+      "volumeThousands": 330666,
+      "volumeVariation": "9 %"
+    }
   },
   "singleFamily": {
-    "quarter": {"sales": 21, "activeListings": 32, "medianPrice": null, "avgDaysOnMarket": null},
-    "rolling4Q": {"sales": 72, "activeListings": 31, "medianPrice": 2201700, "avgDaysOnMarket": 67}
+    "quarter": {
+      "sales": 9,
+      "salesVariation": null,
+      "activeListings": 24,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 67,
+      "salesVariation": "-6 %",
+      "activeListings": 29,
+      "activeListingsVariation": null,
+      "medianPrice": 2299200,
+      "medianPriceVariation": "6 %",
+      "avgDaysOnMarket": 78,
+      "avgDaysOnMarketVariation": 10
+    }
   },
   "condo": {
-    "quarter": {"sales": 43, "activeListings": 115, "medianPrice": 770000, "avgDaysOnMarket": 58},
-    "rolling4Q": {"sales": 157, "activeListings": 107, "medianPrice": 787500, "avgDaysOnMarket": 58}
+    "quarter": {
+      "sales": 23,
+      "salesVariation": null,
+      "activeListings": 119,
+      "activeListingsVariation": "16 %",
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 154,
+      "salesVariation": "14 %",
+      "activeListings": 111,
+      "activeListingsVariation": "12 %",
+      "medianPrice": 776875,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 57,
+      "avgDaysOnMarketVariation": -6
+    }
   },
   "plex2to5": {
-    "quarter": {"sales": 3, "activeListings": 14, "medianPrice": null, "avgDaysOnMarket": null},
-    "rolling4Q": {"sales": 10, "activeListings": 14, "medianPrice": null, "avgDaysOnMarket": null}
+    "quarter": {
+      "sales": 4,
+      "salesVariation": null,
+      "activeListings": 13,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 12,
+      "salesVariation": null,
+      "activeListings": 14,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    }
   },
-  "microMarkets": ["Outremont", "Haut-Outremont", "Westmount", "Westmount-Adjacente", "Mont-Royal", "Secteur Beaumont"],
+  "microMarkets": [
+    "Outremont",
+    "Haut-Outremont",
+    "Westmount",
+    "Westmount-Adjacente",
+    "Mont-Royal",
+    "Secteur Beaumont"
+  ],
   "localContext": {
     "propertyDiversityNote": "Outremont, Westmount et Mont-Royal réunissent des maisons patrimoniales, des résidences détachées, des copropriétés et quelques petits immeubles à revenus. La municipalité, la rue, le patrimoine, la topographie, l’état et la typologie doivent rester séparés dans l’analyse."
   },
   "sources": [
     {
-      "id": "centris-outremont-t2-2026",
+      "id": "centris-outremont-t3-2026",
       "publisher": "Centris",
       "title": "Montréal (Outremont) — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-outremont",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-12",
-      "supports": ["residential", "singleFamily", "condo", "plex2to5"]
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
     },
     {
-      "id": "centris-westmount-t2-2026",
+      "id": "centris-westmount-t3-2026",
       "publisher": "Centris",
       "title": "Westmount — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/westmount",
-      "period": "T2 2026",
-      "accessedAt": "2026-08-12",
-      "supports": ["scopeDisclosure", "localContext"]
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "scopeDisclosure",
+        "localContext"
+      ]
     },
     {
-      "id": "centris-mont-royal-t2-2026",
+      "id": "centris-mont-royal-t3-2026",
       "publisher": "Centris",
       "title": "Mont-Royal — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/mont-royal",
-      "period": "T2 2026",
-      "accessedAt": "2026-08-12",
-      "supports": ["scopeDisclosure", "localContext"]
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "scopeDisclosure",
+        "localContext"
+      ]
     },
     {
       "id": "montreal-outremont-profile",
       "publisher": "Ville de Montréal",
       "title": "Outremont",
       "url": "https://montreal.ca/apropos/outremont",
-      "accessedAt": "2026-08-12",
-      "supports": ["visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "visualDirection",
+        "localContext"
+      ]
     }
   ],
-  "rules": {"missingValue": null, "noCombinedMedian": true, "notAnAutomatedValuation": true, "visibleStatisticsMustResolveFromThisFile": true}
+  "rules": {
+    "missingValue": null,
+    "noCombinedMedian": true,
+    "notAnAutomatedValuation": true,
+    "visibleStatisticsMustResolveFromThisFile": true
+  },
+  "references": {
+    "outremont": {
+      "residential": {
+        "quarter": {
+          "sales": 36,
+          "salesVariation": "-14 %",
+          "newListings": 96,
+          "newListingsVariation": "-1 %",
+          "activeListings": 156,
+          "activeListingsVariation": "5 %",
+          "volumeThousands": 53721,
+          "volumeVariation": "-9 %"
+        },
+        "rolling4Q": {
+          "sales": 233,
+          "salesVariation": "8 %",
+          "newListings": 443,
+          "newListingsVariation": "16 %",
+          "activeListings": 155,
+          "activeListingsVariation": "5 %",
+          "volumeThousands": 330666,
+          "volumeVariation": "9 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 9,
+          "salesVariation": null,
+          "activeListings": 24,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 67,
+          "salesVariation": "-6 %",
+          "activeListings": 29,
+          "activeListingsVariation": null,
+          "medianPrice": 2299200,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 78,
+          "avgDaysOnMarketVariation": 10
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 23,
+          "salesVariation": null,
+          "activeListings": 119,
+          "activeListingsVariation": "16 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 154,
+          "salesVariation": "14 %",
+          "activeListings": 111,
+          "activeListingsVariation": "12 %",
+          "medianPrice": 776875,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 57,
+          "avgDaysOnMarketVariation": -6
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 4,
+          "salesVariation": null,
+          "activeListings": 13,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 12,
+          "salesVariation": null,
+          "activeListings": 14,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    "westmount": {
+      "residential": {
+        "quarter": {
+          "sales": 56,
+          "salesVariation": "9 %",
+          "newListings": 98,
+          "newListingsVariation": "-22 %",
+          "activeListings": 223,
+          "activeListingsVariation": "-6 %",
+          "volumeThousands": 134043,
+          "volumeVariation": "19 %"
+        },
+        "rolling4Q": {
+          "sales": 245,
+          "salesVariation": "0 %",
+          "newListings": 469,
+          "newListingsVariation": "-2 %",
+          "activeListings": 217,
+          "activeListingsVariation": "0 %",
+          "volumeThousands": 564160,
+          "volumeVariation": "4 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 41,
+          "salesVariation": "7 %",
+          "activeListings": 136,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 2525000,
+          "medianPriceVariation": "24 %",
+          "avgDaysOnMarket": 102,
+          "avgDaysOnMarketVariation": 6
+        },
+        "rolling4Q": {
+          "sales": 169,
+          "salesVariation": "1 %",
+          "activeListings": 130,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 2257500,
+          "medianPriceVariation": "7 %",
+          "avgDaysOnMarket": 97,
+          "avgDaysOnMarketVariation": -1
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 14,
+          "salesVariation": null,
+          "activeListings": 71,
+          "activeListingsVariation": "-20 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 68,
+          "salesVariation": "-6 %",
+          "activeListings": 76,
+          "activeListingsVariation": "-6 %",
+          "medianPrice": 950481,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 121,
+          "avgDaysOnMarketVariation": 49
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 1,
+          "salesVariation": null,
+          "activeListings": 15,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 8,
+          "salesVariation": null,
+          "activeListings": 9,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    "montRoyal": {
+      "residential": {
+        "quarter": {
+          "sales": 41,
+          "salesVariation": "-16 %",
+          "newListings": 112,
+          "newListingsVariation": "-12 %",
+          "activeListings": 163,
+          "activeListingsVariation": "-10 %",
+          "volumeThousands": 60876,
+          "volumeVariation": "-20 %"
+        },
+        "rolling4Q": {
+          "sales": 192,
+          "salesVariation": "-4 %",
+          "newListings": 446,
+          "newListingsVariation": "-1 %",
+          "activeListings": 167,
+          "activeListingsVariation": "3 %",
+          "volumeThousands": 280769,
+          "volumeVariation": "-6 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 26,
+          "salesVariation": null,
+          "activeListings": 70,
+          "activeListingsVariation": "-30 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 127,
+          "salesVariation": "0 %",
+          "activeListings": 79,
+          "activeListingsVariation": "-9 %",
+          "medianPrice": 1668250,
+          "medianPriceVariation": "-4 %",
+          "avgDaysOnMarket": 82,
+          "avgDaysOnMarketVariation": 11
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 13,
+          "salesVariation": null,
+          "activeListings": 86,
+          "activeListingsVariation": "14 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 58,
+          "salesVariation": "-14 %",
+          "activeListings": 80,
+          "activeListingsVariation": "17 %",
+          "medianPrice": 618000,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 82,
+          "avgDaysOnMarketVariation": -11
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 2,
+          "salesVariation": null,
+          "activeListings": 7,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 7,
+          "salesVariation": null,
+          "activeListings": 6,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    }
+  }
 }

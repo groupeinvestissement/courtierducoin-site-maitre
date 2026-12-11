@@ -1,0 +1,1073 @@
+{
+  "generatedAt": "2026-12-11T17:20:58.287Z",
+  "period": "T3 2026",
+  "rows": [
+    {
+      "sector": "Ahuntsic-Cartierville",
+      "source": "ahuntsic-cartierville-market-data.json",
+      "totalSales": 185,
+      "singleFamily": {
+        "sales": 44,
+        "activeListings": 102,
+        "medianPrice": 917500,
+        "avgDaysOnMarket": 31
+      },
+      "condo": {
+        "sales": 70,
+        "activeListings": 229,
+        "medianPrice": 420000,
+        "avgDaysOnMarket": 52
+      },
+      "plex2to5": {
+        "sales": 71,
+        "activeListings": 137,
+        "medianPrice": 935000,
+        "avgDaysOnMarket": 42
+      }
+    },
+    {
+      "sector": "Anjou",
+      "source": "anjou-saint-leonard-market-data.json",
+      "totalSales": 59,
+      "singleFamily": {
+        "sales": 15,
+        "activeListings": 13,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 25,
+        "activeListings": 66,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "plex2to5": {
+        "sales": 19,
+        "activeListings": 28,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Saint-Léonard",
+      "source": "anjou-saint-leonard-market-data.json",
+      "totalSales": 59,
+      "singleFamily": {
+        "sales": 18,
+        "activeListings": 24,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 15,
+        "activeListings": 83,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "plex2to5": {
+        "sales": 26,
+        "activeListings": 56,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "CDN/NDG — contexte",
+      "source": "cdn-cote-saint-luc-market-data.json",
+      "totalSales": 181,
+      "singleFamily": {
+        "sales": 42,
+        "activeListings": 109,
+        "medianPrice": 1289500,
+        "avgDaysOnMarket": 50
+      },
+      "condo": {
+        "sales": 99,
+        "activeListings": 369,
+        "medianPrice": 562000,
+        "avgDaysOnMarket": 71
+      },
+      "plex2to5": {
+        "sales": 40,
+        "activeListings": 114,
+        "medianPrice": 944500,
+        "avgDaysOnMarket": 60
+      }
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "source": "cdn-cote-saint-luc-market-data.json",
+      "totalSales": 53,
+      "singleFamily": {
+        "sales": 25,
+        "activeListings": 63,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 28,
+        "activeListings": 108,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "plex2to5": {
+        "sales": 0,
+        "activeListings": 5,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "ile-des-soeurs",
+      "source": "ile-des-soeurs-market-data.json",
+      "totalSales": 166,
+      "singleFamily": {
+        "sales": 22,
+        "activeListings": 35,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 123,
+        "activeListings": 365,
+        "medianPrice": 617000,
+        "avgDaysOnMarket": 61
+      },
+      "plex2to5": {
+        "sales": 21,
+        "activeListings": 54,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Lachine",
+      "source": "lachine-lasalle-market-data.json",
+      "totalSales": 80,
+      "singleFamily": {
+        "sales": 19,
+        "activeListings": 56,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 39,
+        "activeListings": 106,
+        "medianPrice": 375000,
+        "avgDaysOnMarket": 65
+      },
+      "plex2to5": {
+        "sales": 22,
+        "activeListings": 54,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "LaSalle",
+      "source": "lachine-lasalle-market-data.json",
+      "totalSales": 127,
+      "singleFamily": {
+        "sales": 22,
+        "activeListings": 54,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 60,
+        "activeListings": 199,
+        "medianPrice": 449500,
+        "avgDaysOnMarket": 93
+      },
+      "plex2to5": {
+        "sales": 45,
+        "activeListings": 76,
+        "medianPrice": 880000,
+        "avgDaysOnMarket": 35
+      }
+    },
+    {
+      "sector": "Laval",
+      "source": "laval-market-data.json",
+      "totalSales": 848,
+      "singleFamily": {
+        "sales": 547,
+        "activeListings": 792,
+        "medianPrice": 630000,
+        "avgDaysOnMarket": 36
+      },
+      "condo": {
+        "sales": 236,
+        "activeListings": 623,
+        "medianPrice": 439999,
+        "avgDaysOnMarket": 57
+      },
+      "plex2to5": {
+        "sales": 65,
+        "activeListings": 127,
+        "medianPrice": 890000,
+        "avgDaysOnMarket": 58
+      }
+    },
+    {
+      "sector": "Le Plateau-Mont-Royal",
+      "source": "le-plateau-mont-royal-market-data.json",
+      "totalSales": 197,
+      "singleFamily": {
+        "sales": 16,
+        "activeListings": 35,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 150,
+        "activeListings": 364,
+        "medianPrice": 575000,
+        "avgDaysOnMarket": 48
+      },
+      "plex2to5": {
+        "sales": 31,
+        "activeListings": 164,
+        "medianPrice": 1200000,
+        "avgDaysOnMarket": 76
+      }
+    },
+    {
+      "sector": "Le Sud-Ouest",
+      "source": "le-sud-ouest-market-data.json",
+      "totalSales": 268,
+      "singleFamily": {
+        "sales": 15,
+        "activeListings": 36,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 206,
+        "activeListings": 733,
+        "medianPrice": 512500,
+        "avgDaysOnMarket": 69
+      },
+      "plex2to5": {
+        "sales": 47,
+        "activeListings": 124,
+        "medianPrice": 860000,
+        "avgDaysOnMarket": 49
+      }
+    },
+    {
+      "sector": "Longueuil",
+      "source": "longueuil-market-data.json",
+      "totalSales": 283,
+      "singleFamily": {
+        "sales": 116,
+        "activeListings": 132,
+        "medianPrice": 625000,
+        "avgDaysOnMarket": 35
+      },
+      "condo": {
+        "sales": 116,
+        "activeListings": 221,
+        "medianPrice": 398500,
+        "avgDaysOnMarket": 47
+      },
+      "plex2to5": {
+        "sales": 51,
+        "activeListings": 99,
+        "medianPrice": 840000,
+        "avgDaysOnMarket": 58
+      }
+    },
+    {
+      "sector": "Mercier–Hochelaga-Maisonneuve",
+      "source": "mercier-hochelaga-maisonneuve-market-data.json",
+      "totalSales": 205,
+      "singleFamily": {
+        "sales": 25,
+        "activeListings": 53,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 103,
+        "activeListings": 297,
+        "medianPrice": 415000,
+        "avgDaysOnMarket": 43
+      },
+      "plex2to5": {
+        "sales": 77,
+        "activeListings": 194,
+        "medianPrice": 800000,
+        "avgDaysOnMarket": 65
+      }
+    },
+    {
+      "sector": "NDG–Montréal-Ouest",
+      "source": "ndg-montreal-ouest-market-data.json",
+      "totalSales": 181,
+      "singleFamily": {
+        "sales": 42,
+        "activeListings": 109,
+        "medianPrice": 1289500,
+        "avgDaysOnMarket": 50
+      },
+      "condo": {
+        "sales": 99,
+        "activeListings": 369,
+        "medianPrice": 562000,
+        "avgDaysOnMarket": 71
+      },
+      "plex2to5": {
+        "sales": 40,
+        "activeListings": 114,
+        "medianPrice": 944500,
+        "avgDaysOnMarket": 60
+      }
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord (Pierrefonds-Roxboro)",
+      "source": "ouest-de-lile-market-data.json",
+      "totalSales": 127,
+      "singleFamily": {
+        "sales": 95,
+        "activeListings": 170,
+        "medianPrice": 635000,
+        "avgDaysOnMarket": 33
+      },
+      "condo": {
+        "sales": 28,
+        "activeListings": 79,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "plex2to5": {
+        "sales": 4,
+        "activeListings": 9,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Ouest-de-l’Île — Sud (Pointe-Claire)",
+      "source": "ouest-de-lile-market-data.json",
+      "totalSales": 95,
+      "singleFamily": {
+        "sales": 64,
+        "activeListings": 84,
+        "medianPrice": 759500,
+        "avgDaysOnMarket": 29
+      },
+      "condo": {
+        "sales": 31,
+        "activeListings": 100,
+        "medianPrice": 582500,
+        "avgDaysOnMarket": 78
+      },
+      "plex2to5": {
+        "sales": 0,
+        "activeListings": 1,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord",
+      "source": "ouest-de-lile-nord-market-data.json",
+      "totalSales": 127,
+      "singleFamily": {
+        "sales": 95,
+        "activeListings": 170,
+        "medianPrice": 635000,
+        "avgDaysOnMarket": 33
+      },
+      "condo": {
+        "sales": 28,
+        "activeListings": 79,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "plex2to5": {
+        "sales": 4,
+        "activeListings": 9,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Ouest-de-l’Île — Sud",
+      "source": "ouest-de-lile-sud-market-data.json",
+      "totalSales": 95,
+      "singleFamily": {
+        "sales": 64,
+        "activeListings": 84,
+        "medianPrice": 759500,
+        "avgDaysOnMarket": 29
+      },
+      "condo": {
+        "sales": 31,
+        "activeListings": 100,
+        "medianPrice": 582500,
+        "avgDaysOnMarket": 78
+      },
+      "plex2to5": {
+        "sales": 0,
+        "activeListings": 1,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "source": "outremont-westmount-vmr-market-data.json",
+      "totalSales": 36,
+      "singleFamily": {
+        "sales": 9,
+        "activeListings": 24,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 23,
+        "activeListings": 119,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "plex2to5": {
+        "sales": 4,
+        "activeListings": 13,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Repentigny",
+      "source": "repentigny-market-data.json",
+      "totalSales": 174,
+      "singleFamily": {
+        "sales": 122,
+        "activeListings": 134,
+        "medianPrice": 598000,
+        "avgDaysOnMarket": 34
+      },
+      "condo": {
+        "sales": 49,
+        "activeListings": 82,
+        "medianPrice": 320000,
+        "avgDaysOnMarket": 59
+      },
+      "plex2to5": {
+        "sales": 3,
+        "activeListings": 11,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Rosemont–La Petite-Patrie",
+      "source": "rosemont-la-petite-patrie-market-data.json",
+      "totalSales": 209,
+      "singleFamily": {
+        "sales": 19,
+        "activeListings": 40,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 125,
+        "activeListings": 240,
+        "medianPrice": 563200,
+        "avgDaysOnMarket": 40
+      },
+      "plex2to5": {
+        "sales": 65,
+        "activeListings": 140,
+        "medianPrice": 950000,
+        "avgDaysOnMarket": 39
+      }
+    },
+    {
+      "sector": "Saint-Laurent",
+      "source": "saint-laurent-market-data.json",
+      "totalSales": 177,
+      "singleFamily": {
+        "sales": 61,
+        "activeListings": 135,
+        "medianPrice": 880000,
+        "avgDaysOnMarket": 40
+      },
+      "condo": {
+        "sales": 100,
+        "activeListings": 351,
+        "medianPrice": 463500,
+        "avgDaysOnMarket": 75
+      },
+      "plex2to5": {
+        "sales": 16,
+        "activeListings": 51,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "vaudreuil-soulanges",
+      "source": "vaudreuil-soulanges-market.json",
+      "totalSales": 485,
+      "singleFamily": {
+        "sales": 368,
+        "activeListings": 610,
+        "medianPrice": 629600,
+        "avgDaysOnMarket": 44
+      },
+      "condo": {
+        "sales": 99,
+        "activeListings": 242,
+        "medianPrice": 390000,
+        "avgDaysOnMarket": 62
+      },
+      "plex2to5": {
+        "sales": 16,
+        "activeListings": 28,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Verdun / L’Île-des-Sœurs",
+      "source": "verdun-ile-des-soeurs-market-data.json",
+      "totalSales": 166,
+      "singleFamily": {
+        "sales": 22,
+        "activeListings": 35,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 123,
+        "activeListings": 365,
+        "medianPrice": 617000,
+        "avgDaysOnMarket": 61
+      },
+      "plex2to5": {
+        "sales": 21,
+        "activeListings": 54,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Verdun",
+      "source": "verdun-market-data.json",
+      "totalSales": 166,
+      "singleFamily": {
+        "sales": 22,
+        "activeListings": 35,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 123,
+        "activeListings": 365,
+        "medianPrice": 617000,
+        "avgDaysOnMarket": 61
+      },
+      "plex2to5": {
+        "sales": 21,
+        "activeListings": 54,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Ville-Marie",
+      "source": "ville-marie-market-data.json",
+      "totalSales": 311,
+      "singleFamily": {
+        "sales": 10,
+        "activeListings": 70,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 289,
+        "activeListings": 2203,
+        "medianPrice": 442500,
+        "avgDaysOnMarket": 92
+      },
+      "plex2to5": {
+        "sales": 12,
+        "activeListings": 95,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      }
+    },
+    {
+      "sector": "Villeray / Saint-Michel / Parc-Extension",
+      "source": "villeray-saint-michel-parc-extension-market-data.json",
+      "totalSales": 126,
+      "singleFamily": {
+        "sales": 20,
+        "activeListings": 30,
+        "medianPrice": null,
+        "avgDaysOnMarket": null
+      },
+      "condo": {
+        "sales": 47,
+        "activeListings": 122,
+        "medianPrice": 586500,
+        "avgDaysOnMarket": 51
+      },
+      "plex2to5": {
+        "sales": 59,
+        "activeListings": 160,
+        "medianPrice": 880000,
+        "avgDaysOnMarket": 43
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "sector": "Anjou",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Anjou",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Anjou",
+      "type": "Condo",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Anjou",
+      "type": "Condo",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Anjou",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Anjou",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Léonard",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Léonard",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Léonard",
+      "type": "Condo",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Léonard",
+      "type": "Condo",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Léonard",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Léonard",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "type": "Condo",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "type": "Condo",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Côte-Saint-Luc",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "ile-des-soeurs",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "ile-des-soeurs",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "ile-des-soeurs",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "ile-des-soeurs",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Lachine",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Lachine",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Lachine",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Lachine",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "LaSalle",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "LaSalle",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Le Plateau-Mont-Royal",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Le Plateau-Mont-Royal",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Le Sud-Ouest",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Le Sud-Ouest",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Mercier–Hochelaga-Maisonneuve",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Mercier–Hochelaga-Maisonneuve",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord (Pierrefonds-Roxboro)",
+      "type": "Condo",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord (Pierrefonds-Roxboro)",
+      "type": "Condo",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord (Pierrefonds-Roxboro)",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord (Pierrefonds-Roxboro)",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Sud (Pointe-Claire)",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Sud (Pointe-Claire)",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord",
+      "type": "Condo",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord",
+      "type": "Condo",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Nord",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Sud",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ouest-de-l’Île — Sud",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "type": "Condo",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "type": "Condo",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Outremont / Westmount / VMR",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Repentigny",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Repentigny",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Rosemont–La Petite-Patrie",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Rosemont–La Petite-Patrie",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Laurent",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Saint-Laurent",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "vaudreuil-soulanges",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "vaudreuil-soulanges",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun / L’Île-des-Sœurs",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun / L’Île-des-Sœurs",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun / L’Île-des-Sœurs",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun / L’Île-des-Sœurs",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Verdun",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ville-Marie",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ville-Marie",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ville-Marie",
+      "type": "Plex",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Ville-Marie",
+      "type": "Plex",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Villeray / Saint-Michel / Parc-Extension",
+      "type": "Maison",
+      "metric": "medianPrice",
+      "status": "Donnée T3 non publiée"
+    },
+    {
+      "sector": "Villeray / Saint-Michel / Parc-Extension",
+      "type": "Maison",
+      "metric": "avgDaysOnMarket",
+      "status": "Donnée T3 non publiée"
+    }
+  ]
+}

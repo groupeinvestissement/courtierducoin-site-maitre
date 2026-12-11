@@ -6,58 +6,153 @@
     "marketingHost": "repentigny.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-13",
+    "accessedAt": "2026-12-11",
     "geography": "Repentigny (Repentigny), publiée par Centris",
     "granularityNote": "Les statistiques couvrent la ville de Repentigny. Elles servent de repère et ne remplacent pas une analyse de la propriété, de sa rue et de son micro-marché."
   },
   "residential": {
-    "quarter": {"sales": 257, "newListings": 348, "activeListings": 244, "volumeThousands": 137933},
-    "rolling4Q": {"sales": 830, "newListings": 1168, "activeListings": 201, "volumeThousands": 472248}
+    "quarter": {
+      "sales": 174,
+      "salesVariation": "-5 %",
+      "newListings": 277,
+      "newListingsVariation": "9 %",
+      "activeListings": 228,
+      "activeListingsVariation": "39 %",
+      "volumeThousands": 101218,
+      "volumeVariation": "-4 %"
+    },
+    "rolling4Q": {
+      "sales": 819,
+      "salesVariation": "-2 %",
+      "newListings": 1189,
+      "newListingsVariation": "12 %",
+      "activeListings": 217,
+      "activeListingsVariation": "21 %",
+      "volumeThousands": 467243,
+      "volumeVariation": "3 %"
+    }
   },
   "singleFamily": {
-    "quarter": {"sales": 172, "activeListings": 145, "medianPrice": 589000, "avgDaysOnMarket": 23},
-    "rolling4Q": {"sales": 563, "activeListings": 117, "medianPrice": 596250, "avgDaysOnMarket": 25}
+    "quarter": {
+      "sales": 122,
+      "salesVariation": "0 %",
+      "activeListings": 134,
+      "activeListingsVariation": "32 %",
+      "medianPrice": 598000,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 34,
+      "avgDaysOnMarketVariation": 12
+    },
+    "rolling4Q": {
+      "sales": 562,
+      "salesVariation": "-1 %",
+      "activeListings": 124,
+      "activeListingsVariation": "5 %",
+      "medianPrice": 595750,
+      "medianPriceVariation": "3 %",
+      "avgDaysOnMarket": 28,
+      "avgDaysOnMarketVariation": -9
+    }
   },
   "condo": {
-    "quarter": {"sales": 80, "activeListings": 90, "medianPrice": 326500, "avgDaysOnMarket": 47},
-    "rolling4Q": {"sales": 249, "activeListings": 76, "medianPrice": 351600, "avgDaysOnMarket": 41}
+    "quarter": {
+      "sales": 49,
+      "salesVariation": "-14 %",
+      "activeListings": 82,
+      "activeListingsVariation": "51 %",
+      "medianPrice": 320000,
+      "medianPriceVariation": "-15 %",
+      "avgDaysOnMarket": 59,
+      "avgDaysOnMarketVariation": 24
+    },
+    "rolling4Q": {
+      "sales": 241,
+      "salesVariation": "-5 %",
+      "activeListings": 82,
+      "activeListingsVariation": "49 %",
+      "medianPrice": 336625,
+      "medianPriceVariation": "-2 %",
+      "avgDaysOnMarket": 47,
+      "avgDaysOnMarketVariation": 2
+    }
   },
   "plex2to5": {
-    "quarter": {"sales": 5, "activeListings": 8, "medianPrice": null, "avgDaysOnMarket": null},
-    "rolling4Q": {"sales": 18, "activeListings": 8, "medianPrice": null, "avgDaysOnMarket": null}
+    "quarter": {
+      "sales": 3,
+      "salesVariation": null,
+      "activeListings": 11,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 16,
+      "salesVariation": null,
+      "activeListings": 9,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    }
   },
-  "microMarkets": ["Repentigny-les-Bains", "Des Moulins", "Vieux-Saint-Paul", "Le Gardeur", "Rue Notre-Dame", "Notre-Dame-des-Champs"],
+  "microMarkets": [
+    "Repentigny-les-Bains",
+    "Des Moulins",
+    "Vieux-Saint-Paul",
+    "Le Gardeur",
+    "Rue Notre-Dame",
+    "Notre-Dame-des-Champs"
+  ],
   "localContext": {
     "propertyDiversityNote": "Repentigny réunit des maisons unifamiliales, des bungalows, des copropriétés et de petits immeubles à revenus. La proximité du fleuve, le secteur, l’âge, l’état, les rénovations et la typologie doivent rester distincts dans l’analyse."
   },
   "sources": [
     {
-      "id": "centris-repentigny-t2-2026",
+      "id": "centris-repentigny-t3-2026",
       "publisher": "Centris",
       "title": "Repentigny (Repentigny) — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/repentigny-repentigny",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-13",
-      "supports": ["residential", "singleFamily", "condo", "plex2to5"]
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
     },
     {
       "id": "repentigny-amenagement",
       "publisher": "Ville de Repentigny",
       "title": "Aménagement du territoire",
       "url": "https://repentigny.ca/services/citoyens/amenagement-territoire-urbanisme/amenagement-territoire",
-      "accessedAt": "2026-08-13",
-      "supports": ["visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "visualDirection",
+        "localContext"
+      ]
     },
     {
       "id": "repentigny-districts",
       "publisher": "Ville de Repentigny",
       "title": "Districts",
       "url": "https://repentigny.ca/la-ville/vie-democratique/districts",
-      "accessedAt": "2026-08-13",
-      "supports": ["microMarkets", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "microMarkets",
+        "localContext"
+      ]
     }
   ],
-  "rules": {"missingValue": null, "noCombinedMedian": true, "notAnAutomatedValuation": true, "visibleStatisticsMustResolveFromThisFile": true}
+  "rules": {
+    "missingValue": null,
+    "noCombinedMedian": true,
+    "notAnAutomatedValuation": true,
+    "visibleStatisticsMustResolveFromThisFile": true
+  }
 }

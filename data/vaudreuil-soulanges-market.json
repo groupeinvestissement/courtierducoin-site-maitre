@@ -1,11 +1,99 @@
 {
-  "verifiedAt": "2026-08-11",
-  "period": "T2 2026",
+  "verifiedAt": "2026-12-11",
+  "period": "T3 2026",
   "sourceName": "Centris",
   "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/vaudreuil-soulanges",
-  "geographicScope": {"type": "Secteur statistique Centris", "municipalityCount": 14, "mrcMunicipalityCount": 23},
-  "residential": {"quarter": {"sales": 567, "newListings": 1004, "activeListings": 914}, "rolling4Q": {"sales": 2082, "newListings": 3286, "activeListings": 838}},
-  "singleFamily": {"quarter": {"sales": 417, "activeListings": 636, "medianPrice": 629000, "avgDaysOnMarket": 37}, "rolling4Q": {"sales": 1467, "activeListings": 560, "medianPrice": 625000, "avgDaysOnMarket": 43}},
-  "condo": {"quarter": {"sales": 136, "activeListings": 244, "medianPrice": 382223, "avgDaysOnMarket": 60}, "rolling4Q": {"sales": 538, "activeListings": 237, "medianPrice": 372368, "avgDaysOnMarket": 64}},
-  "plex2to5": {"quarter": {"sales": 13, "activeListings": 23, "medianPrice": null, "avgDaysOnMarket": null, "insufficientVolume": true}, "rolling4Q": {"sales": 64, "activeListings": 29, "medianPrice": 714625, "avgDaysOnMarket": 79}}
+  "geographicScope": {
+    "type": "Secteur statistique Centris",
+    "municipalityCount": 14,
+    "mrcMunicipalityCount": 23
+  },
+  "residential": {
+    "quarter": {
+      "sales": 485,
+      "salesVariation": "-11 %",
+      "newListings": 855,
+      "newListingsVariation": "3 %",
+      "activeListings": 891,
+      "activeListingsVariation": "4 %",
+      "volumeThousands": 304029,
+      "volumeVariation": "-13 %"
+    },
+    "rolling4Q": {
+      "sales": 2016,
+      "salesVariation": "-6 %",
+      "newListings": 3308,
+      "newListingsVariation": "0 %",
+      "activeListings": 844,
+      "activeListingsVariation": "0 %",
+      "volumeThousands": 1238381,
+      "volumeVariation": "-5 %"
+    }
+  },
+  "singleFamily": {
+    "quarter": {
+      "sales": 368,
+      "salesVariation": "-6 %",
+      "activeListings": 610,
+      "activeListingsVariation": "6 %",
+      "medianPrice": 629600,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 44,
+      "avgDaysOnMarketVariation": -3
+    },
+    "rolling4Q": {
+      "sales": 1442,
+      "salesVariation": "-5 %",
+      "activeListings": 567,
+      "activeListingsVariation": "-1 %",
+      "medianPrice": 623775,
+      "medianPriceVariation": "1 %",
+      "avgDaysOnMarket": 42,
+      "avgDaysOnMarketVariation": -11
+    }
+  },
+  "condo": {
+    "quarter": {
+      "sales": 99,
+      "salesVariation": "-27 %",
+      "activeListings": 242,
+      "activeListingsVariation": "3 %",
+      "medianPrice": 390000,
+      "medianPriceVariation": "6 %",
+      "avgDaysOnMarket": 62,
+      "avgDaysOnMarketVariation": 9
+    },
+    "rolling4Q": {
+      "sales": 500,
+      "salesVariation": "-10 %",
+      "activeListings": 238,
+      "activeListingsVariation": "0 %",
+      "medianPrice": 378049,
+      "medianPriceVariation": "3 %",
+      "avgDaysOnMarket": 66,
+      "avgDaysOnMarketVariation": 7
+    }
+  },
+  "plex2to5": {
+    "quarter": {
+      "sales": 16,
+      "salesVariation": null,
+      "activeListings": 28,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 63,
+      "salesVariation": "8 %",
+      "activeListings": 26,
+      "activeListingsVariation": null,
+      "medianPrice": 709250,
+      "medianPriceVariation": "19 %",
+      "avgDaysOnMarket": 75,
+      "avgDaysOnMarketVariation": 18
+    }
+  }
 }

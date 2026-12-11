@@ -1,15 +1,148 @@
 {
-  "region": {"key":"mercier-hochelaga-maisonneuve","publicName":"Mercier–Hochelaga-Maisonneuve","canonical":"https://www.courtierducoin.ca/secteurs/mercier-hochelaga-maisonneuve/","marketingHost":"mercier-hochelaga.courtierducoin.ca"},
-  "snapshot": {"period":"T2 2026","rollingPeriod":"Cumul des 4 derniers trimestres","accessedAt":"2026-08-12","geography":"Montréal (Mercier/Hochelaga-Maisonneuve), publiée par Centris","granularityNote":"Les données couvrent l’ensemble de l’arrondissement et ne décrivent ni une rue ni une propriété précise."},
-  "residential": {"quarter":{"sales":358,"newListings":620,"activeListings":543,"volumeThousands":216745},"rolling4Q":{"sales":1296,"newListings":2127,"activeListings":474,"volumeThousands":781223}},
-  "singleFamily": {"quarter":{"sales":46,"activeListings":45,"medianPrice":628000,"avgDaysOnMarket":31},"rolling4Q":{"sales":161,"activeListings":42,"medianPrice":619375,"avgDaysOnMarket":35}},
-  "condo": {"quarter":{"sales":200,"activeListings":296,"medianPrice":428250,"avgDaysOnMarket":36},"rolling4Q":{"sales":710,"activeListings":254,"medianPrice":428875,"avgDaysOnMarket":37}},
-  "plex2to5": {"quarter":{"sales":112,"activeListings":201,"medianPrice":850000,"avgDaysOnMarket":41},"rolling4Q":{"sales":425,"activeListings":177,"medianPrice":823500,"avgDaysOnMarket":47}},
-  "microMarkets": ["Hochelaga-Maisonneuve","Mercier-Est","Mercier-Ouest","Tétraultville","Longue-Pointe","Louis-Riel"],
-  "localContext": {"propertyDiversityNote":"MHM réunit Hochelaga-Maisonneuve, Mercier-Est et Mercier-Ouest. Le patrimoine ouvrier et architectural, les rues de plex, les maisons plus détachées de Mercier et les insertions contemporaines exigent des comparables adaptés au quartier et à la typologie."},
-  "sources": [
-    {"id":"centris-mhm-t2-2026","publisher":"Centris","title":"Montréal (Mercier/Hochelaga-Maisonneuve) — statistiques immobilières","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-mercier-hochelaga-maisonneuve","period":"T2 2026 et cumul des 4 derniers trimestres","accessedAt":"2026-08-12","supports":["residential","singleFamily","condo","plex2to5"]},
-    {"id":"montreal-mhm-profile","publisher":"Ville de Montréal","title":"Découvrez Mercier–Hochelaga-Maisonneuve","url":"https://montreal.ca/apropos/mercier-hochelaga-maisonneuve","accessedAt":"2026-08-12","supports":["microMarkets","visualDirection","localContext"]}
+  "region": {
+    "key": "mercier-hochelaga-maisonneuve",
+    "publicName": "Mercier–Hochelaga-Maisonneuve",
+    "canonical": "https://www.courtierducoin.ca/secteurs/mercier-hochelaga-maisonneuve/",
+    "marketingHost": "mercier-hochelaga.courtierducoin.ca"
+  },
+  "snapshot": {
+    "period": "T3 2026",
+    "rollingPeriod": "Cumul des 4 derniers trimestres",
+    "accessedAt": "2026-12-11",
+    "geography": "Montréal (Mercier/Hochelaga-Maisonneuve), publiée par Centris",
+    "granularityNote": "Les données couvrent l’ensemble de l’arrondissement et ne décrivent ni une rue ni une propriété précise."
+  },
+  "residential": {
+    "quarter": {
+      "sales": 205,
+      "salesVariation": "-34 %",
+      "newListings": 499,
+      "newListingsVariation": "-1 %",
+      "activeListings": 545,
+      "activeListingsVariation": "24 %",
+      "volumeThousands": 125699,
+      "volumeVariation": "-32 %"
+    },
+    "rolling4Q": {
+      "sales": 1188,
+      "salesVariation": "-12 %",
+      "newListings": 2116,
+      "newListingsVariation": "3 %",
+      "activeListings": 499,
+      "activeListingsVariation": "16 %",
+      "volumeThousands": 721511,
+      "volumeVariation": "-7 %"
+    }
+  },
+  "singleFamily": {
+    "quarter": {
+      "sales": 25,
+      "salesVariation": null,
+      "activeListings": 53,
+      "activeListingsVariation": "20 %",
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 141,
+      "salesVariation": "-25 %",
+      "activeListings": 44,
+      "activeListingsVariation": "-8 %",
+      "medianPrice": 619625,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 34,
+      "avgDaysOnMarketVariation": 0
+    }
+  },
+  "condo": {
+    "quarter": {
+      "sales": 103,
+      "salesVariation": "-38 %",
+      "activeListings": 297,
+      "activeListingsVariation": "32 %",
+      "medianPrice": 415000,
+      "medianPriceVariation": "-3 %",
+      "avgDaysOnMarket": 43,
+      "avgDaysOnMarketVariation": 9
+    },
+    "rolling4Q": {
+      "sales": 646,
+      "salesVariation": "-15 %",
+      "activeListings": 271,
+      "activeListingsVariation": "29 %",
+      "medianPrice": 425125,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 40,
+      "avgDaysOnMarketVariation": 2
+    }
+  },
+  "plex2to5": {
+    "quarter": {
+      "sales": 77,
+      "salesVariation": "-23 %",
+      "activeListings": 194,
+      "activeListingsVariation": "13 %",
+      "medianPrice": 800000,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 65,
+      "avgDaysOnMarketVariation": 9
+    },
+    "rolling4Q": {
+      "sales": 401,
+      "salesVariation": "0 %",
+      "activeListings": 182,
+      "activeListingsVariation": "7 %",
+      "medianPrice": 824750,
+      "medianPriceVariation": "3 %",
+      "avgDaysOnMarket": 49,
+      "avgDaysOnMarketVariation": -4
+    }
+  },
+  "microMarkets": [
+    "Hochelaga-Maisonneuve",
+    "Mercier-Est",
+    "Mercier-Ouest",
+    "Tétraultville",
+    "Longue-Pointe",
+    "Louis-Riel"
   ],
-  "rules": {"missingValue":null,"noCombinedMedian":true,"notAnAutomatedValuation":true,"visibleStatisticsMustResolveFromThisFile":true}
+  "localContext": {
+    "propertyDiversityNote": "MHM réunit Hochelaga-Maisonneuve, Mercier-Est et Mercier-Ouest. Le patrimoine ouvrier et architectural, les rues de plex, les maisons plus détachées de Mercier et les insertions contemporaines exigent des comparables adaptés au quartier et à la typologie."
+  },
+  "sources": [
+    {
+      "id": "centris-mhm-t3-2026",
+      "publisher": "Centris",
+      "title": "Montréal (Mercier/Hochelaga-Maisonneuve) — statistiques immobilières",
+      "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-mercier-hochelaga-maisonneuve",
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
+    },
+    {
+      "id": "montreal-mhm-profile",
+      "publisher": "Ville de Montréal",
+      "title": "Découvrez Mercier–Hochelaga-Maisonneuve",
+      "url": "https://montreal.ca/apropos/mercier-hochelaga-maisonneuve",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "microMarkets",
+        "visualDirection",
+        "localContext"
+      ]
+    }
+  ],
+  "rules": {
+    "missingValue": null,
+    "noCombinedMedian": true,
+    "notAnAutomatedValuation": true,
+    "visibleStatisticsMustResolveFromThisFile": true
+  }
 }

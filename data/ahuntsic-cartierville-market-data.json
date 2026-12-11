@@ -6,63 +6,97 @@
     "marketingHost": "ahuntsic.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
-    "accessedAt": "2026-08-11",
+    "period": "T3 2026",
+    "accessedAt": "2026-12-11",
     "geography": "Montréal (Ahuntsic-Cartierville), published by Centris",
     "granularityNote": "These figures provide borough context and are not a property or street valuation."
   },
   "residential": {
     "quarter": {
-      "sales": 274,
-      "newListings": 493,
-      "activeListings": 450
+      "sales": 185,
+      "salesVariation": "-3 %",
+      "newListings": 421,
+      "newListingsVariation": "24 %",
+      "activeListings": 469,
+      "activeListingsVariation": "40 %",
+      "volumeThousands": 145088,
+      "volumeVariation": "10 %"
     },
     "rolling4Q": {
-      "sales": 894,
-      "newListings": 1553,
-      "activeListings": 375
+      "sales": 885,
+      "salesVariation": "-5 %",
+      "newListings": 1634,
+      "newListingsVariation": "19 %",
+      "activeListings": 408,
+      "activeListingsVariation": "25 %",
+      "volumeThousands": 679207,
+      "volumeVariation": "2 %"
     }
   },
   "singleFamily": {
     "quarter": {
-      "sales": 66,
-      "activeListings": 103,
-      "medianPrice": 926000,
-      "avgDaysOnMarket": 56
+      "sales": 44,
+      "salesVariation": "-2 %",
+      "activeListings": 102,
+      "activeListingsVariation": "15 %",
+      "medianPrice": 917500,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 31,
+      "avgDaysOnMarketVariation": -17
     },
     "rolling4Q": {
-      "sales": 204,
-      "activeListings": 94,
-      "medianPrice": 926500,
-      "avgDaysOnMarket": 60
+      "sales": 202,
+      "salesVariation": "-10 %",
+      "activeListings": 97,
+      "activeListingsVariation": "7 %",
+      "medianPrice": 924625,
+      "medianPriceVariation": "6 %",
+      "avgDaysOnMarket": 55,
+      "avgDaysOnMarketVariation": 5
     }
   },
   "condo": {
     "quarter": {
-      "sales": 123,
-      "activeListings": 213,
-      "medianPrice": 412500,
-      "avgDaysOnMarket": 48
+      "sales": 70,
+      "salesVariation": "-30 %",
+      "activeListings": 229,
+      "activeListingsVariation": "46 %",
+      "medianPrice": 420000,
+      "medianPriceVariation": "1 %",
+      "avgDaysOnMarket": 52,
+      "avgDaysOnMarketVariation": -6
     },
     "rolling4Q": {
-      "sales": 423,
-      "activeListings": 176,
-      "medianPrice": 421500,
-      "avgDaysOnMarket": 54
+      "sales": 392,
+      "salesVariation": "-15 %",
+      "activeListings": 194,
+      "activeListingsVariation": "36 %",
+      "medianPrice": 422750,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 52,
+      "avgDaysOnMarketVariation": 0
     }
   },
   "plex2to5": {
     "quarter": {
-      "sales": 85,
-      "activeListings": 134,
-      "medianPrice": 900000,
-      "avgDaysOnMarket": 33
+      "sales": 71,
+      "salesVariation": "54 %",
+      "activeListings": 137,
+      "activeListingsVariation": "55 %",
+      "medianPrice": 935000,
+      "medianPriceVariation": "6 %",
+      "avgDaysOnMarket": 42,
+      "avgDaysOnMarketVariation": -13
     },
     "rolling4Q": {
-      "sales": 267,
-      "activeListings": 104,
-      "medianPrice": 905750,
-      "avgDaysOnMarket": 43
+      "sales": 291,
+      "salesVariation": "15 %",
+      "activeListings": 116,
+      "activeListingsVariation": "26 %",
+      "medianPrice": 920000,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 39,
+      "avgDaysOnMarketVariation": -25
     }
   },
   "rules": {

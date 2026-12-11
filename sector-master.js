@@ -11,7 +11,7 @@
     sending: isEnglish ? 'Sending…' : 'Envoi en cours…',
     success: isEnglish ? 'Thank you. Your request has been sent.' : 'Merci. Votre demande a bien été transmise.',
     error: isEnglish ? 'Your request could not be sent. Please try again, or call or text Pierre at 514 216-4013.' : 'Votre demande n’a pas pu être envoyée. Vous pouvez réessayer ou appeler ou texter Pierre au 514 216-4013.',
-    unavailable: isEnglish ? 'Not published' : 'Non publié', days: isEnglish ? 'days' : 'jours', dataUnavailable: isEnglish ? 'Data temporarily unavailable' : 'Donnée temporairement indisponible'
+    unavailable: isEnglish ? 'Q3 data not published' : 'Donnée T3 non publiée', days: isEnglish ? 'days' : 'jours', dataUnavailable: isEnglish ? 'Data temporarily unavailable' : 'Donnée temporairement indisponible'
   };
   const forms = [...document.querySelectorAll('form[action="/api/contact.php"]')];
   const params = new URLSearchParams(location.search);

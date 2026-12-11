@@ -108,7 +108,7 @@
   });
   const getPath = (object, path) => path.split('.').reduce((value, key) => value?.[key], object);
   const renderStat = (element, value) => {
-    if (value === null || value === undefined) { element.textContent = t.unavailable; return; }
+    if (value === null || value === undefined) { element.textContent = isEnglish ? 'Q3 data not published' : 'Donnée T3 non publiée'; return; }
     const formatted = new Intl.NumberFormat(isEnglish ? 'en-CA' : 'fr-CA').format(value).replace(/\u00a0/g, ' ');
     element.textContent = element.dataset.format === 'currency' ? (isEnglish ? `$${formatted}` : `${formatted} $`) : element.dataset.format === 'days' ? `${formatted} ${t.days}` : formatted;
   };

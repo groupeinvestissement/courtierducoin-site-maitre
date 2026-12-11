@@ -6,58 +6,154 @@
     "marketingHost": "ouest-ile-nord.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-12",
+    "accessedAt": "2026-12-11",
     "geography": "Montréal (Pierrefonds-Roxboro), publiée par Centris",
     "granularityNote": "Pierrefonds-Roxboro sert de repère statistique vérifiable pour le nord de l’Ouest-de-l’Île. Ces données ne représentent pas automatiquement L’Île-Bizard ou Sainte-Geneviève et aucune moyenne combinée n’est calculée."
   },
   "residential": {
-    "quarter": {"sales": 159, "newListings": 319, "activeListings": 275, "volumeThousands": 101951},
-    "rolling4Q": {"sales": 584, "newListings": 1003, "activeListings": 237, "volumeThousands": 375068}
+    "quarter": {
+      "sales": 127,
+      "salesVariation": "-16 %",
+      "newListings": 266,
+      "newListingsVariation": "6 %",
+      "activeListings": 258,
+      "activeListingsVariation": "10 %",
+      "volumeThousands": 80073,
+      "volumeVariation": "-23 %"
+    },
+    "rolling4Q": {
+      "sales": 558,
+      "salesVariation": "-8 %",
+      "newListings": 1018,
+      "newListingsVariation": "2 %",
+      "activeListings": 241,
+      "activeListingsVariation": "10 %",
+      "volumeThousands": 351140,
+      "volumeVariation": "-8 %"
+    }
   },
   "singleFamily": {
-    "quarter": {"sales": 115, "activeListings": 177, "medianPrice": 656000, "avgDaysOnMarket": 34},
-    "rolling4Q": {"sales": 422, "activeListings": 148, "medianPrice": 649325, "avgDaysOnMarket": 40}
+    "quarter": {
+      "sales": 95,
+      "salesVariation": "-22 %",
+      "activeListings": 170,
+      "activeListingsVariation": "8 %",
+      "medianPrice": 635000,
+      "medianPriceVariation": "-2 %",
+      "avgDaysOnMarket": 33,
+      "avgDaysOnMarketVariation": -6
+    },
+    "rolling4Q": {
+      "sales": 394,
+      "salesVariation": "-12 %",
+      "activeListings": 150,
+      "activeListingsVariation": "-1 %",
+      "medianPrice": 645325,
+      "medianPriceVariation": "1 %",
+      "avgDaysOnMarket": 39,
+      "avgDaysOnMarketVariation": -2
+    }
   },
   "condo": {
-    "quarter": {"sales": 41, "activeListings": 88, "medianPrice": 375000, "avgDaysOnMarket": 61},
-    "rolling4Q": {"sales": 146, "activeListings": 76, "medianPrice": 380625, "avgDaysOnMarket": 62}
+    "quarter": {
+      "sales": 28,
+      "salesVariation": null,
+      "activeListings": 79,
+      "activeListingsVariation": "21 %",
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 147,
+      "salesVariation": "5 %",
+      "activeListings": 79,
+      "activeListingsVariation": "43 %",
+      "medianPrice": 380625,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 61,
+      "avgDaysOnMarketVariation": 10
+    }
   },
   "plex2to5": {
-    "quarter": {"sales": 3, "activeListings": 9, "medianPrice": null, "avgDaysOnMarket": null},
-    "rolling4Q": {"sales": 16, "activeListings": 12, "medianPrice": null, "avgDaysOnMarket": null}
+    "quarter": {
+      "sales": 4,
+      "salesVariation": null,
+      "activeListings": 9,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 17,
+      "salesVariation": null,
+      "activeListings": 11,
+      "activeListingsVariation": null,
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    }
   },
-  "microMarkets": ["Cap-Saint-Jacques", "Château-Pierrefonds", "Oakwood", "Rive-Boisée", "Roxboro", "À-Ma-Baie"],
+  "microMarkets": [
+    "Cap-Saint-Jacques",
+    "Château-Pierrefonds",
+    "Oakwood",
+    "Rive-Boisée",
+    "Roxboro",
+    "À-Ma-Baie"
+  ],
   "localContext": {
     "propertyDiversityNote": "Pierrefonds-Roxboro réunit des quartiers de maisons unifamiliales, des secteurs riverains, des copropriétés et quelques petits immeubles à revenus. L’Île-Bizard et Sainte-Geneviève ajoutent des contextes naturels et patrimoniaux distincts; la municipalité, le risque riverain, l’âge du bâtiment et le micro-marché doivent rester séparés dans l’analyse."
   },
   "sources": [
     {
-      "id": "centris-pierrefonds-roxboro-t2-2026",
+      "id": "centris-pierrefonds-roxboro-t3-2026",
       "publisher": "Centris",
       "title": "Montréal (Pierrefonds-Roxboro) — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-pierrefonds-roxboro",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-12",
-      "supports": ["residential", "singleFamily", "condo", "plex2to5"]
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
     },
     {
       "id": "montreal-pierrefonds-roxboro-profile",
       "publisher": "Ville de Montréal",
       "title": "Pierrefonds-Roxboro",
       "url": "https://montreal.ca/apropos/pierrefonds-roxboro",
-      "accessedAt": "2026-08-12",
-      "supports": ["microMarkets", "visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "microMarkets",
+        "visualDirection",
+        "localContext"
+      ]
     },
     {
       "id": "montreal-ile-bizard-ste-genevieve-profile",
       "publisher": "Ville de Montréal",
       "title": "L’Île-Bizard–Sainte-Geneviève",
       "url": "https://montreal.ca/apropos/lile-bizard-sainte-genevieve",
-      "accessedAt": "2026-08-12",
-      "supports": ["visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "visualDirection",
+        "localContext"
+      ]
     }
   ],
-  "rules": {"missingValue": null, "noCombinedMedian": true, "notAnAutomatedValuation": true, "visibleStatisticsMustResolveFromThisFile": true}
+  "rules": {
+    "missingValue": null,
+    "noCombinedMedian": true,
+    "notAnAutomatedValuation": true,
+    "visibleStatisticsMustResolveFromThisFile": true
+  }
 }

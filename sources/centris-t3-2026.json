@@ -1,0 +1,2570 @@
+{
+  "generatedAt": "2026-12-11T17:12:44.050Z",
+  "records": [
+    {
+      "sourceFile": "01-laval.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/laval",
+      "geography": "Laval",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 848,
+          "salesVariation": "-15 %",
+          "newListings": 1660,
+          "newListingsVariation": "6 %",
+          "activeListings": 1545,
+          "activeListingsVariation": "10 %",
+          "volumeThousands": 559064,
+          "volumeVariation": "-10 %"
+        },
+        "rolling4Q": {
+          "sales": 4098,
+          "salesVariation": "-8 %",
+          "newListings": 6635,
+          "newListingsVariation": "2 %",
+          "activeListings": 1446,
+          "activeListingsVariation": "5 %",
+          "volumeThousands": 2659150,
+          "volumeVariation": "-1 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 547,
+          "salesVariation": "-8 %",
+          "activeListings": 792,
+          "activeListingsVariation": "17 %",
+          "medianPrice": 630000,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 36,
+          "avgDaysOnMarketVariation": -2
+        },
+        "rolling4Q": {
+          "sales": 2521,
+          "salesVariation": "-7 %",
+          "activeListings": 726,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 629750,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 35,
+          "avgDaysOnMarketVariation": -3
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 236,
+          "salesVariation": "-26 %",
+          "activeListings": 623,
+          "activeListingsVariation": "3 %",
+          "medianPrice": 439999,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 57,
+          "avgDaysOnMarketVariation": 3
+        },
+        "rolling4Q": {
+          "sales": 1262,
+          "salesVariation": "-11 %",
+          "activeListings": 596,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 428349,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 54,
+          "avgDaysOnMarketVariation": -2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 65,
+          "salesVariation": "-20 %",
+          "activeListings": 127,
+          "activeListingsVariation": "4 %",
+          "medianPrice": 890000,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 58,
+          "avgDaysOnMarketVariation": 7
+        },
+        "rolling4Q": {
+          "sales": 314,
+          "salesVariation": "1 %",
+          "activeListings": 120,
+          "activeListingsVariation": "-2 %",
+          "medianPrice": 872625,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 50,
+          "avgDaysOnMarketVariation": -12
+        }
+      }
+    },
+    {
+      "sourceFile": "02-longueuil-le-vieux-longueuil.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/monteregie/longueuil-le-vieux-longueuil",
+      "geography": "Longueuil (Le Vieux-Longueuil), Montérégie",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 283,
+          "salesVariation": "-9 %",
+          "newListings": 489,
+          "newListingsVariation": "-1 %",
+          "activeListings": 453,
+          "activeListingsVariation": "20 %",
+          "volumeThousands": 172810,
+          "volumeVariation": "-8 %"
+        },
+        "rolling4Q": {
+          "sales": 1389,
+          "salesVariation": "0 %",
+          "newListings": 2125,
+          "newListingsVariation": "12 %",
+          "activeListings": 429,
+          "activeListingsVariation": "20 %",
+          "volumeThousands": 838078,
+          "volumeVariation": "4 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 116,
+          "salesVariation": "-5 %",
+          "activeListings": 132,
+          "activeListingsVariation": "6 %",
+          "medianPrice": 625000,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 35,
+          "avgDaysOnMarketVariation": 13
+        },
+        "rolling4Q": {
+          "sales": 541,
+          "salesVariation": "0 %",
+          "activeListings": 121,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 616500,
+          "medianPriceVariation": "4 %",
+          "avgDaysOnMarket": 32,
+          "avgDaysOnMarketVariation": -2
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 116,
+          "salesVariation": "-10 %",
+          "activeListings": 221,
+          "activeListingsVariation": "32 %",
+          "medianPrice": 398500,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 47,
+          "avgDaysOnMarketVariation": 7
+        },
+        "rolling4Q": {
+          "sales": 589,
+          "salesVariation": "-1 %",
+          "activeListings": 211,
+          "activeListingsVariation": "31 %",
+          "medianPrice": 388250,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 45,
+          "avgDaysOnMarketVariation": 5
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 51,
+          "salesVariation": "-16 %",
+          "activeListings": 99,
+          "activeListingsVariation": "16 %",
+          "medianPrice": 840000,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 58,
+          "avgDaysOnMarketVariation": 12
+        },
+        "rolling4Q": {
+          "sales": 259,
+          "salesVariation": "1 %",
+          "activeListings": 95,
+          "activeListingsVariation": "15 %",
+          "medianPrice": 840250,
+          "medianPriceVariation": "7 %",
+          "avgDaysOnMarket": 43,
+          "avgDaysOnMarketVariation": -7
+        }
+      }
+    },
+    {
+      "sourceFile": "03-mont-royal.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/mont-royal",
+      "geography": "Mont-Royal, Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 41,
+          "salesVariation": "-16 %",
+          "newListings": 112,
+          "newListingsVariation": "-12 %",
+          "activeListings": 163,
+          "activeListingsVariation": "-10 %",
+          "volumeThousands": 60876,
+          "volumeVariation": "-20 %"
+        },
+        "rolling4Q": {
+          "sales": 192,
+          "salesVariation": "-4 %",
+          "newListings": 446,
+          "newListingsVariation": "-1 %",
+          "activeListings": 167,
+          "activeListingsVariation": "3 %",
+          "volumeThousands": 280769,
+          "volumeVariation": "-6 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 26,
+          "salesVariation": null,
+          "activeListings": 70,
+          "activeListingsVariation": "-30 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 127,
+          "salesVariation": "0 %",
+          "activeListings": 79,
+          "activeListingsVariation": "-9 %",
+          "medianPrice": 1668250,
+          "medianPriceVariation": "-4 %",
+          "avgDaysOnMarket": 82,
+          "avgDaysOnMarketVariation": 11
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 13,
+          "salesVariation": null,
+          "activeListings": 86,
+          "activeListingsVariation": "14 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 58,
+          "salesVariation": "-14 %",
+          "activeListings": 80,
+          "activeListingsVariation": "17 %",
+          "medianPrice": 618000,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 82,
+          "avgDaysOnMarketVariation": -11
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 2,
+          "salesVariation": null,
+          "activeListings": 7,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 7,
+          "salesVariation": null,
+          "activeListings": 6,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "04-montreal-anjou.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-anjou",
+      "geography": "Montréal (Anjou), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 59,
+          "salesVariation": "3 %",
+          "newListings": 111,
+          "newListingsVariation": "12 %",
+          "activeListings": 107,
+          "activeListingsVariation": "37 %",
+          "volumeThousands": 38725,
+          "volumeVariation": "24 %"
+        },
+        "rolling4Q": {
+          "sales": 279,
+          "salesVariation": "-11 %",
+          "newListings": 418,
+          "newListingsVariation": "0 %",
+          "activeListings": 94,
+          "activeListingsVariation": "20 %",
+          "volumeThousands": 169542,
+          "volumeVariation": "-4 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 15,
+          "salesVariation": null,
+          "activeListings": 13,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 74,
+          "salesVariation": "-8 %",
+          "activeListings": 14,
+          "activeListingsVariation": null,
+          "medianPrice": 630000,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 29,
+          "avgDaysOnMarketVariation": 2
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 25,
+          "salesVariation": null,
+          "activeListings": 66,
+          "activeListingsVariation": "43 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 137,
+          "salesVariation": "-19 %",
+          "activeListings": 55,
+          "activeListingsVariation": "27 %",
+          "medianPrice": 381625,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 57,
+          "avgDaysOnMarketVariation": 16
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 19,
+          "salesVariation": null,
+          "activeListings": 28,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 68,
+          "salesVariation": "3 %",
+          "activeListings": 24,
+          "activeListingsVariation": null,
+          "medianPrice": 923500,
+          "medianPriceVariation": "12 %",
+          "avgDaysOnMarket": 45,
+          "avgDaysOnMarketVariation": 4
+        }
+      }
+    },
+    {
+      "sourceFile": "05-montreal-cote-des-neiges-notre-dame-de-grace.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-cote-des-neiges-notre-dame-de-grace",
+      "geography": "Montréal (C&#xF4;te-des-Neiges/Notre-Dame-de-Gr&#xE2;ce), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 181,
+          "salesVariation": "-5 %",
+          "newListings": 463,
+          "newListingsVariation": "7 %",
+          "activeListings": 592,
+          "activeListingsVariation": "22 %",
+          "volumeThousands": 161845,
+          "volumeVariation": "-3 %"
+        },
+        "rolling4Q": {
+          "sales": 841,
+          "salesVariation": "-6 %",
+          "newListings": 1811,
+          "newListingsVariation": "9 %",
+          "activeListings": 552,
+          "activeListingsVariation": "21 %",
+          "volumeThousands": 752256,
+          "volumeVariation": "-1 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 42,
+          "salesVariation": "-19 %",
+          "activeListings": 109,
+          "activeListingsVariation": "25 %",
+          "medianPrice": 1289500,
+          "medianPriceVariation": "10 %",
+          "avgDaysOnMarket": 50,
+          "avgDaysOnMarketVariation": -4
+        },
+        "rolling4Q": {
+          "sales": 203,
+          "salesVariation": "0 %",
+          "activeListings": 95,
+          "activeListingsVariation": "17 %",
+          "medianPrice": 1278875,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 47,
+          "avgDaysOnMarketVariation": -10
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 99,
+          "salesVariation": "4 %",
+          "activeListings": 369,
+          "activeListingsVariation": "27 %",
+          "medianPrice": 562000,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 71,
+          "avgDaysOnMarketVariation": 13
+        },
+        "rolling4Q": {
+          "sales": 464,
+          "salesVariation": "-13 %",
+          "activeListings": 345,
+          "activeListingsVariation": "28 %",
+          "medianPrice": 546875,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 61,
+          "avgDaysOnMarketVariation": 2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 40,
+          "salesVariation": "-9 %",
+          "activeListings": 114,
+          "activeListingsVariation": "8 %",
+          "medianPrice": 944500,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 60,
+          "avgDaysOnMarketVariation": 12
+        },
+        "rolling4Q": {
+          "sales": 174,
+          "salesVariation": "9 %",
+          "activeListings": 111,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 943486,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 69,
+          "avgDaysOnMarketVariation": 4
+        }
+      }
+    },
+    {
+      "sourceFile": "06-montreal-lachine.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-lachine",
+      "geography": "Montréal (Lachine), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 80,
+          "salesVariation": "-19 %",
+          "newListings": 185,
+          "newListingsVariation": "10 %",
+          "activeListings": 217,
+          "activeListingsVariation": "29 %",
+          "volumeThousands": 44990,
+          "volumeVariation": "-22 %"
+        },
+        "rolling4Q": {
+          "sales": 377,
+          "salesVariation": "-17 %",
+          "newListings": 753,
+          "newListingsVariation": "3 %",
+          "activeListings": 191,
+          "activeListingsVariation": "8 %",
+          "volumeThousands": 230784,
+          "volumeVariation": "-12 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 19,
+          "salesVariation": null,
+          "activeListings": 56,
+          "activeListingsVariation": "30 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 110,
+          "salesVariation": "-21 %",
+          "activeListings": 52,
+          "activeListingsVariation": "10 %",
+          "medianPrice": 757500,
+          "medianPriceVariation": "11 %",
+          "avgDaysOnMarket": 42,
+          "avgDaysOnMarketVariation": 1
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 39,
+          "salesVariation": "-15 %",
+          "activeListings": 106,
+          "activeListingsVariation": "34 %",
+          "medianPrice": 375000,
+          "medianPriceVariation": "-12 %",
+          "avgDaysOnMarket": 65,
+          "avgDaysOnMarketVariation": 30
+        },
+        "rolling4Q": {
+          "sales": 174,
+          "salesVariation": "-21 %",
+          "activeListings": 91,
+          "activeListingsVariation": "13 %",
+          "medianPrice": 397750,
+          "medianPriceVariation": "-4 %",
+          "avgDaysOnMarket": 56,
+          "avgDaysOnMarketVariation": 9
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 22,
+          "salesVariation": null,
+          "activeListings": 54,
+          "activeListingsVariation": "20 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 93,
+          "salesVariation": "-3 %",
+          "activeListings": 48,
+          "activeListingsVariation": "2 %",
+          "medianPrice": 716687,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 45,
+          "avgDaysOnMarketVariation": -24
+        }
+      }
+    },
+    {
+      "sourceFile": "07-montreal-le-plateau-mont-royal.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-le-plateau-mont-royal",
+      "geography": "Montréal (Le Plateau-Mont-Royal), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 197,
+          "salesVariation": "-6 %",
+          "newListings": 495,
+          "newListingsVariation": "4 %",
+          "activeListings": 564,
+          "activeListingsVariation": "25 %",
+          "volumeThousands": 154246,
+          "volumeVariation": "-7 %"
+        },
+        "rolling4Q": {
+          "sales": 952,
+          "salesVariation": "-4 %",
+          "newListings": 2016,
+          "newListingsVariation": "13 %",
+          "activeListings": 512,
+          "activeListingsVariation": "20 %",
+          "volumeThousands": 767059,
+          "volumeVariation": "0 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 16,
+          "salesVariation": null,
+          "activeListings": 35,
+          "activeListingsVariation": "9 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 80,
+          "salesVariation": "6 %",
+          "activeListings": 37,
+          "activeListingsVariation": "0 %",
+          "medianPrice": 1383812,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 42,
+          "avgDaysOnMarketVariation": -17
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 150,
+          "salesVariation": "-4 %",
+          "activeListings": 364,
+          "activeListingsVariation": "30 %",
+          "medianPrice": 575000,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 48,
+          "avgDaysOnMarketVariation": 10
+        },
+        "rolling4Q": {
+          "sales": 697,
+          "salesVariation": "-7 %",
+          "activeListings": 313,
+          "activeListingsVariation": "15 %",
+          "medianPrice": 591875,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 41,
+          "avgDaysOnMarketVariation": -2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 31,
+          "salesVariation": "-24 %",
+          "activeListings": 164,
+          "activeListingsVariation": "18 %",
+          "medianPrice": 1200000,
+          "medianPriceVariation": "4 %",
+          "avgDaysOnMarket": 76,
+          "avgDaysOnMarketVariation": 3
+        },
+        "rolling4Q": {
+          "sales": 175,
+          "salesVariation": "5 %",
+          "activeListings": 160,
+          "activeListingsVariation": "36 %",
+          "medianPrice": 1149375,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 57,
+          "avgDaysOnMarketVariation": -26
+        }
+      }
+    },
+    {
+      "sourceFile": "08-montreal-le-sud-ouest.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-le-sud-ouest",
+      "geography": "Montréal (Le Sud-Ouest), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 268,
+          "salesVariation": "-10 %",
+          "newListings": 623,
+          "newListingsVariation": "-7 %",
+          "activeListings": 894,
+          "activeListingsVariation": "9 %",
+          "volumeThousands": 190879,
+          "volumeVariation": "-4 %"
+        },
+        "rolling4Q": {
+          "sales": 1175,
+          "salesVariation": "-16 %",
+          "newListings": 2733,
+          "newListingsVariation": "0 %",
+          "activeListings": 883,
+          "activeListingsVariation": "12 %",
+          "volumeThousands": 782326,
+          "volumeVariation": "-12 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 15,
+          "salesVariation": null,
+          "activeListings": 36,
+          "activeListingsVariation": "16 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 72,
+          "salesVariation": "-32 %",
+          "activeListings": 35,
+          "activeListingsVariation": "0 %",
+          "medianPrice": 1008875,
+          "medianPriceVariation": "16 %",
+          "avgDaysOnMarket": 33,
+          "avgDaysOnMarketVariation": -17
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 206,
+          "salesVariation": "-9 %",
+          "activeListings": 733,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 512500,
+          "medianPriceVariation": "4 %",
+          "avgDaysOnMarket": 69,
+          "avgDaysOnMarketVariation": 17
+        },
+        "rolling4Q": {
+          "sales": 913,
+          "salesVariation": "-18 %",
+          "activeListings": 730,
+          "activeListingsVariation": "12 %",
+          "medianPrice": 500537,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 62,
+          "avgDaysOnMarketVariation": 4
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 47,
+          "salesVariation": "20 %",
+          "activeListings": 124,
+          "activeListingsVariation": "15 %",
+          "medianPrice": 860000,
+          "medianPriceVariation": "-4 %",
+          "avgDaysOnMarket": 49,
+          "avgDaysOnMarketVariation": -19
+        },
+        "rolling4Q": {
+          "sales": 190,
+          "salesVariation": "7 %",
+          "activeListings": 117,
+          "activeListingsVariation": "19 %",
+          "medianPrice": 871500,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 50,
+          "avgDaysOnMarketVariation": -13
+        }
+      }
+    },
+    {
+      "sourceFile": "09-montreal-outremont.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-outremont",
+      "geography": "Montréal (Outremont), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 36,
+          "salesVariation": "-14 %",
+          "newListings": 96,
+          "newListingsVariation": "-1 %",
+          "activeListings": 156,
+          "activeListingsVariation": "5 %",
+          "volumeThousands": 53721,
+          "volumeVariation": "-9 %"
+        },
+        "rolling4Q": {
+          "sales": 233,
+          "salesVariation": "8 %",
+          "newListings": 443,
+          "newListingsVariation": "16 %",
+          "activeListings": 155,
+          "activeListingsVariation": "5 %",
+          "volumeThousands": 330666,
+          "volumeVariation": "9 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 9,
+          "salesVariation": null,
+          "activeListings": 24,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 67,
+          "salesVariation": "-6 %",
+          "activeListings": 29,
+          "activeListingsVariation": null,
+          "medianPrice": 2299200,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 78,
+          "avgDaysOnMarketVariation": 10
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 23,
+          "salesVariation": null,
+          "activeListings": 119,
+          "activeListingsVariation": "16 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 154,
+          "salesVariation": "14 %",
+          "activeListings": 111,
+          "activeListingsVariation": "12 %",
+          "medianPrice": 776875,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 57,
+          "avgDaysOnMarketVariation": -6
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 4,
+          "salesVariation": null,
+          "activeListings": 13,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 12,
+          "salesVariation": null,
+          "activeListings": 14,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "10-montreal-saint-laurent.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-saint-laurent",
+      "geography": "Montréal (Saint-Laurent), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 177,
+          "salesVariation": "-6 %",
+          "newListings": 394,
+          "newListingsVariation": "-4 %",
+          "activeListings": 538,
+          "activeListingsVariation": "13 %",
+          "volumeThousands": 124130,
+          "volumeVariation": "-14 %"
+        },
+        "rolling4Q": {
+          "sales": 833,
+          "salesVariation": "1 %",
+          "newListings": 1666,
+          "newListingsVariation": "4 %",
+          "activeListings": 518,
+          "activeListingsVariation": "18 %",
+          "volumeThousands": 615665,
+          "volumeVariation": "3 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 61,
+          "salesVariation": "-15 %",
+          "activeListings": 135,
+          "activeListingsVariation": "8 %",
+          "medianPrice": 880000,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 40,
+          "avgDaysOnMarketVariation": 0
+        },
+        "rolling4Q": {
+          "sales": 287,
+          "salesVariation": "0 %",
+          "activeListings": 127,
+          "activeListingsVariation": "12 %",
+          "medianPrice": 898437,
+          "medianPriceVariation": "8 %",
+          "avgDaysOnMarket": 48,
+          "avgDaysOnMarketVariation": 6
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 100,
+          "salesVariation": "6 %",
+          "activeListings": 351,
+          "activeListingsVariation": "19 %",
+          "medianPrice": 463500,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 75,
+          "avgDaysOnMarketVariation": 22
+        },
+        "rolling4Q": {
+          "sales": 466,
+          "salesVariation": "2 %",
+          "activeListings": 340,
+          "activeListingsVariation": "25 %",
+          "medianPrice": 478947,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 68,
+          "avgDaysOnMarketVariation": 5
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 16,
+          "salesVariation": null,
+          "activeListings": 51,
+          "activeListingsVariation": "-5 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 80,
+          "salesVariation": "-1 %",
+          "activeListings": 49,
+          "activeListingsVariation": "0 %",
+          "medianPrice": 889875,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 73,
+          "avgDaysOnMarketVariation": -3
+        }
+      }
+    },
+    {
+      "sourceFile": "11-montreal-saint-leonard.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-saint-leonard",
+      "geography": "Montréal (Saint-Léonard), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 59,
+          "salesVariation": "-20 %",
+          "newListings": 132,
+          "newListingsVariation": "13 %",
+          "activeListings": 163,
+          "activeListingsVariation": "25 %",
+          "volumeThousands": 50919,
+          "volumeVariation": "-14 %"
+        },
+        "rolling4Q": {
+          "sales": 303,
+          "salesVariation": "0 %",
+          "newListings": 545,
+          "newListingsVariation": "20 %",
+          "activeListings": 149,
+          "activeListingsVariation": "17 %",
+          "volumeThousands": 257054,
+          "volumeVariation": "7 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 18,
+          "salesVariation": null,
+          "activeListings": 24,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 70,
+          "salesVariation": "12 %",
+          "activeListings": 24,
+          "activeListingsVariation": null,
+          "medianPrice": 718125,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 47,
+          "avgDaysOnMarketVariation": -18
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 15,
+          "salesVariation": null,
+          "activeListings": 83,
+          "activeListingsVariation": "36 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 93,
+          "salesVariation": "-15 %",
+          "activeListings": 72,
+          "activeListingsVariation": "26 %",
+          "medianPrice": 422125,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 60,
+          "avgDaysOnMarketVariation": -2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 26,
+          "salesVariation": null,
+          "activeListings": 56,
+          "activeListingsVariation": "33 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 140,
+          "salesVariation": "6 %",
+          "activeListings": 52,
+          "activeListingsVariation": "18 %",
+          "medianPrice": 1056875,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 43,
+          "avgDaysOnMarketVariation": -7
+        }
+      }
+    },
+    {
+      "sourceFile": "12-montreal-verdun-ile-des-soeurs.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-verdun-ile-des-soeurs",
+      "geography": "Montréal (Verdun/&#xCE;le-des-Soeurs), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 166,
+          "salesVariation": "-7 %",
+          "newListings": 361,
+          "newListingsVariation": "-6 %",
+          "activeListings": 454,
+          "activeListingsVariation": "6 %",
+          "volumeThousands": 134683,
+          "volumeVariation": "-14 %"
+        },
+        "rolling4Q": {
+          "sales": 790,
+          "salesVariation": "-3 %",
+          "newListings": 1556,
+          "newListingsVariation": "6 %",
+          "activeListings": 437,
+          "activeListingsVariation": "18 %",
+          "volumeThousands": 640352,
+          "volumeVariation": "0 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 22,
+          "salesVariation": null,
+          "activeListings": 35,
+          "activeListingsVariation": "20 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 98,
+          "salesVariation": "6 %",
+          "activeListings": 31,
+          "activeListingsVariation": "-6 %",
+          "medianPrice": 1225000,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 33,
+          "avgDaysOnMarketVariation": -27
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 123,
+          "salesVariation": "-6 %",
+          "activeListings": 365,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 617000,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 61,
+          "avgDaysOnMarketVariation": 3
+        },
+        "rolling4Q": {
+          "sales": 586,
+          "salesVariation": "-5 %",
+          "activeListings": 355,
+          "activeListingsVariation": "24 %",
+          "medianPrice": 601750,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 60,
+          "avgDaysOnMarketVariation": 6
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 21,
+          "salesVariation": null,
+          "activeListings": 54,
+          "activeListingsVariation": "8 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 106,
+          "salesVariation": "0 %",
+          "activeListings": 49,
+          "activeListingsVariation": "-2 %",
+          "medianPrice": 947762,
+          "medianPriceVariation": "-3 %",
+          "avgDaysOnMarket": 47,
+          "avgDaysOnMarketVariation": 5
+        }
+      }
+    },
+    {
+      "sourceFile": "13-montreal-ville-marie.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ville-marie",
+      "geography": "Montréal (Ville-Marie), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 311,
+          "salesVariation": "-19 %",
+          "newListings": 1180,
+          "newListingsVariation": "-4 %",
+          "activeListings": 2368,
+          "activeListingsVariation": "0 %",
+          "volumeThousands": 190839,
+          "volumeVariation": "-27 %"
+        },
+        "rolling4Q": {
+          "sales": 1598,
+          "salesVariation": "-8 %",
+          "newListings": 5247,
+          "newListingsVariation": "0 %",
+          "activeListings": 2326,
+          "activeListingsVariation": "5 %",
+          "volumeThousands": 990839,
+          "volumeVariation": "-13 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 10,
+          "salesVariation": null,
+          "activeListings": 70,
+          "activeListingsVariation": "29 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 49,
+          "salesVariation": "-12 %",
+          "activeListings": 67,
+          "activeListingsVariation": "15 %",
+          "medianPrice": 1265562,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 79,
+          "avgDaysOnMarketVariation": -3
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 289,
+          "salesVariation": "-16 %",
+          "activeListings": 2203,
+          "activeListingsVariation": "0 %",
+          "medianPrice": 442500,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 92,
+          "avgDaysOnMarketVariation": 8
+        },
+        "rolling4Q": {
+          "sales": 1468,
+          "salesVariation": "-8 %",
+          "activeListings": 2171,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 458662,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 90,
+          "avgDaysOnMarketVariation": 2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 12,
+          "salesVariation": null,
+          "activeListings": 95,
+          "activeListingsVariation": "15 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 81,
+          "salesVariation": "-14 %",
+          "activeListings": 86,
+          "activeListingsVariation": "16 %",
+          "medianPrice": 979375,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 77,
+          "avgDaysOnMarketVariation": 11
+        }
+      }
+    },
+    {
+      "sourceFile": "14-montreal-villeray-saint-michel-parc-extension.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-villeray-saint-michel-parc-extension",
+      "geography": "Montréal (Villeray/Saint-Michel/Parc-Extension), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 126,
+          "salesVariation": "-26 %",
+          "newListings": 301,
+          "newListingsVariation": "1 %",
+          "activeListings": 313,
+          "activeListingsVariation": "10 %",
+          "volumeThousands": 101511,
+          "volumeVariation": "-13 %"
+        },
+        "rolling4Q": {
+          "sales": 665,
+          "salesVariation": "-15 %",
+          "newListings": 1183,
+          "newListingsVariation": "0 %",
+          "activeListings": 274,
+          "activeListingsVariation": "-2 %",
+          "volumeThousands": 492721,
+          "volumeVariation": "-10 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 20,
+          "salesVariation": null,
+          "activeListings": 30,
+          "activeListingsVariation": "-16 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 90,
+          "salesVariation": "-19 %",
+          "activeListings": 31,
+          "activeListingsVariation": "-11 %",
+          "medianPrice": 738500,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 37,
+          "avgDaysOnMarketVariation": -4
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 47,
+          "salesVariation": "-33 %",
+          "activeListings": 122,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 586500,
+          "medianPriceVariation": "33 %",
+          "avgDaysOnMarket": 51,
+          "avgDaysOnMarketVariation": 5
+        },
+        "rolling4Q": {
+          "sales": 291,
+          "salesVariation": "-16 %",
+          "activeListings": 108,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 497562,
+          "medianPriceVariation": "8 %",
+          "avgDaysOnMarket": 39,
+          "avgDaysOnMarketVariation": -4
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 59,
+          "salesVariation": "-13 %",
+          "activeListings": 160,
+          "activeListingsVariation": "19 %",
+          "medianPrice": 880000,
+          "medianPriceVariation": "7 %",
+          "avgDaysOnMarket": 43,
+          "avgDaysOnMarketVariation": -2
+        },
+        "rolling4Q": {
+          "sales": 284,
+          "salesVariation": "-13 %",
+          "activeListings": 134,
+          "activeListingsVariation": "0 %",
+          "medianPrice": 856250,
+          "medianPriceVariation": "7 %",
+          "avgDaysOnMarket": 49,
+          "avgDaysOnMarketVariation": -9
+        }
+      }
+    },
+    {
+      "sourceFile": "15-westmount.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/westmount",
+      "geography": "Westmount, Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 56,
+          "salesVariation": "9 %",
+          "newListings": 98,
+          "newListingsVariation": "-22 %",
+          "activeListings": 223,
+          "activeListingsVariation": "-6 %",
+          "volumeThousands": 134043,
+          "volumeVariation": "19 %"
+        },
+        "rolling4Q": {
+          "sales": 245,
+          "salesVariation": "0 %",
+          "newListings": 469,
+          "newListingsVariation": "-2 %",
+          "activeListings": 217,
+          "activeListingsVariation": "0 %",
+          "volumeThousands": 564160,
+          "volumeVariation": "4 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 41,
+          "salesVariation": "7 %",
+          "activeListings": 136,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 2525000,
+          "medianPriceVariation": "24 %",
+          "avgDaysOnMarket": 102,
+          "avgDaysOnMarketVariation": 6
+        },
+        "rolling4Q": {
+          "sales": 169,
+          "salesVariation": "1 %",
+          "activeListings": 130,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 2257500,
+          "medianPriceVariation": "7 %",
+          "avgDaysOnMarket": 97,
+          "avgDaysOnMarketVariation": -1
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 14,
+          "salesVariation": null,
+          "activeListings": 71,
+          "activeListingsVariation": "-20 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 68,
+          "salesVariation": "-6 %",
+          "activeListings": 76,
+          "activeListingsVariation": "-6 %",
+          "medianPrice": 950481,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 121,
+          "avgDaysOnMarketVariation": 49
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 1,
+          "salesVariation": null,
+          "activeListings": 15,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 8,
+          "salesVariation": null,
+          "activeListings": 9,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "16-cote-saint-luc.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/cote-saint-luc",
+      "geography": "C&#xF4;te-Saint-Luc, Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 53,
+          "salesVariation": "-19 %",
+          "newListings": 130,
+          "newListingsVariation": "4 %",
+          "activeListings": 177,
+          "activeListingsVariation": "14 %",
+          "volumeThousands": 44241,
+          "volumeVariation": "-17 %"
+        },
+        "rolling4Q": {
+          "sales": 218,
+          "salesVariation": "-22 %",
+          "newListings": 500,
+          "newListingsVariation": "-5 %",
+          "activeListings": 143,
+          "activeListingsVariation": "-4 %",
+          "volumeThousands": 177009,
+          "volumeVariation": "-19 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 25,
+          "salesVariation": null,
+          "activeListings": 63,
+          "activeListingsVariation": "26 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 92,
+          "salesVariation": "-19 %",
+          "activeListings": 48,
+          "activeListingsVariation": "-5 %",
+          "medianPrice": 969937,
+          "medianPriceVariation": "8 %",
+          "avgDaysOnMarket": 50,
+          "avgDaysOnMarketVariation": -8
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 28,
+          "salesVariation": null,
+          "activeListings": 108,
+          "activeListingsVariation": "11 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 118,
+          "salesVariation": "-26 %",
+          "activeListings": 91,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 567812,
+          "medianPriceVariation": "8 %",
+          "avgDaysOnMarket": 75,
+          "avgDaysOnMarketVariation": 4
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 0,
+          "salesVariation": null,
+          "activeListings": 5,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 8,
+          "salesVariation": null,
+          "activeListings": 4,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "17-montreal-cote-des-neiges-notre-dame-de-grace.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-cote-des-neiges-notre-dame-de-grace",
+      "geography": "Montréal (C&#xF4;te-des-Neiges/Notre-Dame-de-Gr&#xE2;ce), Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 181,
+          "salesVariation": "-5 %",
+          "newListings": 463,
+          "newListingsVariation": "7 %",
+          "activeListings": 592,
+          "activeListingsVariation": "22 %",
+          "volumeThousands": 161845,
+          "volumeVariation": "-3 %"
+        },
+        "rolling4Q": {
+          "sales": 841,
+          "salesVariation": "-6 %",
+          "newListings": 1811,
+          "newListingsVariation": "9 %",
+          "activeListings": 552,
+          "activeListingsVariation": "21 %",
+          "volumeThousands": 752256,
+          "volumeVariation": "-1 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 42,
+          "salesVariation": "-19 %",
+          "activeListings": 109,
+          "activeListingsVariation": "25 %",
+          "medianPrice": 1289500,
+          "medianPriceVariation": "10 %",
+          "avgDaysOnMarket": 50,
+          "avgDaysOnMarketVariation": -4
+        },
+        "rolling4Q": {
+          "sales": 203,
+          "salesVariation": "0 %",
+          "activeListings": 95,
+          "activeListingsVariation": "17 %",
+          "medianPrice": 1278875,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 47,
+          "avgDaysOnMarketVariation": -10
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 99,
+          "salesVariation": "4 %",
+          "activeListings": 369,
+          "activeListingsVariation": "27 %",
+          "medianPrice": 562000,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 71,
+          "avgDaysOnMarketVariation": 13
+        },
+        "rolling4Q": {
+          "sales": 464,
+          "salesVariation": "-13 %",
+          "activeListings": 345,
+          "activeListingsVariation": "28 %",
+          "medianPrice": 546875,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 61,
+          "avgDaysOnMarketVariation": 2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 40,
+          "salesVariation": "-9 %",
+          "activeListings": 114,
+          "activeListingsVariation": "8 %",
+          "medianPrice": 944500,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 60,
+          "avgDaysOnMarketVariation": 12
+        },
+        "rolling4Q": {
+          "sales": 174,
+          "salesVariation": "9 %",
+          "activeListings": 111,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 943486,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 69,
+          "avgDaysOnMarketVariation": 4
+        }
+      }
+    },
+    {
+      "sourceFile": "18-montreal-lasalle.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-lasalle",
+      "geography": "Montréal (LaSalle), Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 127,
+          "salesVariation": "9 %",
+          "newListings": 248,
+          "newListingsVariation": "6 %",
+          "activeListings": 329,
+          "activeListingsVariation": "8 %",
+          "volumeThousands": 86172,
+          "volumeVariation": "17 %"
+        },
+        "rolling4Q": {
+          "sales": 553,
+          "salesVariation": "-8 %",
+          "newListings": 995,
+          "newListingsVariation": "0 %",
+          "activeListings": 319,
+          "activeListingsVariation": "16 %",
+          "volumeThousands": 374648,
+          "volumeVariation": "-3 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 22,
+          "salesVariation": null,
+          "activeListings": 54,
+          "activeListingsVariation": "5 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 94,
+          "salesVariation": "2 %",
+          "activeListings": 55,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 751875,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 96,
+          "avgDaysOnMarketVariation": 29
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 60,
+          "salesVariation": "-3 %",
+          "activeListings": 199,
+          "activeListingsVariation": "11 %",
+          "medianPrice": 449500,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 93,
+          "avgDaysOnMarketVariation": 38
+        },
+        "rolling4Q": {
+          "sales": 270,
+          "salesVariation": "-14 %",
+          "activeListings": 190,
+          "activeListingsVariation": "18 %",
+          "medianPrice": 449750,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 70,
+          "avgDaysOnMarketVariation": 8
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 45,
+          "salesVariation": "4 %",
+          "activeListings": 76,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 880000,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 35,
+          "avgDaysOnMarketVariation": -26
+        },
+        "rolling4Q": {
+          "sales": 189,
+          "salesVariation": "-4 %",
+          "activeListings": 72,
+          "activeListingsVariation": "16 %",
+          "medianPrice": 907875,
+          "medianPriceVariation": "8 %",
+          "avgDaysOnMarket": 53,
+          "avgDaysOnMarketVariation": -2
+        }
+      }
+    },
+    {
+      "sourceFile": "19-montreal-mercier-hochelaga-maisonneuve.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-mercier-hochelaga-maisonneuve",
+      "geography": "Montréal (Mercier/Hochelaga-Maisonneuve), Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 205,
+          "salesVariation": "-34 %",
+          "newListings": 499,
+          "newListingsVariation": "-1 %",
+          "activeListings": 545,
+          "activeListingsVariation": "24 %",
+          "volumeThousands": 125699,
+          "volumeVariation": "-32 %"
+        },
+        "rolling4Q": {
+          "sales": 1188,
+          "salesVariation": "-12 %",
+          "newListings": 2116,
+          "newListingsVariation": "3 %",
+          "activeListings": 499,
+          "activeListingsVariation": "16 %",
+          "volumeThousands": 721511,
+          "volumeVariation": "-7 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 25,
+          "salesVariation": null,
+          "activeListings": 53,
+          "activeListingsVariation": "20 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 141,
+          "salesVariation": "-25 %",
+          "activeListings": 44,
+          "activeListingsVariation": "-8 %",
+          "medianPrice": 619625,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 34,
+          "avgDaysOnMarketVariation": 0
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 103,
+          "salesVariation": "-38 %",
+          "activeListings": 297,
+          "activeListingsVariation": "32 %",
+          "medianPrice": 415000,
+          "medianPriceVariation": "-3 %",
+          "avgDaysOnMarket": 43,
+          "avgDaysOnMarketVariation": 9
+        },
+        "rolling4Q": {
+          "sales": 646,
+          "salesVariation": "-15 %",
+          "activeListings": 271,
+          "activeListingsVariation": "29 %",
+          "medianPrice": 425125,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 40,
+          "avgDaysOnMarketVariation": 2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 77,
+          "salesVariation": "-23 %",
+          "activeListings": 194,
+          "activeListingsVariation": "13 %",
+          "medianPrice": 800000,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 65,
+          "avgDaysOnMarketVariation": 9
+        },
+        "rolling4Q": {
+          "sales": 401,
+          "salesVariation": "0 %",
+          "activeListings": 182,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 824750,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 49,
+          "avgDaysOnMarketVariation": -4
+        }
+      }
+    },
+    {
+      "sourceFile": "20-montreal-pierrefonds-roxboro.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-pierrefonds-roxboro",
+      "geography": "Montréal (Pierrefonds-Roxboro), Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 127,
+          "salesVariation": "-16 %",
+          "newListings": 266,
+          "newListingsVariation": "6 %",
+          "activeListings": 258,
+          "activeListingsVariation": "10 %",
+          "volumeThousands": 80073,
+          "volumeVariation": "-23 %"
+        },
+        "rolling4Q": {
+          "sales": 558,
+          "salesVariation": "-8 %",
+          "newListings": 1018,
+          "newListingsVariation": "2 %",
+          "activeListings": 241,
+          "activeListingsVariation": "10 %",
+          "volumeThousands": 351140,
+          "volumeVariation": "-8 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 95,
+          "salesVariation": "-22 %",
+          "activeListings": 170,
+          "activeListingsVariation": "8 %",
+          "medianPrice": 635000,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 33,
+          "avgDaysOnMarketVariation": -6
+        },
+        "rolling4Q": {
+          "sales": 394,
+          "salesVariation": "-12 %",
+          "activeListings": 150,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 645325,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 39,
+          "avgDaysOnMarketVariation": -2
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 28,
+          "salesVariation": null,
+          "activeListings": 79,
+          "activeListingsVariation": "21 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 147,
+          "salesVariation": "5 %",
+          "activeListings": 79,
+          "activeListingsVariation": "43 %",
+          "medianPrice": 380625,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 61,
+          "avgDaysOnMarketVariation": 10
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 4,
+          "salesVariation": null,
+          "activeListings": 9,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 17,
+          "salesVariation": null,
+          "activeListings": 11,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "21-pointe-claire.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/pointe-claire",
+      "geography": "Pointe-Claire, Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 95,
+          "salesVariation": "18 %",
+          "newListings": 164,
+          "newListingsVariation": "0 %",
+          "activeListings": 185,
+          "activeListingsVariation": "13 %",
+          "volumeThousands": 77622,
+          "volumeVariation": "27 %"
+        },
+        "rolling4Q": {
+          "sales": 350,
+          "salesVariation": "-4 %",
+          "newListings": 669,
+          "newListingsVariation": "3 %",
+          "activeListings": 182,
+          "activeListingsVariation": "23 %",
+          "volumeThousands": 274676,
+          "volumeVariation": "-2 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 64,
+          "salesVariation": "18 %",
+          "activeListings": 84,
+          "activeListingsVariation": "9 %",
+          "medianPrice": 759500,
+          "medianPriceVariation": "-4 %",
+          "avgDaysOnMarket": 29,
+          "avgDaysOnMarketVariation": -9
+        },
+        "rolling4Q": {
+          "sales": 230,
+          "salesVariation": "-12 %",
+          "activeListings": 80,
+          "activeListingsVariation": "2 %",
+          "medianPrice": 741050,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 42,
+          "avgDaysOnMarketVariation": 6
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 31,
+          "salesVariation": "19 %",
+          "activeListings": 100,
+          "activeListingsVariation": "19 %",
+          "medianPrice": 582500,
+          "medianPriceVariation": "-5 %",
+          "avgDaysOnMarket": 78,
+          "avgDaysOnMarketVariation": 11
+        },
+        "rolling4Q": {
+          "sales": 116,
+          "salesVariation": "13 %",
+          "activeListings": 98,
+          "activeListingsVariation": "48 %",
+          "medianPrice": 567562,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 66,
+          "avgDaysOnMarketVariation": -5
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 0,
+          "salesVariation": null,
+          "activeListings": 1,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 4,
+          "salesVariation": null,
+          "activeListings": 2,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "22-repentigny-repentigny.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/repentigny-repentigny",
+      "geography": "Repentigny (Repentigny), Province de Québec",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 174,
+          "salesVariation": "-5 %",
+          "newListings": 277,
+          "newListingsVariation": "9 %",
+          "activeListings": 228,
+          "activeListingsVariation": "39 %",
+          "volumeThousands": 101218,
+          "volumeVariation": "-4 %"
+        },
+        "rolling4Q": {
+          "sales": 819,
+          "salesVariation": "-2 %",
+          "newListings": 1189,
+          "newListingsVariation": "12 %",
+          "activeListings": 217,
+          "activeListingsVariation": "21 %",
+          "volumeThousands": 467243,
+          "volumeVariation": "3 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 122,
+          "salesVariation": "0 %",
+          "activeListings": 134,
+          "activeListingsVariation": "32 %",
+          "medianPrice": 598000,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 34,
+          "avgDaysOnMarketVariation": 12
+        },
+        "rolling4Q": {
+          "sales": 562,
+          "salesVariation": "-1 %",
+          "activeListings": 124,
+          "activeListingsVariation": "5 %",
+          "medianPrice": 595750,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 28,
+          "avgDaysOnMarketVariation": -9
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 49,
+          "salesVariation": "-14 %",
+          "activeListings": 82,
+          "activeListingsVariation": "51 %",
+          "medianPrice": 320000,
+          "medianPriceVariation": "-15 %",
+          "avgDaysOnMarket": 59,
+          "avgDaysOnMarketVariation": 24
+        },
+        "rolling4Q": {
+          "sales": 241,
+          "salesVariation": "-5 %",
+          "activeListings": 82,
+          "activeListingsVariation": "49 %",
+          "medianPrice": 336625,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 47,
+          "avgDaysOnMarketVariation": 2
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 3,
+          "salesVariation": null,
+          "activeListings": 11,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 16,
+          "salesVariation": null,
+          "activeListings": 9,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "23-vaudreuil-soulanges.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/vaudreuil-soulanges",
+      "geography": "Vaudreuil-Soulanges",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 485,
+          "salesVariation": "-11 %",
+          "newListings": 855,
+          "newListingsVariation": "3 %",
+          "activeListings": 891,
+          "activeListingsVariation": "4 %",
+          "volumeThousands": 304029,
+          "volumeVariation": "-13 %"
+        },
+        "rolling4Q": {
+          "sales": 2016,
+          "salesVariation": "-6 %",
+          "newListings": 3308,
+          "newListingsVariation": "0 %",
+          "activeListings": 844,
+          "activeListingsVariation": "0 %",
+          "volumeThousands": 1238381,
+          "volumeVariation": "-5 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 368,
+          "salesVariation": "-6 %",
+          "activeListings": 610,
+          "activeListingsVariation": "6 %",
+          "medianPrice": 629600,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 44,
+          "avgDaysOnMarketVariation": -3
+        },
+        "rolling4Q": {
+          "sales": 1442,
+          "salesVariation": "-5 %",
+          "activeListings": 567,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 623775,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 42,
+          "avgDaysOnMarketVariation": -11
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 99,
+          "salesVariation": "-27 %",
+          "activeListings": 242,
+          "activeListingsVariation": "3 %",
+          "medianPrice": 390000,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 62,
+          "avgDaysOnMarketVariation": 9
+        },
+        "rolling4Q": {
+          "sales": 500,
+          "salesVariation": "-10 %",
+          "activeListings": 238,
+          "activeListingsVariation": "0 %",
+          "medianPrice": 378049,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 66,
+          "avgDaysOnMarketVariation": 7
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 16,
+          "salesVariation": null,
+          "activeListings": 28,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 63,
+          "salesVariation": "8 %",
+          "activeListings": 26,
+          "activeListingsVariation": null,
+          "medianPrice": 709250,
+          "medianPriceVariation": "19 %",
+          "avgDaysOnMarket": 75,
+          "avgDaysOnMarketVariation": 18
+        }
+      }
+    },
+    {
+      "sourceFile": "extra-montreal-ahuntsic-cartierville.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ahuntsic-cartierville",
+      "geography": "Montréal (Ahuntsic-Cartierville), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 185,
+          "salesVariation": "-3 %",
+          "newListings": 421,
+          "newListingsVariation": "24 %",
+          "activeListings": 469,
+          "activeListingsVariation": "40 %",
+          "volumeThousands": 145088,
+          "volumeVariation": "10 %"
+        },
+        "rolling4Q": {
+          "sales": 885,
+          "salesVariation": "-5 %",
+          "newListings": 1634,
+          "newListingsVariation": "19 %",
+          "activeListings": 408,
+          "activeListingsVariation": "25 %",
+          "volumeThousands": 679207,
+          "volumeVariation": "2 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 44,
+          "salesVariation": "-2 %",
+          "activeListings": 102,
+          "activeListingsVariation": "15 %",
+          "medianPrice": 917500,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 31,
+          "avgDaysOnMarketVariation": -17
+        },
+        "rolling4Q": {
+          "sales": 202,
+          "salesVariation": "-10 %",
+          "activeListings": 97,
+          "activeListingsVariation": "7 %",
+          "medianPrice": 924625,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 55,
+          "avgDaysOnMarketVariation": 5
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 70,
+          "salesVariation": "-30 %",
+          "activeListings": 229,
+          "activeListingsVariation": "46 %",
+          "medianPrice": 420000,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 52,
+          "avgDaysOnMarketVariation": -6
+        },
+        "rolling4Q": {
+          "sales": 392,
+          "salesVariation": "-15 %",
+          "activeListings": 194,
+          "activeListingsVariation": "36 %",
+          "medianPrice": 422750,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 52,
+          "avgDaysOnMarketVariation": 0
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 71,
+          "salesVariation": "54 %",
+          "activeListings": 137,
+          "activeListingsVariation": "55 %",
+          "medianPrice": 935000,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 42,
+          "avgDaysOnMarketVariation": -13
+        },
+        "rolling4Q": {
+          "sales": 291,
+          "salesVariation": "15 %",
+          "activeListings": 116,
+          "activeListingsVariation": "26 %",
+          "medianPrice": 920000,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 39,
+          "avgDaysOnMarketVariation": -25
+        }
+      }
+    },
+    {
+      "sourceFile": "extra-montreal-rosemont-la-petite-patrie.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-rosemont-la-petite-patrie",
+      "geography": "Montréal (Rosemont/La Petite-Patrie), Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 209,
+          "salesVariation": "-23 %",
+          "newListings": 451,
+          "newListingsVariation": "8 %",
+          "activeListings": 421,
+          "activeListingsVariation": "22 %",
+          "volumeThousands": 165025,
+          "volumeVariation": "-25 %"
+        },
+        "rolling4Q": {
+          "sales": 1117,
+          "salesVariation": "-6 %",
+          "newListings": 1877,
+          "newListingsVariation": "7 %",
+          "activeListings": 393,
+          "activeListingsVariation": "12 %",
+          "volumeThousands": 875607,
+          "volumeVariation": "-2 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 19,
+          "salesVariation": null,
+          "activeListings": 40,
+          "activeListingsVariation": "-2 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 102,
+          "salesVariation": "-1 %",
+          "activeListings": 37,
+          "activeListingsVariation": "-5 %",
+          "medianPrice": 1103250,
+          "medianPriceVariation": "3 %",
+          "avgDaysOnMarket": 39,
+          "avgDaysOnMarketVariation": -15
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 125,
+          "salesVariation": "-17 %",
+          "activeListings": 240,
+          "activeListingsVariation": "37 %",
+          "medianPrice": 563200,
+          "medianPriceVariation": "0 %",
+          "avgDaysOnMarket": 40,
+          "avgDaysOnMarketVariation": 5
+        },
+        "rolling4Q": {
+          "sales": 676,
+          "salesVariation": "-9 %",
+          "activeListings": 217,
+          "activeListingsVariation": "23 %",
+          "medianPrice": 560475,
+          "medianPriceVariation": "4 %",
+          "avgDaysOnMarket": 37,
+          "avgDaysOnMarketVariation": 1
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 65,
+          "salesVariation": "-24 %",
+          "activeListings": 140,
+          "activeListingsVariation": "9 %",
+          "medianPrice": 950000,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 39,
+          "avgDaysOnMarketVariation": 3
+        },
+        "rolling4Q": {
+          "sales": 339,
+          "salesVariation": "-1 %",
+          "activeListings": 137,
+          "activeListingsVariation": "3 %",
+          "medianPrice": 986625,
+          "medianPriceVariation": "7 %",
+          "avgDaysOnMarket": 45,
+          "avgDaysOnMarketVariation": -4
+        }
+      }
+    },
+    {
+      "sourceFile": "extra-montreal-ouest.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ouest",
+      "geography": "Montréal-Ouest, Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 9,
+          "salesVariation": null,
+          "newListings": 19,
+          "newListingsVariation": null,
+          "activeListings": 34,
+          "activeListingsVariation": "17 %",
+          "volumeThousands": null,
+          "volumeVariation": null
+        },
+        "rolling4Q": {
+          "sales": 44,
+          "salesVariation": "-6 %",
+          "newListings": 81,
+          "newListingsVariation": "-3 %",
+          "activeListings": 27,
+          "activeListingsVariation": null,
+          "volumeThousands": 50399,
+          "volumeVariation": "-9 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 8,
+          "salesVariation": null,
+          "activeListings": 18,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 37,
+          "salesVariation": "-7 %",
+          "activeListings": 14,
+          "activeListingsVariation": null,
+          "medianPrice": 1215625,
+          "medianPriceVariation": "5 %",
+          "avgDaysOnMarket": 65,
+          "avgDaysOnMarketVariation": -8
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 1,
+          "salesVariation": null,
+          "activeListings": 10,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 5,
+          "salesVariation": null,
+          "activeListings": 8,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 0,
+          "salesVariation": null,
+          "activeListings": 5,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 2,
+          "salesVariation": null,
+          "activeListings": 3,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    },
+    {
+      "sourceFile": "extra-hampstead.html",
+      "sourceUrl": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/hampstead",
+      "geography": "Hampstead, Montréal (&#xCE;le)",
+      "period": "T3 2026",
+      "accessedAt": "2026-12-11",
+      "residential": {
+        "quarter": {
+          "sales": 15,
+          "salesVariation": null,
+          "newListings": 22,
+          "newListingsVariation": null,
+          "activeListings": 38,
+          "activeListingsVariation": "-15 %",
+          "volumeThousands": null,
+          "volumeVariation": null
+        },
+        "rolling4Q": {
+          "sales": 48,
+          "salesVariation": "-9 %",
+          "newListings": 110,
+          "newListingsVariation": "5 %",
+          "activeListings": 43,
+          "activeListingsVariation": "7 %",
+          "volumeThousands": 101600,
+          "volumeVariation": "-1 %"
+        }
+      },
+      "singleFamily": {
+        "quarter": {
+          "sales": 12,
+          "salesVariation": null,
+          "activeListings": 31,
+          "activeListingsVariation": "-20 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 39,
+          "salesVariation": "-20 %",
+          "activeListings": 35,
+          "activeListingsVariation": "2 %",
+          "medianPrice": 1859375,
+          "medianPriceVariation": "6 %",
+          "avgDaysOnMarket": 93,
+          "avgDaysOnMarketVariation": 10
+        }
+      },
+      "condo": {
+        "quarter": {
+          "sales": 0,
+          "salesVariation": null,
+          "activeListings": 3,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 3,
+          "salesVariation": null,
+          "activeListings": 3,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      },
+      "plex2to5": {
+        "quarter": {
+          "sales": 3,
+          "salesVariation": null,
+          "activeListings": 4,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        },
+        "rolling4Q": {
+          "sales": 6,
+          "salesVariation": null,
+          "activeListings": 4,
+          "activeListingsVariation": null,
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "region": {
+    "key": "rosemont-la-petite-patrie",
+    "publicName": "Rosemont–La Petite-Patrie",
+    "canonical": "https://www.courtierducoin.ca/secteurs/rosemont-la-petite-patrie/",
+    "marketingHost": "rosemont.courtierducoin.ca"
+  },
+  "snapshot": {
+    "period": "T3 2026",
+    "rollingPeriod": "Cumul des 4 derniers trimestres",
+    "accessedAt": "2026-12-11",
+    "geography": "Montréal (Rosemont/La Petite-Patrie), publiée par Centris",
+    "granularityNote": "Les données couvrent l’arrondissement de Rosemont–La Petite-Patrie. Elles ne décrivent ni une rue ni une propriété précise. Les valeurs masquées pour volume insuffisant restent nulles."
+  },
+  "residential": {
+    "quarter": {
+      "sales": 209,
+      "salesVariation": "-23 %",
+      "newListings": 451,
+      "newListingsVariation": "8 %",
+      "activeListings": 421,
+      "activeListingsVariation": "22 %",
+      "volumeThousands": 165025,
+      "volumeVariation": "-25 %"
+    },
+    "rolling4Q": {
+      "sales": 1117,
+      "salesVariation": "-6 %",
+      "newListings": 1877,
+      "newListingsVariation": "7 %",
+      "activeListings": 393,
+      "activeListingsVariation": "12 %",
+      "volumeThousands": 875607,
+      "volumeVariation": "-2 %"
+    }
+  },
+  "singleFamily": {
+    "quarter": {
+      "sales": 19,
+      "salesVariation": null,
+      "activeListings": 40,
+      "activeListingsVariation": "-2 %",
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
+    },
+    "rolling4Q": {
+      "sales": 102,
+      "salesVariation": "-1 %",
+      "activeListings": 37,
+      "activeListingsVariation": "-5 %",
+      "medianPrice": 1103250,
+      "medianPriceVariation": "3 %",
+      "avgDaysOnMarket": 39,
+      "avgDaysOnMarketVariation": -15
+    }
+  },
+  "condo": {
+    "quarter": {
+      "sales": 125,
+      "salesVariation": "-17 %",
+      "activeListings": 240,
+      "activeListingsVariation": "37 %",
+      "medianPrice": 563200,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 40,
+      "avgDaysOnMarketVariation": 5
+    },
+    "rolling4Q": {
+      "sales": 676,
+      "salesVariation": "-9 %",
+      "activeListings": 217,
+      "activeListingsVariation": "23 %",
+      "medianPrice": 560475,
+      "medianPriceVariation": "4 %",
+      "avgDaysOnMarket": 37,
+      "avgDaysOnMarketVariation": 1
+    }
+  },
+  "plex2to5": {
+    "quarter": {
+      "sales": 65,
+      "salesVariation": "-24 %",
+      "activeListings": 140,
+      "activeListingsVariation": "9 %",
+      "medianPrice": 950000,
+      "medianPriceVariation": "1 %",
+      "avgDaysOnMarket": 39,
+      "avgDaysOnMarketVariation": 3
+    },
+    "rolling4Q": {
+      "sales": 339,
+      "salesVariation": "-1 %",
+      "activeListings": 137,
+      "activeListingsVariation": "3 %",
+      "medianPrice": 986625,
+      "medianPriceVariation": "7 %",
+      "avgDaysOnMarket": 45,
+      "avgDaysOnMarketVariation": -4
+    }
+  },
+  "sources": [
+    {
+      "id": "centris-rosemont-t3-2026",
+      "publisher": "Centris",
+      "title": "Montréal (Rosemont/La Petite-Patrie) — statistiques immobilières",
+      "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-rosemont-la-petite-patrie",
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
+    }
+  ],
+  "rules": {
+    "missingValue": null,
+    "noCombinedMedian": true,
+    "notAnAutomatedValuation": true,
+    "visibleStatisticsMustResolveFromThisFile": true
+  }
+}

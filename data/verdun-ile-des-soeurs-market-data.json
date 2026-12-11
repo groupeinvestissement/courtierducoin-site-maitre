@@ -6,66 +6,98 @@
     "marketingHost": "verdun.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-13",
+    "accessedAt": "2026-12-11",
     "geography": "Montréal (Verdun/Île-des-Sœurs), publiée par Centris",
     "granularityNote": "Centris publie Verdun et L’Île-des-Sœurs dans un même profil. Les données couvrent donc le nouveau secteur unifié; elles ne remplacent jamais une analyse par type de propriété et micro-marché."
   },
   "residential": {
     "quarter": {
-      "sales": 242,
-      "newListings": 435,
-      "activeListings": 463,
-      "volumeThousands": 199633
+      "sales": 166,
+      "salesVariation": "-7 %",
+      "newListings": 361,
+      "newListingsVariation": "-6 %",
+      "activeListings": 454,
+      "activeListingsVariation": "6 %",
+      "volumeThousands": 134683,
+      "volumeVariation": "-14 %"
     },
     "rolling4Q": {
-      "sales": 806,
-      "newListings": 1586,
-      "activeListings": 432,
-      "volumeThousands": 666566
+      "sales": 790,
+      "salesVariation": "-3 %",
+      "newListings": 1556,
+      "newListingsVariation": "6 %",
+      "activeListings": 437,
+      "activeListingsVariation": "18 %",
+      "volumeThousands": 640352,
+      "volumeVariation": "0 %"
     }
   },
   "singleFamily": {
     "quarter": {
-      "sales": 35,
+      "sales": 22,
+      "salesVariation": null,
       "activeListings": 35,
-      "medianPrice": 1250000,
-      "avgDaysOnMarket": 40
+      "activeListingsVariation": "20 %",
+      "medianPrice": null,
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
     },
     "rolling4Q": {
       "sales": 98,
-      "activeListings": 30,
-      "medianPrice": 1285625,
-      "avgDaysOnMarket": 41
+      "salesVariation": "6 %",
+      "activeListings": 31,
+      "activeListingsVariation": "-6 %",
+      "medianPrice": 1225000,
+      "medianPriceVariation": "5 %",
+      "avgDaysOnMarket": 33,
+      "avgDaysOnMarketVariation": -27
     }
   },
   "condo": {
     "quarter": {
-      "sales": 178,
-      "activeListings": 377,
-      "medianPrice": 575000,
-      "avgDaysOnMarket": 57
+      "sales": 123,
+      "salesVariation": "-6 %",
+      "activeListings": 365,
+      "activeListingsVariation": "5 %",
+      "medianPrice": 617000,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 61,
+      "avgDaysOnMarketVariation": 3
     },
     "rolling4Q": {
-      "sales": 596,
-      "activeListings": 352,
-      "medianPrice": 602266,
-      "avgDaysOnMarket": 59
+      "sales": 586,
+      "salesVariation": "-5 %",
+      "activeListings": 355,
+      "activeListingsVariation": "24 %",
+      "medianPrice": 601750,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 60,
+      "avgDaysOnMarketVariation": 6
     }
   },
   "plex2to5": {
     "quarter": {
-      "sales": 29,
-      "activeListings": 50,
+      "sales": 21,
+      "salesVariation": null,
+      "activeListings": 54,
+      "activeListingsVariation": "8 %",
       "medianPrice": null,
-      "avgDaysOnMarket": null
+      "medianPriceVariation": null,
+      "avgDaysOnMarket": null,
+      "avgDaysOnMarketVariation": null
     },
     "rolling4Q": {
-      "sales": 112,
-      "activeListings": 48,
-      "medianPrice": 938262,
-      "avgDaysOnMarket": 44
+      "sales": 106,
+      "salesVariation": "0 %",
+      "activeListings": 49,
+      "activeListingsVariation": "-2 %",
+      "medianPrice": 947762,
+      "medianPriceVariation": "-3 %",
+      "avgDaysOnMarket": 47,
+      "avgDaysOnMarketVariation": 5
     }
   },
   "microMarkets": [
@@ -81,12 +113,12 @@
   },
   "sources": [
     {
-      "id": "centris-verdun-ids-t2-2026",
+      "id": "centris-verdun-ids-t3-2026",
       "publisher": "Centris",
       "title": "Montréal (Verdun/Île-des-Sœurs) — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-verdun-ile-des-soeurs",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-13",
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
       "supports": [
         "residential",
         "singleFamily",
@@ -100,7 +132,7 @@
       "publisher": "Ville de Montréal",
       "title": "Verdun",
       "url": "https://montreal.ca/apropos/verdun",
-      "accessedAt": "2026-08-13",
+      "accessedAt": "2026-12-11",
       "supports": [
         "visualDirection",
         "microMarkets",

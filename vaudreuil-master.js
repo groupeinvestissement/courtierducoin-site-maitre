@@ -120,7 +120,7 @@
 
   const getPath = (object, path) => path.split('.').reduce((value, key) => value?.[key], object);
   const renderStat = (element, value) => {
-    if (value === null || value === undefined) { element.textContent = 'Non publié — volume insuffisant'; return; }
+    if (value === null || value === undefined) { element.textContent = document.documentElement.lang.toLowerCase().startsWith('en') ? 'Q3 data not published' : 'Donnée T3 non publiée'; return; }
     const formatted = new Intl.NumberFormat('fr-CA').format(value).replace(/\u00a0/g, ' ');
     element.textContent = element.dataset.format === 'currency' ? `${formatted} $` : element.dataset.format === 'days' ? `${formatted} jours` : formatted;
   };

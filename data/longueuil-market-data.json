@@ -6,49 +6,137 @@
     "marketingHost": "longueuil.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-12",
+    "accessedAt": "2026-12-11",
     "geography": "Longueuil (Le Vieux-Longueuil), Montérégie, publiée par Centris",
     "granularityNote": "Centris publie séparément Le Vieux-Longueuil, Saint-Hubert et Greenfield Park. Les chiffres affichés ici couvrent uniquement Le Vieux-Longueuil et ne doivent pas être présentés comme une moyenne de toute la ville."
   },
   "residential": {
-    "quarter": {"sales": 439, "newListings": 639, "activeListings": 477, "volumeThousands": 261140},
-    "rolling4Q": {"sales": 1421, "newListings": 2137, "activeListings": 410, "volumeThousands": 854759}
+    "quarter": {
+      "sales": 283,
+      "salesVariation": "-9 %",
+      "newListings": 489,
+      "newListingsVariation": "-1 %",
+      "activeListings": 453,
+      "activeListingsVariation": "20 %",
+      "volumeThousands": 172810,
+      "volumeVariation": "-8 %"
+    },
+    "rolling4Q": {
+      "sales": 1389,
+      "salesVariation": "0 %",
+      "newListings": 2125,
+      "newListingsVariation": "12 %",
+      "activeListings": 429,
+      "activeListingsVariation": "20 %",
+      "volumeThousands": 838078,
+      "volumeVariation": "4 %"
+    }
   },
   "singleFamily": {
-    "quarter": {"sales": 178, "activeListings": 134, "medianPrice": 628000, "avgDaysOnMarket": 20},
-    "rolling4Q": {"sales": 549, "activeListings": 119, "medianPrice": 617000, "avgDaysOnMarket": 29}
+    "quarter": {
+      "sales": 116,
+      "salesVariation": "-5 %",
+      "activeListings": 132,
+      "activeListingsVariation": "6 %",
+      "medianPrice": 625000,
+      "medianPriceVariation": "0 %",
+      "avgDaysOnMarket": 35,
+      "avgDaysOnMarketVariation": 13
+    },
+    "rolling4Q": {
+      "sales": 541,
+      "salesVariation": "0 %",
+      "activeListings": 121,
+      "activeListingsVariation": "7 %",
+      "medianPrice": 616500,
+      "medianPriceVariation": "4 %",
+      "avgDaysOnMarket": 32,
+      "avgDaysOnMarketVariation": -2
+    }
   },
   "condo": {
-    "quarter": {"sales": 189, "activeListings": 232, "medianPrice": 385000, "avgDaysOnMarket": 42},
-    "rolling4Q": {"sales": 603, "activeListings": 198, "medianPrice": 383000, "avgDaysOnMarket": 43}
+    "quarter": {
+      "sales": 116,
+      "salesVariation": "-10 %",
+      "activeListings": 221,
+      "activeListingsVariation": "32 %",
+      "medianPrice": 398500,
+      "medianPriceVariation": "5 %",
+      "avgDaysOnMarket": 47,
+      "avgDaysOnMarketVariation": 7
+    },
+    "rolling4Q": {
+      "sales": 589,
+      "salesVariation": "-1 %",
+      "activeListings": 211,
+      "activeListingsVariation": "31 %",
+      "medianPrice": 388250,
+      "medianPriceVariation": "1 %",
+      "avgDaysOnMarket": 45,
+      "avgDaysOnMarketVariation": 5
+    }
   },
   "plex2to5": {
-    "quarter": {"sales": 72, "activeListings": 111, "medianPrice": 853000, "avgDaysOnMarket": 34},
-    "rolling4Q": {"sales": 269, "activeListings": 92, "medianPrice": 835000, "avgDaysOnMarket": 39}
+    "quarter": {
+      "sales": 51,
+      "salesVariation": "-16 %",
+      "activeListings": 99,
+      "activeListingsVariation": "16 %",
+      "medianPrice": 840000,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 58,
+      "avgDaysOnMarketVariation": 12
+    },
+    "rolling4Q": {
+      "sales": 259,
+      "salesVariation": "1 %",
+      "activeListings": 95,
+      "activeListingsVariation": "15 %",
+      "medianPrice": 840250,
+      "medianPriceVariation": "7 %",
+      "avgDaysOnMarket": 43,
+      "avgDaysOnMarketVariation": -7
+    }
   },
-  "microMarkets": ["Vieux-Longueuil", "Saint-Hubert", "Greenfield Park", "LeMoyne", "Fatima", "Parcours-du-Cerf"],
+  "microMarkets": [
+    "Vieux-Longueuil",
+    "Saint-Hubert",
+    "Greenfield Park",
+    "LeMoyne",
+    "Fatima",
+    "Parcours-du-Cerf"
+  ],
   "localContext": {
     "propertyDiversityNote": "Longueuil comprend les arrondissements de Greenfield Park, Saint-Hubert et du Vieux-Longueuil. La ville combine patrimoine ancien, patrimoine moderne de banlieue, maisons unifamiliales, copropriétés et plex; chaque analyse doit respecter le secteur et la typologie."
   },
   "sources": [
     {
-      "id": "centris-vieux-longueuil-t2-2026",
+      "id": "centris-vieux-longueuil-t3-2026",
       "publisher": "Centris",
       "title": "Longueuil (Le Vieux-Longueuil) — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/monteregie/longueuil-le-vieux-longueuil",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-12",
-      "supports": ["residential", "singleFamily", "condo", "plex2to5"]
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "residential",
+        "singleFamily",
+        "condo",
+        "plex2to5"
+      ]
     },
     {
       "id": "longueuil-official-context",
       "publisher": "Ville de Longueuil",
       "title": "Histoire et aménagement de Longueuil",
       "url": "https://longueuil.quebec/fr/histoire-de-longueuil",
-      "accessedAt": "2026-08-12",
-      "supports": ["microMarkets", "visualDirection", "localContext"]
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "microMarkets",
+        "visualDirection",
+        "localContext"
+      ]
     }
   ],
   "rules": {

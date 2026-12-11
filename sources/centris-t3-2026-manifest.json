@@ -1,0 +1,33 @@
+{
+  "period": "T3 2026",
+  "accessedAt": "2026-12-11",
+  "sources": [
+    {"file":"01-laval.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/laval"},
+    {"file":"02-longueuil-le-vieux-longueuil.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/monteregie/longueuil-le-vieux-longueuil"},
+    {"file":"03-mont-royal.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/mont-royal"},
+    {"file":"04-montreal-anjou.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-anjou"},
+    {"file":"05-montreal-cote-des-neiges-notre-dame-de-grace.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-cote-des-neiges-notre-dame-de-grace"},
+    {"file":"06-montreal-lachine.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-lachine"},
+    {"file":"07-montreal-le-plateau-mont-royal.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-le-plateau-mont-royal"},
+    {"file":"08-montreal-le-sud-ouest.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-le-sud-ouest"},
+    {"file":"09-montreal-outremont.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-outremont"},
+    {"file":"10-montreal-saint-laurent.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-saint-laurent"},
+    {"file":"11-montreal-saint-leonard.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-saint-leonard"},
+    {"file":"12-montreal-verdun-ile-des-soeurs.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-verdun-ile-des-soeurs"},
+    {"file":"13-montreal-ville-marie.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ville-marie"},
+    {"file":"14-montreal-villeray-saint-michel-parc-extension.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-villeray-saint-michel-parc-extension"},
+    {"file":"15-westmount.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/westmount"},
+    {"file":"16-cote-saint-luc.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/cote-saint-luc"},
+    {"file":"17-montreal-cote-des-neiges-notre-dame-de-grace.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-cote-des-neiges-notre-dame-de-grace"},
+    {"file":"18-montreal-lasalle.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-lasalle"},
+    {"file":"19-montreal-mercier-hochelaga-maisonneuve.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-mercier-hochelaga-maisonneuve"},
+    {"file":"20-montreal-pierrefonds-roxboro.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-pierrefonds-roxboro"},
+    {"file":"21-pointe-claire.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/pointe-claire"},
+    {"file":"22-repentigny-repentigny.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/repentigny-repentigny"},
+    {"file":"23-vaudreuil-soulanges.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/vaudreuil-soulanges"},
+    {"file":"extra-montreal-ahuntsic-cartierville.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ahuntsic-cartierville"},
+    {"file":"extra-montreal-rosemont-la-petite-patrie.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-rosemont-la-petite-patrie"},
+    {"file":"extra-montreal-ouest.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/montreal-ouest"},
+    {"file":"extra-hampstead.html","url":"https://www.centris.ca/fr/outils/statistiques-immobilieres/montreal-ile/hampstead"}
+  ]
+}

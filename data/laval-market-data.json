@@ -6,66 +6,98 @@
     "marketingHost": "laval.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
+    "period": "T3 2026",
     "rollingPeriod": "Cumul des 4 derniers trimestres",
-    "accessedAt": "2026-08-11",
+    "accessedAt": "2026-12-11",
     "geography": "Région statistique Laval publiée par Centris",
     "granularityNote": "Les données couvrent Laval dans son ensemble. Elles ne décrivent ni un quartier, ni une rue, ni une propriété précise. Aucune médiane de quartiers n’est combinée ou extrapolée."
   },
   "residential": {
     "quarter": {
-      "sales": 1282,
-      "newListings": 1960,
-      "activeListings": 1566,
-      "volumeThousands": 840444
+      "sales": 848,
+      "salesVariation": "-15 %",
+      "newListings": 1660,
+      "newListingsVariation": "6 %",
+      "activeListings": 1545,
+      "activeListingsVariation": "10 %",
+      "volumeThousands": 559064,
+      "volumeVariation": "-10 %"
     },
     "rolling4Q": {
-      "sales": 4261,
-      "newListings": 6557,
-      "activeListings": 1415,
-      "volumeThousands": 2727609
+      "sales": 4098,
+      "salesVariation": "-8 %",
+      "newListings": 6635,
+      "newListingsVariation": "2 %",
+      "activeListings": 1446,
+      "activeListingsVariation": "5 %",
+      "volumeThousands": 2659150,
+      "volumeVariation": "-1 %"
     }
   },
   "singleFamily": {
     "quarter": {
-      "sales": 817,
-      "activeListings": 821,
-      "medianPrice": 634000,
-      "avgDaysOnMarket": 30
+      "sales": 547,
+      "salesVariation": "-8 %",
+      "activeListings": 792,
+      "activeListingsVariation": "17 %",
+      "medianPrice": 630000,
+      "medianPriceVariation": "5 %",
+      "avgDaysOnMarket": 36,
+      "avgDaysOnMarketVariation": -2
     },
     "rolling4Q": {
-      "sales": 2577,
-      "activeListings": 699,
-      "medianPrice": 622250,
-      "avgDaysOnMarket": 35
+      "sales": 2521,
+      "salesVariation": "-7 %",
+      "activeListings": 726,
+      "activeListingsVariation": "5 %",
+      "medianPrice": 629750,
+      "medianPriceVariation": "5 %",
+      "avgDaysOnMarket": 35,
+      "avgDaysOnMarketVariation": -3
     }
   },
   "condo": {
     "quarter": {
-      "sales": 367,
-      "activeListings": 613,
-      "medianPrice": 428000,
-      "avgDaysOnMarket": 54
+      "sales": 236,
+      "salesVariation": "-26 %",
+      "activeListings": 623,
+      "activeListingsVariation": "3 %",
+      "medianPrice": 439999,
+      "medianPriceVariation": "3 %",
+      "avgDaysOnMarket": 57,
+      "avgDaysOnMarketVariation": 3
     },
     "rolling4Q": {
-      "sales": 1351,
-      "activeListings": 591,
-      "medianPrice": 424475,
-      "avgDaysOnMarket": 53
+      "sales": 1262,
+      "salesVariation": "-11 %",
+      "activeListings": 596,
+      "activeListingsVariation": "7 %",
+      "medianPrice": 428349,
+      "medianPriceVariation": "3 %",
+      "avgDaysOnMarket": 54,
+      "avgDaysOnMarketVariation": -2
     }
   },
   "plex2to5": {
     "quarter": {
-      "sales": 98,
-      "activeListings": 129,
-      "medianPrice": 898000,
-      "avgDaysOnMarket": 42
+      "sales": 65,
+      "salesVariation": "-20 %",
+      "activeListings": 127,
+      "activeListingsVariation": "4 %",
+      "medianPrice": 890000,
+      "medianPriceVariation": "2 %",
+      "avgDaysOnMarket": 58,
+      "avgDaysOnMarketVariation": 7
     },
     "rolling4Q": {
-      "sales": 332,
-      "activeListings": 119,
-      "medianPrice": 866687,
-      "avgDaysOnMarket": 48
+      "sales": 314,
+      "salesVariation": "1 %",
+      "activeListings": 120,
+      "activeListingsVariation": "-2 %",
+      "medianPrice": 872625,
+      "medianPriceVariation": "5 %",
+      "avgDaysOnMarket": 50,
+      "avgDaysOnMarketVariation": -12
     }
   },
   "microMarkets": [
@@ -96,12 +128,12 @@
   },
   "sources": [
     {
-      "id": "centris-laval-t2-2026",
+      "id": "centris-laval-t3-2026",
       "publisher": "Centris",
       "title": "Laval — statistiques immobilières",
       "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/laval",
-      "period": "T2 2026 et cumul des 4 derniers trimestres",
-      "accessedAt": "2026-08-11",
+      "period": "T3 2026 et cumul des 4 derniers trimestres",
+      "accessedAt": "2026-12-11",
       "supports": [
         "residential",
         "singleFamily",
@@ -115,7 +147,7 @@
       "publisher": "Ville de Laval",
       "title": "Contexte et histoire de la fusion",
       "url": "https://www.laval.ca/culture/histoire-patrimoine/creation-laval/contexte-fusion/",
-      "accessedAt": "2026-08-11",
+      "accessedAt": "2026-12-11",
       "supports": [
         "historicalMicroMarkets"
       ]
@@ -125,7 +157,7 @@
       "publisher": "Ville de Laval",
       "title": "Lieux emblématiques",
       "url": "https://www.laval.ca/culture/histoire-patrimoine/patrimoine-lavallois/lieux-emblematiques/",
-      "accessedAt": "2026-08-11",
+      "accessedAt": "2026-12-11",
       "supports": [
         "officialPlaceReferences",
         "visualDirection"
@@ -136,7 +168,7 @@
       "publisher": "Ville de Laval",
       "title": "Évaluation foncière — rôle triennal 2025-2027",
       "url": "https://www.laval.ca/organisation-municipale/salle-presse/communiques-presse/evaluation-fonciere-role-triennal-2025-2027/",
-      "accessedAt": "2026-08-11",
+      "accessedAt": "2026-12-11",
       "supports": [
         "residentialContext"
       ]

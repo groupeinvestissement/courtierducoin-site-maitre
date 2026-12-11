@@ -6,8 +6,8 @@
     "marketingHost": "ouest-ile.courtierducoin.ca"
   },
   "snapshot": {
-    "period": "T2 2026",
-    "accessedAt": "2026-08-12",
+    "period": "T3 2026",
+    "accessedAt": "2026-12-11",
     "geography": "Deux repères Centris présentés séparément",
     "granularityNote": "Aucune moyenne ni médiane combinée n’est calculée pour l’Ouest-de-l’Île."
   },
@@ -18,68 +18,100 @@
       "granularityNote": "Pierrefonds-Roxboro sert de repère statistique vérifiable pour le nord de l’Ouest-de-l’Île. Ces données ne représentent pas automatiquement L’Île-Bizard ou Sainte-Geneviève et aucune moyenne combinée n’est calculée.",
       "residential": {
         "quarter": {
-          "sales": 159,
-          "newListings": 319,
-          "activeListings": 275,
-          "volumeThousands": 101951
+          "sales": 127,
+          "salesVariation": "-16 %",
+          "newListings": 266,
+          "newListingsVariation": "6 %",
+          "activeListings": 258,
+          "activeListingsVariation": "10 %",
+          "volumeThousands": 80073,
+          "volumeVariation": "-23 %"
         },
         "rolling4Q": {
-          "sales": 584,
-          "newListings": 1003,
-          "activeListings": 237,
-          "volumeThousands": 375068
+          "sales": 558,
+          "salesVariation": "-8 %",
+          "newListings": 1018,
+          "newListingsVariation": "2 %",
+          "activeListings": 241,
+          "activeListingsVariation": "10 %",
+          "volumeThousands": 351140,
+          "volumeVariation": "-8 %"
         }
       },
       "singleFamily": {
         "quarter": {
-          "sales": 115,
-          "activeListings": 177,
-          "medianPrice": 656000,
-          "avgDaysOnMarket": 34
+          "sales": 95,
+          "salesVariation": "-22 %",
+          "activeListings": 170,
+          "activeListingsVariation": "8 %",
+          "medianPrice": 635000,
+          "medianPriceVariation": "-2 %",
+          "avgDaysOnMarket": 33,
+          "avgDaysOnMarketVariation": -6
         },
         "rolling4Q": {
-          "sales": 422,
-          "activeListings": 148,
-          "medianPrice": 649325,
-          "avgDaysOnMarket": 40
+          "sales": 394,
+          "salesVariation": "-12 %",
+          "activeListings": 150,
+          "activeListingsVariation": "-1 %",
+          "medianPrice": 645325,
+          "medianPriceVariation": "1 %",
+          "avgDaysOnMarket": 39,
+          "avgDaysOnMarketVariation": -2
         }
       },
       "condo": {
         "quarter": {
-          "sales": 41,
-          "activeListings": 88,
-          "medianPrice": 375000,
-          "avgDaysOnMarket": 61
+          "sales": 28,
+          "salesVariation": null,
+          "activeListings": 79,
+          "activeListingsVariation": "21 %",
+          "medianPrice": null,
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
         },
         "rolling4Q": {
-          "sales": 146,
-          "activeListings": 76,
+          "sales": 147,
+          "salesVariation": "5 %",
+          "activeListings": 79,
+          "activeListingsVariation": "43 %",
           "medianPrice": 380625,
-          "avgDaysOnMarket": 62
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 61,
+          "avgDaysOnMarketVariation": 10
         }
       },
       "plex2to5": {
         "quarter": {
-          "sales": 3,
+          "sales": 4,
+          "salesVariation": null,
           "activeListings": 9,
+          "activeListingsVariation": null,
           "medianPrice": null,
-          "avgDaysOnMarket": null
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
         },
         "rolling4Q": {
-          "sales": 16,
-          "activeListings": 12,
+          "sales": 17,
+          "salesVariation": null,
+          "activeListings": 11,
+          "activeListingsVariation": null,
           "medianPrice": null,
-          "avgDaysOnMarket": null
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
         }
       },
       "sources": [
         {
-          "id": "centris-pierrefonds-roxboro-t2-2026",
+          "id": "centris-pierrefonds-roxboro-t3-2026",
           "publisher": "Centris",
           "title": "Montréal (Pierrefonds-Roxboro) — statistiques immobilières",
           "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/montreal-pierrefonds-roxboro",
-          "period": "T2 2026 et cumul des 4 derniers trimestres",
-          "accessedAt": "2026-08-12",
+          "period": "T3 2026 et cumul des 4 derniers trimestres",
+          "accessedAt": "2026-12-11",
           "supports": [
             "residential",
             "singleFamily",
@@ -92,7 +124,7 @@
           "publisher": "Ville de Montréal",
           "title": "Pierrefonds-Roxboro",
           "url": "https://montreal.ca/apropos/pierrefonds-roxboro",
-          "accessedAt": "2026-08-12",
+          "accessedAt": "2026-12-11",
           "supports": [
             "microMarkets",
             "visualDirection",
@@ -104,7 +136,7 @@
           "publisher": "Ville de Montréal",
           "title": "L’Île-Bizard–Sainte-Geneviève",
           "url": "https://montreal.ca/apropos/lile-bizard-sainte-genevieve",
-          "accessedAt": "2026-08-12",
+          "accessedAt": "2026-12-11",
           "supports": [
             "visualDirection",
             "localContext"
@@ -118,68 +150,100 @@
       "granularityNote": "Pointe-Claire sert de repère statistique vérifiable pour le sud de l’Ouest-de-l’Île. Ces données ne représentent pas automatiquement Beaconsfield, Dorval, Baie-d’Urfé ou Kirkland et aucune moyenne combinée n’est calculée.",
       "residential": {
         "quarter": {
-          "sales": 99,
-          "newListings": 201,
-          "activeListings": 225,
-          "volumeThousands": 76388
+          "sales": 95,
+          "salesVariation": "18 %",
+          "newListings": 164,
+          "newListingsVariation": "0 %",
+          "activeListings": 185,
+          "activeListingsVariation": "13 %",
+          "volumeThousands": 77622,
+          "volumeVariation": "27 %"
         },
         "rolling4Q": {
-          "sales": 336,
-          "newListings": 673,
-          "activeListings": 177,
-          "volumeThousands": 258753
+          "sales": 350,
+          "salesVariation": "-4 %",
+          "newListings": 669,
+          "newListingsVariation": "3 %",
+          "activeListings": 182,
+          "activeListingsVariation": "23 %",
+          "volumeThousands": 274676,
+          "volumeVariation": "-2 %"
         }
       },
       "singleFamily": {
         "quarter": {
-          "sales": 70,
-          "activeListings": 99,
-          "medianPrice": 747500,
-          "avgDaysOnMarket": 40
+          "sales": 64,
+          "salesVariation": "18 %",
+          "activeListings": 84,
+          "activeListingsVariation": "9 %",
+          "medianPrice": 759500,
+          "medianPriceVariation": "-4 %",
+          "avgDaysOnMarket": 29,
+          "avgDaysOnMarketVariation": -9
         },
         "rolling4Q": {
-          "sales": 221,
-          "activeListings": 79,
-          "medianPrice": 751174,
-          "avgDaysOnMarket": 44
+          "sales": 230,
+          "salesVariation": "-12 %",
+          "activeListings": 80,
+          "activeListingsVariation": "2 %",
+          "medianPrice": 741050,
+          "medianPriceVariation": "-1 %",
+          "avgDaysOnMarket": 42,
+          "avgDaysOnMarketVariation": 6
         }
       },
       "condo": {
         "quarter": {
-          "sales": 28,
-          "activeListings": 122,
-          "medianPrice": null,
-          "avgDaysOnMarket": null
+          "sales": 31,
+          "salesVariation": "19 %",
+          "activeListings": 100,
+          "activeListingsVariation": "19 %",
+          "medianPrice": 582500,
+          "medianPriceVariation": "-5 %",
+          "avgDaysOnMarket": 78,
+          "avgDaysOnMarketVariation": 11
         },
         "rolling4Q": {
-          "sales": 111,
-          "activeListings": 94,
-          "medianPrice": 575494,
-          "avgDaysOnMarket": 63
+          "sales": 116,
+          "salesVariation": "13 %",
+          "activeListings": 98,
+          "activeListingsVariation": "48 %",
+          "medianPrice": 567562,
+          "medianPriceVariation": "2 %",
+          "avgDaysOnMarket": 66,
+          "avgDaysOnMarketVariation": -5
         }
       },
       "plex2to5": {
         "quarter": {
-          "sales": 1,
-          "activeListings": 3,
+          "sales": 0,
+          "salesVariation": null,
+          "activeListings": 1,
+          "activeListingsVariation": null,
           "medianPrice": null,
-          "avgDaysOnMarket": null
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
         },
         "rolling4Q": {
           "sales": 4,
+          "salesVariation": null,
           "activeListings": 2,
+          "activeListingsVariation": null,
           "medianPrice": null,
-          "avgDaysOnMarket": null
+          "medianPriceVariation": null,
+          "avgDaysOnMarket": null,
+          "avgDaysOnMarketVariation": null
         }
       },
       "sources": [
         {
-          "id": "centris-pointe-claire-t2-2026",
+          "id": "centris-pointe-claire-t3-2026",
           "publisher": "Centris",
           "title": "Pointe-Claire — statistiques immobilières",
           "url": "https://www.centris.ca/fr/outils/statistiques-immobilieres/province-de-quebec/pointe-claire",
-          "period": "T2 2026 et cumul des 4 derniers trimestres",
-          "accessedAt": "2026-08-12",
+          "period": "T3 2026 et cumul des 4 derniers trimestres",
+          "accessedAt": "2026-12-11",
           "supports": [
             "residential",
             "singleFamily",
@@ -192,7 +256,7 @@
           "publisher": "Ville de Pointe-Claire",
           "title": "Portrait de la ville de Pointe-Claire",
           "url": "https://www.pointe-claire.ca/histoire-et-patrimoine/portrait-de-pointe-claire/portrait-de-la-ville-de-pointe-claire",
-          "accessedAt": "2026-08-12",
+          "accessedAt": "2026-12-11",
           "supports": [
             "visualDirection",
             "localContext"
@@ -203,7 +267,7 @@
           "publisher": "Ville de Pointe-Claire",
           "title": "Lieux et secteurs de Pointe-Claire",
           "url": "https://www.pointe-claire.ca/territoire-et-urbanisme/lieux-et-secteurs-de-pointe-claire",
-          "accessedAt": "2026-08-12",
+          "accessedAt": "2026-12-11",
           "supports": [
             "microMarkets",
             "visualDirection",
