@@ -144,7 +144,11 @@ def check_page(html, lang, is_home, origin=ORIGIN):
         else:
             issues.append(f"formulaire de contact {lang.upper()} absent ou incomplet")
         scripts = {urljoin(origin + route, script) for script in page.scripts}
-        form_scripts = {url for url in scripts if re.fullmatch(re.escape(origin) + r"/assets/cdc-bilingue-[0-9]+\.js", url)}
+        form_scripts = {
+            url for url in scripts
+            if re.fullmatch(re.escape(origin) + r"/assets/cdc-bilingue-[0-9]+\.js",
+                            urlsplit(url)._replace(query="", fragment="").geturl())
+        }
         if form_scripts:
             resources.extend(("form_script", script) for script in form_scripts)
         else:
@@ -162,7 +166,7 @@ def get(url, headers=None):
     return urlopen(Request(url, headers=request_headers), timeout=12)
 
 
-def read_page(origin, route, candidate=None):
+def read_page(origin, route, candidate=None, *, revalidate=False):
     if candidate is not None:
         return (candidate / route.strip("/") / "index.html").read_text(encoding="utf-8-sig")
     with get(origin + route) as response:
@@ -170,6 +174,11 @@ def read_page(origin, route, candidate=None):
             raise ValueError(f"page HTML attendue, reçu HTTP {response.status}")
         if urlsplit(response.url).path != route:
             raise ValueError(f"redirection imprévue vers {response.url}")
+        if revalidate:
+            headers = response.headers.get_all("Cache-Control", [])
+            directives = {part.strip().lower() for header in headers for part in header.split(",")}
+            if len(headers) != 1 or directives != {"no-cache", "must-revalidate"}:
+                raise ValueError("l’accueil doit être revalidé à chaque visite")
         return response.read().decode("utf-8-sig")
 
 
@@ -224,7 +233,7 @@ def check_site(origin=ORIGIN, candidate=None):
         directory = home + "secteurs/"
         for route in (home, directory):
             try:
-                html = read_page(origin, route, candidate)
+                html = read_page(origin, route, candidate, revalidate=route == home)
             except (OSError, ValueError) as error:
                 errors.append(f"{route} : {error}")
                 continue

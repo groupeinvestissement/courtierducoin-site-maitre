@@ -6,9 +6,18 @@
       nav.classList.toggle('is-open', open);
       menu.setAttribute('aria-expanded', String(open));
       menu.textContent = open ? menu.dataset.close : menu.dataset.open;
+      menu.setAttribute('aria-label', open ? (menu.dataset.closeLabel || menu.dataset.close) : menu.dataset.open);
     };
-    menu.hidden = false;
-    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') === 'false';
+      setMenu(open);
+      if (open) nav.querySelector('a[href]')?.focus();
+    });
+    document.addEventListener('click', event => {
+      if (menu.getAttribute('aria-expanded') === 'true' && !menu.closest('.cdc-topbar').contains(event.target)) {
+        setMenu(false);
+      }
+    });
     nav.addEventListener('click', () => setMenu(false));
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
@@ -17,6 +26,8 @@
       }
     });
     matchMedia('(max-width: 1050px)').addEventListener('change', () => setMenu(false));
+    menu.closest('.cdc-topbar').classList.add('cdc-menu-ready');
+    menu.hidden = false;
   }
   document.querySelector('[data-year]')?.replaceChildren(String(new Date().getFullYear()));
 
