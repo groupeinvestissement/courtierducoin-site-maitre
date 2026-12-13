@@ -1,0 +1,87 @@
+name: Package Courtier du Coin public media
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: courtierducoin-public-media-draft
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    if: github.repository == 'groupeinvestissement/courtierducoin-site-maitre' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: release
+      - id: plan
+        name: Validate the public media inventory
+        run: python3 -B release/package_public_assets.py plan
+
+  package:
+    if: github.repository == 'groupeinvestissement/courtierducoin-site-maitre' && github.ref == 'refs/heads/main'
+    needs: plan
+    name: Package ${{ matrix.bundle }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    strategy:
+      max-parallel: 6
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    outputs:
+      asset_01: ${{ steps.upload.outputs.asset_01 }}
+      asset_02: ${{ steps.upload.outputs.asset_02 }}
+      asset_03: ${{ steps.upload.outputs.asset_03 }}
+      asset_04: ${{ steps.upload.outputs.asset_04 }}
+      asset_05: ${{ steps.upload.outputs.asset_05 }}
+      asset_06: ${{ steps.upload.outputs.asset_06 }}
+      asset_07: ${{ steps.upload.outputs.asset_07 }}
+      asset_08: ${{ steps.upload.outputs.asset_08 }}
+      asset_09: ${{ steps.upload.outputs.asset_09 }}
+      asset_10: ${{ steps.upload.outputs.asset_10 }}
+      asset_11: ${{ steps.upload.outputs.asset_11 }}
+      asset_12: ${{ steps.upload.outputs.asset_12 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: release
+      - id: upload
+        name: Verify and stage the public archive
+        env:
+          ARCHIVE_NAME: ${{ matrix.bundle }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B release/package_public_assets.py bundle --bundle "$ARCHIVE_NAME"
+
+  finalize:
+    if: github.repository == 'groupeinvestissement/courtierducoin-site-maitre' && github.ref == 'refs/heads/main'
+    needs: package
+    name: Verify the draft release inventory
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: release
+      - name: Stage the public manifest and verified checksums
+        env:
+          BUNDLE_RECEIPTS: ${{ toJSON(needs.package.outputs) }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B release/package_public_assets.py finalize
