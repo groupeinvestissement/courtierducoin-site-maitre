@@ -104,10 +104,14 @@ RewriteRule ^centre-ville-de-laval/(o1a11|02a22|03i33|04m44|05c55)/?$ https://ww
 RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} !^www\.courtierducoin\.ca$ [NC]
 RewriteRule ^ https://www.courtierducoin.ca%{REQUEST_URI} [R=301,L]
+# Revalider les deux accueils sur chaque nouvelle visite.
+RewriteRule ^(?:en/)?(?:index[.]html)?$ - [E=CDC_HOME_REVALIDATE:1]
 <IfModule mod_headers.c>
 Header always set X-Content-Type-Options "nosniff"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Cache-Control "no-cache, must-revalidate" env=CDC_HOME_REVALIDATE
+Header always set Cache-Control "no-cache, must-revalidate" env=REDIRECT_CDC_HOME_REVALIDATE
 </IfModule>
 
 # Hero vidéo Rosemont : types, cache et compression des ressources texte.

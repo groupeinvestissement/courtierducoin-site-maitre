@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".htaccess",
-      "size": 10797,
-      "sha256": "8137c98ac9accd88356d9b9ae6b8b91d48de9ddb99b7c6e5fa77343ac3ce1c83",
+      "size": 11100,
+      "sha256": "5c30f58416306bdd2216a0fa2e47db79cac22cc710778ea9b50f5eb4cb1e5df5",
       "storage": "git"
     },
     {
@@ -270,14 +270,14 @@
     },
     {
       "path": "assets/cdc-bilingue-20261211.css",
-      "size": 2218,
-      "sha256": "bfa594859196c95c68949abcecfd64aa86e6595820d63cb2f7b6d78140cb2804",
+      "size": 4777,
+      "sha256": "6d0048698797036a7b7e283d02e5b6ad6ac965fe440e2dbed6cef9bf9470cb37",
       "storage": "git"
     },
     {
       "path": "assets/cdc-bilingue-20261211.js",
-      "size": 2821,
-      "sha256": "7228d01c258ae4c2eae4d56f3182cc5665ec6e63b770c2fff733e50cf2d9d467",
+      "size": 3300,
+      "sha256": "254cceb0177cec353afacdd913ad437d6eb208f589da706bff72840167a21d9c",
       "storage": "git"
     },
     {
@@ -8608,8 +8608,8 @@
     },
     {
       "path": "en/index.html",
-      "size": 19897,
-      "sha256": "0d9a1a189928cd5eb036df20e6e1114d40ac48b06643c9358d99104eb41a6cc4",
+      "size": 20062,
+      "sha256": "f858bcdda7e0cbd43c361d45a356d686ae69203614e1998f89ad6ebb742f9852",
       "storage": "git"
     },
     {
@@ -9311,8 +9311,8 @@
     },
     {
       "path": "index.html",
-      "size": 20855,
-      "sha256": "cf1a902e007a39ab74e8a1b6c46039c2d8fa74f3b7af2f4905cc67e6374359e9",
+      "size": 21027,
+      "sha256": "33026da5ac320fef4ffc014c011fe550d221532b4cdf3213f9f99a2fd0c61440",
       "storage": "git"
     },
     {
