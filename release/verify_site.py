@@ -9,7 +9,7 @@ import re
 import subprocess
 import sys
 import tarfile
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 
 from verify_campaign_players import REQUIRED_PAGES, check_page as check_campaign_page
 from verify_home_and_sectors import LANGUAGES, ORIGIN, SECTOR_SLUGS, check_page as check_home_page
@@ -179,6 +179,17 @@ def check_pages(root, files):
                 errors, dependencies = check_home_page(text, *home_and_directories[name])
                 issues.extend(errors)
                 references.update(reference for _, reference in dependencies)
+                for kind, reference in dependencies:
+                    if kind != 'image':
+                        continue
+                    poster = files.get(local_resource(reference, route))
+                    if poster is None:
+                        continue
+                    address = urlsplit(reference)
+                    fingerprint = poster['sha256'][:12]
+                    versioned_path = PurePosixPath(address.path).stem.endswith('-' + fingerprint)
+                    if not versioned_path and parse_qs(address.query).get('v') != [fingerprint]:
+                        issues.append(f'{route} : empreinte de l’affiche vidéo absente ou incorrecte : {reference}')
             if name in REQUIRED_PAGES:
                 errors, sources, dedicated = check_campaign_page(text, route)
                 issues.extend(errors)
