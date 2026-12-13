@@ -1,3 +1,5 @@
+Ce document décrit une version historique. Voir le [guide de production actuel](README.md).
+
 # Architecture des campagnes locales
 
 Les pages locales sont produites par `generate-campaign-pages.mjs`. Les données des 17 secteurs et des 5 campagnes sont centralisées au début du fichier. Il ne faut pas modifier les 102 pages générées à la main.

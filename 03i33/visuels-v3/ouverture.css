@@ -1,0 +1,130 @@
+.patrimoine-page .rm-hero.patrimoine-diaporama {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  min-height: clamp(635px, 76svh, 780px);
+  padding-block: clamp(4rem, 7vw, 7rem);
+  background: #10181e;
+}
+
+.patrimoine-page .patrimoine-diaporama::before { content: none; }
+
+.patrimoine-diaporama .patrimoine-photos,
+.patrimoine-photos picture,
+.patrimoine-photos img,
+.patrimoine-diaporama .sector-hero__shade {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  pointer-events: none;
+}
+
+.patrimoine-diaporama .patrimoine-photos { z-index: 0; }
+
+.patrimoine-photos picture {
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+
+.patrimoine-photos picture.is-current { z-index: 1; opacity: 1; }
+.patrimoine-photos img { object-fit: cover; object-position: center 51%; }
+
+.patrimoine-diaporama .sector-hero__shade {
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(8, 14, 19, .95), rgba(8, 14, 19, .88) 33%, rgba(8, 14, 19, .50) 57%, rgba(8, 14, 19, .10) 86%),
+    linear-gradient(0deg, rgba(8, 14, 19, .48), transparent 28%);
+}
+
+.patrimoine-diaporama .sector-hero__content {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 680px);
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.patrimoine-page .patrimoine-diaporama h1 {
+  font-size: clamp(2.65rem, 5.25vw, 5.25rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.patrimoine-diaporama .sector-hero__legacy-caption {
+  margin: 1.1rem 0 0;
+  color: #fff;
+  font-weight: 800;
+}
+
+.patrimoine-diaporama .sector-hero__legacy-caption small {
+  display: block;
+  color: #e2e6e9;
+  font-weight: 500;
+}
+
+.patrimoine-diaporama .patrimoine-pause {
+  position: absolute;
+  z-index: 3;
+  right: clamp(1.15rem, 4vw, 4rem);
+  top: 1.15rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  padding: .5rem .8rem;
+  border: 1px solid rgba(255, 255, 255, .55);
+  border-radius: 3px;
+  background: rgba(12, 17, 21, .86);
+  color: #fff;
+  font-family: inherit;
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.patrimoine-diaporama .patrimoine-pause:hover { background: #151d24; }
+
+.patrimoine-pause-icon {
+  width: .5rem;
+  height: .65rem;
+  border-inline: 2px solid currentColor;
+}
+
+.patrimoine-pause[data-paused="true"] .patrimoine-pause-icon {
+  width: 0;
+  height: 0;
+  border: 0;
+  border-block: .33rem solid transparent;
+  border-left: .52rem solid currentColor;
+}
+
+.patrimoine-sources { background: #f6f4ef; }
+.patrimoine-sources main { max-width: 68rem; margin-inline: auto; padding: clamp(1.4rem, 5vw, 4rem); }
+.patrimoine-sources section { margin-top: 2rem; }
+.patrimoine-sources li { margin-block: .8rem; }
+.patrimoine-sources a { text-decoration: underline; text-underline-offset: .16em; overflow-wrap: anywhere; }
+
+@media (max-width: 1100px) {
+  .patrimoine-diaporama .sector-hero__shade {
+    background: linear-gradient(90deg, rgba(8, 14, 19, .93), rgba(8, 14, 19, .81) 46%, rgba(8, 14, 19, .27));
+  }
+}
+
+@media (max-width: 650px) {
+  .patrimoine-page .rm-hero.patrimoine-diaporama { min-height: 665px; padding: 3.15rem 1.2rem 5rem; }
+  .patrimoine-diaporama .patrimoine-pause { top: .55rem; }
+  .patrimoine-page .patrimoine-diaporama h1 { font-size: clamp(2rem, 9vw, 3.2rem); text-wrap: initial; }
+  .patrimoine-diaporama .rm-actions { margin-top: 1.35rem; }
+  .patrimoine-diaporama .sector-hero__shade {
+    background: linear-gradient(180deg, rgba(8, 14, 19, .91), rgba(8, 14, 19, .81) 36%, rgba(8, 14, 19, .57) 70%, rgba(8, 14, 19, .71));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .patrimoine-photos picture { transition: none; }
+}

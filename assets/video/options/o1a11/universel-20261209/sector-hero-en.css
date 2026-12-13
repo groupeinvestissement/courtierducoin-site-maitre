@@ -1,0 +1,25 @@
+.sector-hero.sector-hero--portrait {
+  display: grid !important;
+  align-items: center;
+  gap: clamp(2rem, 7vw, 8rem) !important;
+  min-height: 700px !important;
+  padding: clamp(4rem, 8vw, 8rem) clamp(1.2rem, 7vw, 8rem) !important;
+}
+
+.sector-hero--portrait > .rm-hero-copy,
+.sector-hero--portrait > .rm-hero-portrait {
+  position: relative;
+  z-index: 3;
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .sector-hero.sector-hero--portrait { gap: 2rem !important; }
+}
+
+@media (max-width: 650px) {
+  .sector-hero.sector-hero--portrait {
+    min-height: auto !important;
+    padding-top: 4.5rem !important;
+  }
+}

@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.courtierducoin.ca/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/credits-photos.html</loc></url>
+  <url><loc>https://www.courtierducoin.ca/secteurs/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/vendre/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/acheter/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/investir/</loc></url>
   <url><loc>https://www.courtierducoin.ca/secteurs/le-sud-ouest/</loc></url>
   <url><loc>https://www.courtierducoin.ca/le-sud-ouest/o1a11/</loc></url>
   <url><loc>https://www.courtierducoin.ca/le-sud-ouest/02a22/</loc></url>
@@ -26,10 +29,8 @@
   <url><loc>https://www.courtierducoin.ca/en/laval/03i33/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/laval/04m44/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/laval/05c55/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/secteurs/rosemont-la-petite-patrie/</loc></url>
   <url><loc>https://www.courtierducoin.ca/rosemont-la-petite-patrie/o1a11/</loc></url>
   <url><loc>https://www.courtierducoin.ca/rosemont-la-petite-patrie/02a22/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/rosemont-la-petite-patrie/03i33/</loc></url>
   <url><loc>https://www.courtierducoin.ca/rosemont-la-petite-patrie/04m44/</loc></url>
   <url><loc>https://www.courtierducoin.ca/rosemont-la-petite-patrie/05c55/</loc></url>
   <url><loc>https://www.courtierducoin.ca/secteurs/vaudreuil-soulanges/</loc></url>
@@ -92,12 +93,6 @@
   <url><loc>https://www.courtierducoin.ca/ville-marie/03i33/</loc></url>
   <url><loc>https://www.courtierducoin.ca/ville-marie/04m44/</loc></url>
   <url><loc>https://www.courtierducoin.ca/ville-marie/05c55/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/secteurs/centre-outremont-westmount-vmr/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/centre-outremont-westmount-vmr/o1a11/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/centre-outremont-westmount-vmr/02a22/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/centre-outremont-westmount-vmr/03i33/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/centre-outremont-westmount-vmr/04m44/</loc></url>
-  <url><loc>https://www.courtierducoin.ca/centre-outremont-westmount-vmr/05c55/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/rosemont-la-petite-patrie/o1a11/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/rosemont-la-petite-patrie/02a22/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/rosemont-la-petite-patrie/03i33/</loc></url>
@@ -235,4 +230,15 @@
   <url><loc>https://www.courtierducoin.ca/en/verdun-ile-des-soeurs/03i33/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/verdun-ile-des-soeurs/04m44/</loc></url>
   <url><loc>https://www.courtierducoin.ca/en/verdun-ile-des-soeurs/05c55/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/succession/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/vendre-un-plex/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/vendre/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/acheter/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/investir/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/secteurs/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/a-propos-pierre-dalpe/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/a-propos-pierre-dalpe/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/succession/</loc></url>
+  <url><loc>https://www.courtierducoin.ca/en/vendre-un-plex/</loc></url>
 </urlset>

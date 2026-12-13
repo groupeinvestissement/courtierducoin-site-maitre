@@ -1,0 +1,37 @@
+.cdc-skip { position: fixed; top: .5rem; left: .5rem; z-index: 200; padding: .75rem 1rem; color: #111; background: #fff; transform: translateY(-150%); }
+.cdc-skip:focus { transform: none; }
+.cdc-topbar .language-switch { display: inline-grid; place-items: center; text-decoration: none; }
+.cdc-topbar .menu-toggle[hidden] { display: none; }
+.cdc-topbar :focus-visible, main :focus-visible, footer :focus-visible { outline: 3px solid #b58f4c; outline-offset: 3px; }
+.hero.hero-avec-video, .hero.cdc-compact-hero { height: auto; }
+.hero.cdc-compact-hero { min-height: clamp(26rem, 55vh, 48rem); }
+.hero-avec-video .hero-copy { min-width: 0; }
+.cdc-video { width: min(100%, 35rem); margin: 1rem 0 0; padding: clamp(6px, .65vw, 10px); border-radius: 12px; background: #fff; box-shadow: 0 8px 28px #0003; }
+.cdc-video .accueil-fr-player { border-radius: 6px; }
+.cdc-name { max-width: 100%; }
+.cdc-credentials { margin-top: 1rem; }
+.cdc-credentials img, .cdc-agency-logo { display: block; width: min(9rem, 100%); height: auto; background: #fff; border-radius: 4px; padding: .35rem; }
+.cdc-legal, .cdc-footer-links { min-width: 0; gap: .3rem; overflow-wrap: anywhere; }
+.cdc-policy { max-width: 65rem; margin: auto; padding-top: 9rem; }
+.cdc-policy h1 { font-size: clamp(2.3rem, 6vw, 4.7rem); }
+.cdc-policy h2 { font-size: clamp(1.35rem, 3vw, 2rem); margin-top: 2rem; }
+.cdc-profile-video { background: #f5f5f5; }
+.path-grid a[download] { display: block; margin-top: .65rem; }
+.cdc-portrait { display: contents; }
+
+@supports (background-image: image-set(url("/assets/cdc-accueil-hero-20261211.webp") type("image/webp"))) {
+  [data-cdc-home] .hero-art {
+    background-image: linear-gradient(110deg, rgba(8,8,8,.96) 0%, rgba(8,8,8,.86) 47%, rgba(8,8,8,.22) 80%), image-set(url("/assets/cdc-accueil-hero-20261211.webp") type("image/webp"), url("/assets/promenade-masson-hero.png") type("image/png"));
+  }
+}
+
+@media (min-width: 651px) and (max-width: 1150px) {
+  .cdc-topbar nav { gap: .75rem; }
+}
+
+@media (max-width: 650px) {
+  .cdc-topbar { gap: .45rem; }
+  .cdc-topbar .identity small { font-size: .68rem; }
+  .hero-avec-video .hero-copy { width: 100%; }
+  .hero-avec-video .about-portrait { max-width: min(90vw, 25rem); }
+}

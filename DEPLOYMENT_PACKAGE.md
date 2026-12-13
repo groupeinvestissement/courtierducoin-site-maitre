@@ -1,3 +1,5 @@
+Ce document décrit une version historique. Voir le [guide de production actuel](README.md).
+
 # Paquet local de déploiement — héros vidéo multi-secteurs
 
 Date : 2026-09-03

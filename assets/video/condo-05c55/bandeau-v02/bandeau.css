@@ -1,0 +1,35 @@
+.sector-hero__poster.condo-photos > .condo-slide {
+  position: absolute;
+  inset: 0;
+  display: block;
+  opacity: 0;
+  animation: condo-photo-cycle 8s linear infinite;
+}
+
+.sector-hero__poster.condo-photos > .condo-slide:first-child {
+  opacity: 1;
+}
+
+.sector-hero__poster.condo-photos > .condo-slide:nth-child(2) { animation-delay: -5.3333s; }
+.sector-hero__poster.condo-photos > .condo-slide:nth-child(3) { animation-delay: -2.6667s; }
+
+.sector-hero.is-condo-paused .condo-slide {
+  animation-play-state: paused;
+}
+
+@keyframes condo-photo-cycle {
+  0%, 29% { opacity: 1; }
+  33.33%, 95.7% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.rm-page .rm-footer > .condo-photo-credits {
+  grid-column: 1 / -1;
+  font-size: .875rem;
+}
+
+.condo-photo-credits summary {
+  width: fit-content;
+  cursor: pointer;
+  text-decoration: underline;
+}

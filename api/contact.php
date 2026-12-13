@@ -59,7 +59,17 @@ function biginRequest(string $url, string $method, array $headers = [], ?array $
     return $decoded;
 }
 
-function findBiginContact(string $apiBase, array $headers, string $email): ?array {
+function requireBiginRecordId(array $result, string $operation): string {
+    $record = $result['data'][0] ?? [];
+    $id = $record['details']['id'] ?? null;
+    if (($record['status'] ?? '') !== 'success' || ($record['code'] ?? '') !== 'SUCCESS'
+        || !is_string($id) || $id === '') {
+        throw new RuntimeException('Écriture Bigin non confirmée : ' . $operation);
+    }
+    return $id;
+}
+
+function findBiginContact(string $apiBase, array $headers, string $email, bool $exact = false): ?array {
     if ($email === '') return null;
     $ch = curl_init($apiBase . '/Contacts/search?email=' . rawurlencode($email));
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER=>true, CURLOPT_CONNECTTIMEOUT=>10, CURLOPT_TIMEOUT=>20, CURLOPT_HTTPHEADER=>$headers]);
@@ -69,6 +79,13 @@ function findBiginContact(string $apiBase, array $headers, string $email): ?arra
     if ($status === 204) return null;
     if ($raw === false || $status < 200 || $status >= 300) throw new RuntimeException('Recherche de contact Bigin impossible.');
     $decoded = json_decode((string)$raw, true);
+    if ($exact) {
+        if (!is_array($decoded['data'] ?? null)) throw new RuntimeException('Réponse de recherche Bigin non confirmée.');
+        $matches = array_values(array_filter($decoded['data'],
+            static fn($record) => strcasecmp((string)($record['Email'] ?? ''), $email) === 0));
+        if (count($matches) > 1) throw new RuntimeException('Plusieurs contacts Bigin correspondent.');
+        return $matches[0] ?? null;
+    }
     return is_array($decoded) && !empty($decoded['data'][0]) ? $decoded['data'][0] : null;
 }
 
@@ -130,20 +147,32 @@ function createBiginDeal(array $lead): void {
     ];
     $description = implode("\n", $lines);
     $existing = null;
-    try { $existing = findBiginContact($apiBase, $headers, $lead['courriel']); }
-    catch (Throwable $searchError) { error_log('Bigin contact search unavailable [' . $lead['submission_id'] . ']'); }
+    try { $existing = findBiginContact($apiBase, $headers, $lead['courriel'], $lead['succession_direct']); }
+    catch (Throwable $searchError) {
+        if ($lead['succession_direct']) throw $searchError;
+        error_log('Bigin contact search unavailable [' . $lead['submission_id'] . ']');
+    }
     if ($existing && !empty($existing['id'])) {
         $contactId = $existing['id'];
         $history = trim((string)($existing['Description'] ?? ''));
         $updateDescription = ($history !== '' ? $history . "\n\n--- Nouvelle soumission web ---\n" : '') . $description;
-        biginRequest($apiBase . '/Contacts/' . rawurlencode((string)$contactId), 'PUT', $headers, ['data' => [[
-            'First_Name'=>$lead['prenom'], 'Last_Name'=>$lead['nom'], 'Email'=>$lead['courriel'], 'Mobile'=>$lead['telephone'], 'Mailing_Street'=>$lead['adresse'], 'Description'=>$updateDescription,
-        ]]]);
+        $patch = ['First_Name'=>$lead['prenom'], 'Last_Name'=>$lead['nom'], 'Email'=>$lead['courriel'],
+            'Mobile'=>$lead['telephone'], 'Mailing_Street'=>$lead['adresse'], 'Description'=>$updateDescription];
+        if ($lead['succession_direct']) {
+            unset($patch['Mailing_Street']);
+            foreach (['First_Name', 'Last_Name', 'Mobile'] as $field) {
+                if ($patch[$field] === '' || trim((string)($existing[$field] ?? '')) !== '') unset($patch[$field]);
+            }
+        }
+        $updatedContact = biginRequest($apiBase . '/Contacts/' . rawurlencode((string)$contactId), 'PUT', $headers, ['data' => [$patch]]);
+        if ($lead['confirm_bigin_writes']) requireBiginRecordId($updatedContact, 'contact');
     } else {
         $contact = biginRequest($apiBase . '/Contacts', 'POST', $headers, ['data' => [[
             'First_Name'=>$lead['prenom'], 'Last_Name'=>$lead['nom'], 'Email'=>$lead['courriel'], 'Mobile'=>$lead['telephone'], 'Mailing_Street'=>$lead['adresse'], 'Description'=>$description,
         ]]]);
-        $contactId = $contact['data'][0]['details']['id'] ?? null;
+        $contactId = $lead['confirm_bigin_writes']
+            ? requireBiginRecordId($contact, 'contact')
+            : ($contact['data'][0]['details']['id'] ?? null);
     }
     if (!$contactId) throw new RuntimeException('Contact Bigin non créé.');
     try {
@@ -156,9 +185,10 @@ function createBiginDeal(array $lead): void {
     }
     $subPipeline = $lead['projet'] === 'Acheter' ? 'COURTAGE-ACHETEUR' : 'COURTAGE-VENDEUR';
     $dealPrefix = $source ? "[WEB][{$regionCode}][{$source['code']}][{$source['page']}]" : '[WEB][CDC]';
-    biginRequest($apiBase . '/Pipelines', 'POST', $headers, ['data' => [[
+    $deal = biginRequest($apiBase . '/Pipelines', 'POST', $headers, ['data' => [[
         'Deal_Name' => $dealPrefix . ' ' . $lead['prenom'] . ' ' . $lead['nom'], 'Contact_Name' => ['id'=>$contactId], 'Pipeline' => ['name'=>'Sales Pipeline','id'=>'24592000000003237'], 'Sub_Pipeline'=>$subPipeline, 'Stage'=>'Qualification', 'Closing_Date'=>date('Y-m-d', strtotime('+90 days')), 'Description'=>$description,
     ]]]);
+    if ($lead['confirm_bigin_writes']) requireBiginRecordId($deal, 'transaction');
 }
 
 if (!empty($_POST['site_web'])) { echo json_encode(['ok'=>true]); exit; }
@@ -201,6 +231,15 @@ $langue = clean('langue', 20);
 if (!in_array($langue, ['Français', 'English'], true)) $langue = 'Français';
 $contactPref = clean('contact_pref', 30);
 $moment = clean('best_time', 80) ?: (clean('sale_timeline', 80) ?: clean('moment', 80));
+$successionDirect = in_array($sourceKey, ['cdc-succession-analysis-fr', 'cdc-succession-analysis-en'], true);
+if ($successionDirect && (!$courriel || $adresse === '' || clean('municipality', 160) === ''
+    || clean('property_type', 100) === '' || ($source['language'] ?? null) !== $langue
+    || ($source['canonical'] ?? null) !== safeUrl('canonical_url')
+    || ($_POST['form_id'] ?? null) !== $sourceKey)) {
+    http_response_code(422);
+    echo json_encode(['message' => $langue === 'English' ? 'Please check the required fields.' : 'Veuillez vérifier les champs obligatoires.']);
+    exit;
+}
 $consentRequest = (($_POST['consent_request'] ?? $_POST['consentement'] ?? '') === 'oui');
 $consentMarketing = (($_POST['consent_marketing'] ?? '') === 'oui');
 $projects = ['Vendre','Acheter','Investir'];
@@ -219,10 +258,19 @@ foreach ($allowedAnswerFields as $field) {
     if ($value !== '') $answerPairs[] = $field . '=' . $value;
 }
 $serverTimestamp = gmdate('c');
+$canonicalUrl = safeUrl('canonical_url');
+$confirmBiginWrites = $successionDirect || ($_POST['form_id'] ?? null) === 'options-universel-analysis'
+    && in_array($canonicalUrl, [
+        'https://www.courtierducoin.ca/o1a11/',
+        'https://www.courtierducoin.ca/en/o1a11/',
+        'https://courtierducoin.ca/o1a11/',
+        'https://courtierducoin.ca/en/o1a11/',
+    ], true);
 $lead = [
+    'confirm_bigin_writes'=>$confirmBiginWrites, 'succession_direct'=>$successionDirect,
     'prenom'=>$prenom, 'nom'=>$nom, 'courriel'=>(string)$courriel, 'telephone'=>$telephone, 'adresse'=>$adresse, 'projet'=>$projet, 'langue'=>$langue,
     'contact_pref'=>$contactPref, 'moment'=>$moment, 'region'=>clean('region', 80), 'source_key'=>$sourceKey, 'source'=>$source,
-    'submission_id'=>$submissionId, 'landing_url'=>safeUrl('landing_url'), 'canonical_url'=>safeUrl('canonical_url'), 'first_touch_url'=>safeUrl('first_touch_url'), 'last_touch_url'=>safeUrl('last_touch_url'),
+    'submission_id'=>$submissionId, 'landing_url'=>safeUrl('landing_url'), 'canonical_url'=>$canonicalUrl, 'first_touch_url'=>safeUrl('first_touch_url'), 'last_touch_url'=>safeUrl('last_touch_url'),
     'entry_host'=>safeHost('entry_host'), 'entry_path'=>clean('entry_path', 250), 'first_touch_timestamp'=>clean('first_touch_timestamp', 40), 'last_touch_timestamp'=>$serverTimestamp,
     'referrer'=>clean('referrer', 500), 'utm_source'=>clean('utm_source', 120), 'utm_medium'=>clean('utm_medium', 120), 'utm_campaign'=>clean('utm_campaign', 160), 'utm_content'=>clean('utm_content', 160), 'utm_term'=>clean('utm_term', 160), 'gclid'=>clean('gclid', 250), 'fbclid'=>clean('fbclid', 250),
     'consent_request_timestamp'=>$serverTimestamp, 'consent_marketing'=>$consentMarketing, 'consent_marketing_timestamp'=>$consentMarketing ? $serverTimestamp : '', 'answers'=>implode('; ', $answerPairs),
@@ -237,6 +285,52 @@ try {
     exit;
 }
 
+function isWebsiteHomeNotification(string $sourceKey, string $region, mixed $formSource, array $server): bool {
+    if ($sourceKey !== '' || $region !== '' || $formSource !== 'site-maitre') return false;
+    $origin = $server['HTTP_ORIGIN'] ?? '';
+    if (!in_array($origin, ['https://www.courtierducoin.ca', 'https://courtierducoin.ca'], true)) return false;
+    $referer = parse_url((string)($server['HTTP_REFERER'] ?? ''));
+    if (!is_array($referer) || ($referer['scheme'] ?? '') !== 'https'
+        || isset($referer['user']) || isset($referer['pass']) || ($referer['port'] ?? 443) !== 443) return false;
+    return $origin === 'https://' . strtolower((string)($referer['host'] ?? ''))
+        && in_array($referer['path'] ?? '/', ['/', '/en/'], true);
+}
+
+function websiteContactNotification(
+    string $recipient, string $subject, string $body, string $replyTo, string $password
+): \CourtierDuCoin\ResourceMail\PlanMailer {
+    $mail = new \CourtierDuCoin\ResourceMail\PlanMailer(true);
+    $mail->isSMTP();
+    $mail->Host = 'smtp.hostinger.com';
+    $mail->Port = 465;
+    $mail->SMTPSecure = \PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_SMTPS;
+    $mail->SMTPAutoTLS = false;
+    $mail->SMTPAuth = true;
+    $mail->Username = 'pierre@courtierducoin.ca';
+    $mail->Password = $password;
+    $mail->SMTPDebug = 0;
+    $mail->Timeout = 15;
+    $mail->SMTPKeepAlive = false;
+    $mail->SMTPOptions = ['ssl' => [
+        'verify_peer' => true, 'verify_peer_name' => true,
+        'allow_self_signed' => false, 'peer_name' => 'smtp.hostinger.com',
+    ]];
+    $mail->CharSet = \PHPMailer\PHPMailer\PHPMailer::CHARSET_UTF8;
+    $mail->Encoding = \PHPMailer\PHPMailer\PHPMailer::ENCODING_BASE64;
+    $mail->Hostname = 'courtierducoin.ca';
+    $mail->setFrom('pierre@courtierducoin.ca', 'Courtier du Coin');
+    $mail->Sender = 'pierre@courtierducoin.ca';
+    $mail->addAddress($recipient);
+    if ($replyTo !== '') {
+        if (!filter_var($replyTo, FILTER_VALIDATE_EMAIL)) throw new InvalidArgumentException('INVALID_REPLY_TO');
+        $mail->addReplyTo($replyTo);
+    }
+    $mail->Subject = $subject;
+    $mail->Body = $body;
+    $mail->isHTML(false);
+    return $mail;
+}
+
 $to = 'contact@courtierducoin.ca';
 $code = $source['code'] ?? 'general';
 $page = $source['page'] ?? 'Contact';
@@ -246,8 +340,36 @@ $webRegion = $source['region'] ?? ($source ? 'Vaudreuil-Soulanges' : ($lead['reg
 $regionCode = $source['region_code'] ?? ($source ? 'VS' : 'CDC');
 $subject = "[WEB][{$regionCode}][{$code}][{$page}] {$type}";
 $body = "Source : Courtier du Coin\nRégion : {$webRegion}\nPage : {$webPage}\nCode : {$code}\nFormulaire : {$type}\nForm ID : {$sourceKey}\nLangue : {$langue}\nURL : {$lead['landing_url']}\nUTM : {$lead['utm_source']} / {$lead['utm_medium']} / {$lead['utm_campaign']}\nSubmission ID : {$submissionId}\n\nNom : {$prenom} {$nom}\nCourriel : {$courriel}\nTéléphone : {$telephone}\nAdresse : " . ($adresse ?: 'Non fournie') . "\nRéponses : {$lead['answers']}\n";
-$headers = ['From: Courtier du Coin <contact@courtierducoin.ca>', 'Content-Type: text/plain; charset=UTF-8', 'X-Mailer: PHP/' . phpversion()];
-if ($courriel !== '') $headers[] = 'Reply-To: ' . $courriel;
-if (!mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, implode("\r\n", $headers))) error_log('Web notification failed [' . $submissionId . ']');
+$westIslandPlex = $sourceKey === 'ouestile-investisseur-analysis';
+$websiteHome = isWebsiteHomeNotification($sourceKey, $submittedRegion, $_POST['source'] ?? null, $_SERVER);
+if ($westIslandPlex || $websiteHome) {
+    $notificationLabel = $westIslandPlex ? 'West Island plex' : 'Website home';
+    $notificationSubject = $westIslandPlex
+        ? 'Demande d’avis de valeur pour un plex — Courtier du Coin'
+        : 'Nouvelle demande depuis l’accueil — Courtier du Coin';
+    try {
+        $directory = dirname(__DIR__, 2) . '/.resource-plans-20261125/mail-v1';
+        $transport = $directory . '/mail-transport.php';
+        if (is_link($directory) || is_link($transport) || !is_file($transport)) {
+            throw new RuntimeException('MAIL_TRANSPORT_REQUIRED');
+        }
+        require_once $transport;
+        $config = \CourtierDuCoin\ResourceMail\configuration($directory);
+        $mail = websiteContactNotification('pierre@courtierducoin.ca', $notificationSubject,
+            "Classement : {$subject}\n" . $body, (string)$courriel, $config['password']);
+        unset($config);
+        if (!\CourtierDuCoin\ResourceMail\transmit($mail, new \CourtierDuCoin\ResourceMail\ReceiptSMTP())) {
+            error_log($notificationLabel . ' SMTP notification failed [' . $submissionId . ']');
+        }
+    } catch (\CourtierDuCoin\ResourceMail\DeliveryUncertain $error) {
+        error_log($notificationLabel . ' SMTP notification uncertain [' . $submissionId . ']');
+    } catch (Throwable $error) {
+        error_log($notificationLabel . ' SMTP notification failed [' . $submissionId . ']');
+    }
+} else {
+    $headers = ['From: Courtier du Coin <contact@courtierducoin.ca>', 'Content-Type: text/plain; charset=UTF-8', 'X-Mailer: PHP/' . phpversion()];
+    if ($courriel !== '') $headers[] = 'Reply-To: ' . $courriel;
+    if (!mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, implode("\r\n", $headers))) error_log('Web notification failed [' . $submissionId . ']');
+}
 
 echo json_encode(['ok'=>true, 'submission_id'=>$submissionId]);
