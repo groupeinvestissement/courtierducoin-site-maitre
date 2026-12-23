@@ -1,0 +1,2841 @@
+{
+  "version": "production-20261223-video-ux",
+  "pages": {
+    "secteurs/ahuntsic-cartierville/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-ahuntsic-cartierville-fr-st-ebfdfe783064.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d63c4285ef3c0ba84ab4577b55d9b46cc044a13c6e4820d5f0e42efc67840eb9",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ahuntsic-cartierville/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ahuntsic-cartierville-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/ahuntsic-cartierville/hero-ahuntsic-cartierville-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "dfba635ee24a63b318476a1f0c1e12cfdd5654df5f3b2e8f42f59c50ed58ccf4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ahuntsic-cartierville/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ahuntsic-cartierville/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/video/ahuntsic-cartierville/succession-02a22/succession-02a22-v01-20261123-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "e588427a97e43ddd98e38de9d0ec072c18eea982f7dc94b8da447358d195b447",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ahuntsic-cartierville/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ahuntsic-cartierville/fr/ahuntsic-cartierville-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ahuntsic-cartierville/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "e766c4b6d972164e7a921ff55eb655cce5e92619c50d7c9ab526cf078138d832",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ahuntsic-cartierville/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ahuntsic-cartierville/maison-04m44/20261223-fr-2325ddb91c65/1080p.mp4"
+      ],
+      "poster": "/assets/video/ahuntsic-cartierville/maison-04m44/20261125-fr-7a0dc76c74/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "47110284ca48b9291a29cac9dd0acbffb67a61f0a7ce0e1b20dc05e9f11e51b6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ahuntsic-cartierville/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ahuntsic-cartierville/condo-05c55/20261125/condo-05c55-ahuntsic-cartierville-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/ahuntsic-cartierville/condo-05c55/20261125/condo-05c55-ahuntsic-cartierville-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "9a74e3f526b4c941febc65e1eaa8deb24ea6798e31ecda9f0e1792ed3b2ec250",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/anjou-saint-leonard/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-anjou-saint-leonard-fr-st-ac44d000efa4.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "eb364324aa932845e7001ea159c58a3e4e9e118995d69af2c5e1cb4cf527591c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "anjou-saint-leonard/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/anjou-saint-leonard-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/anjou-saint-leonard/hero-anjou-saint-leonard-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "fa340aaafb49bf5954dd5bb82aaac25c7e65473d21c8413dc3f66b24bf6c58c0",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "anjou-saint-leonard/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/anjou-saint-leonard/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/video/anjou-saint-leonard/succession-02a22/succession-02a22-v01-20261123-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "55143121b4bcb1d42971539914b1d9f22a13d0cb26b753fb13c06124d3eafcb2",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "anjou-saint-leonard/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/anjou-saint-leonard/fr/anjou-saint-leonard-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/anjou-saint-leonard/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "0ffbb2170ff331757fb0a8fec673e7d472dc051f30d7e9e2d59d67e3cbb1b4ec",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "anjou-saint-leonard/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/anjou-saint-leonard/maison-04m44/20261125-fr-a411b924d9/1080p.mp4"
+      ],
+      "poster": "/assets/video/anjou-saint-leonard/maison-04m44/20261125-fr-a411b924d9/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d067abb4e177d2c44bf2a9f68fd7a2ed2bef325aa68851d09eaac8de5cbaae0c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "anjou-saint-leonard/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/anjou-saint-leonard/condo-05c55/20261125/condo-05c55-anjou-saint-leonard-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/anjou-saint-leonard/condo-05c55/20261125/condo-05c55-anjou-saint-leonard-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "0031c8dc17476006618c78f0ace0de2e6a00b0945b9d8dd0af2457dfe1c15576",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/cdn-cote-saint-luc/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-cdn-cote-saint-luc-fr-st-3209d2d72fb8.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "952493ec7d5fac4990400a415eeeaad07f81a64b531ee483e921f9aaeae8acd0",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "cdn-cote-saint-luc/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/cdn-cote-saint-luc-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/cdn-cote-saint-luc/hero-cdn-cote-saint-luc-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "554821f840228726caab76019be847b91bcd1d4eddafdaf8189c2b59b29347bf",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "cdn-cote-saint-luc/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/cdn-cote-saint-luc/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/video/cdn-cote-saint-luc/succession-02a22/succession-02a22-v01-20261124-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "29c51458255d37eb46c7562fe6d7553fb68d4ebeb4876e02220250dd99a9834f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "cdn-cote-saint-luc/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/cdn-cote-saint-luc/fr/cdn-cote-saint-luc-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/cdn-cote-saint-luc/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "4f6b077bf2f8bedd30bc06a8af1be208e5089218f15230438bffa1679f45473c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "cdn-cote-saint-luc/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/cdn-cote-saint-luc/maison-04m44/20261125-fr-1dd8bddf3e/1080p.mp4"
+      ],
+      "poster": "/assets/video/cdn-cote-saint-luc/maison-04m44/20261125-fr-1dd8bddf3e/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "740ea2a06114350e9ce810e03d3ca1f9950de629100078e0cdda593aff3bac31",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "cdn-cote-saint-luc/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/cdn-cote-saint-luc/condo-05c55/20261125/condo-05c55-cdn-cote-saint-luc-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/cdn-cote-saint-luc/condo-05c55/20261125/condo-05c55-cdn-cote-saint-luc-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "1505229d50ec621f6978835ed2f260f9cd71a769588f826cedcaf5d4f75e4049",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/lachine-lasalle/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-lachine-lasalle-fr-st-b70f91956c70.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "c1956a54052cc0eef64ca1e45b822961f4108926dc3d7abd70ab37f420c1e682",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "lachine-lasalle/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/lachine-lasalle-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/lachine-lasalle/hero-lachine-lasalle-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "abdac7bf448537e6e99b2599fe6a3779a7aff6e91b42b3ff5aa56c804931a56f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "lachine-lasalle/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/lachine-lasalle/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/lachine-lasalle/hero-lachine-lasalle-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "9f90efc832d8917f6f5f6ee76d4d277f3fc2863345ea4593970c7eefc15cdca0",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "lachine-lasalle/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/lachine-lasalle/fr/lachine-lasalle-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/lachine-lasalle/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "bde6257dff9aadee7c192bf8ca80e4a1e8c9286b2a36926ecae0366acd4f9d3c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "lachine-lasalle/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/lachine-lasalle/maison-04m44/20261125-fr-9cfc40a51c/1080p.mp4"
+      ],
+      "poster": "/assets/video/lachine-lasalle/maison-04m44/20261125-fr-9cfc40a51c/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "1645390e88f0a8fe0ae6fc162a22909dfbfef486a7c4f184d75441e85b16c21c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "lachine-lasalle/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/lachine-lasalle/condo-05c55/20261125/condo-05c55-lachine-lasalle-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/lachine-lasalle/condo-05c55/20261125/condo-05c55-lachine-lasalle-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "0f362a37434716810dc9e480f82a30ba07d3ac93ea7f2cbc6835ce217fb5ad91",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/laval/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-laval-fr-st-e94100aa5909.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "55b939154a0696d71f1a854d7e92289301827c7bd7071f28b1070787f80d6564",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "laval/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/laval-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/laval/hero-laval-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "4e5389795177907a15738e9cd23eb4d3e31a3b895609e3a0e501162e735e724c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "laval/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/laval/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/video/laval/succession-02a22/succession-02a22-fr-lanceur-20261124-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "b4edde0ef6361a3c347c983116116b872ce517b28c0d3f829b0eef7c538a45b3",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "laval/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/laval/fr/laval-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/laval/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "406224f50333fffdfb6e0e2ce6f6dd094ab2fed5e52da9326b37c17a82da1c02",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "laval/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/laval/maison-04m44/20261125-fr-731f8cac9f/1080p.mp4"
+      ],
+      "poster": "/assets/video/laval/maison-04m44/20261125-fr-731f8cac9f/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "38d9e3d1a63efbd1d0e1847ca9e0a576f52ee1a95bd22c6a634333c9a817d363",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "laval/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/laval/condo-05c55/20261125/condo-05c55-laval-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/laval/condo-05c55/20261125/condo-05c55-laval-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "3183a0801d384faf29fc39467c997f71e6964b236e8a419e8d918a94e80bf2b9",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/le-plateau-mont-royal/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-le-plateau-mont-royal-fr-st-a27b3a21e5ab.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "fcd5f8ada56904975389eecc284e64c958d52c8277fbe5090c955aeff812c0e3",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-plateau-mont-royal/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/le-plateau-mont-royal-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/le-plateau-mont-royal/hero-le-plateau-mont-royal-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "8e59c573365278840b6828f550d28d85fa8149cb5a27c7f676b423b721f52859",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-plateau-mont-royal/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/le-plateau-mont-royal/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/le-plateau-mont-royal/hero-le-plateau-mont-royal-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "f81dde4da9628570a037d8331f8c6ac093c9e69cff32bc7e675fbf445df347f9",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-plateau-mont-royal/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/le-plateau-mont-royal/fr/le-plateau-mont-royal-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/le-plateau-mont-royal/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "33f56ab7f617b14bcd01ff1de7d818b5b197660fe3ca9ee7523380c75e0a8289",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-plateau-mont-royal/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/le-plateau-mont-royal/maison-04m44/20261125-fr-be9fa6b277/1080p.mp4"
+      ],
+      "poster": "/assets/video/le-plateau-mont-royal/maison-04m44/20261125-fr-be9fa6b277/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "c37314251b150e1187612ce9a161ee5c90a8e2101cfccdceccbe81a2f46d7a83",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-plateau-mont-royal/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/le-plateau-mont-royal/condo-05c55/20261125/condo-05c55-le-plateau-mont-royal-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/le-plateau-mont-royal/condo-05c55/20261125/condo-05c55-le-plateau-mont-royal-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "6dd0aae4c9c4459fb889f16bd0e2ac08a7c2306feef9ac94aba9f8d0f1604e0a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/le-sud-ouest/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-le-sud-ouest-fr-st-514ad61957ec.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "2087f63c3c64e04a7f4ee2816bdb108f30b44261e9ee536c85af40f245a2faa5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-sud-ouest/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/le-sud-ouest-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/le-sud-ouest/hero-le-sud-ouest-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7aab5bae206456584bfb3addab155dcdac9724fc31f43fa2d61478ec77a766c4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-sud-ouest/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/le-sud-ouest/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/le-sud-ouest/hero-le-sud-ouest-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d68302a40a06db739a4ae677baa6e3f7d587a3ff006544598b0cef64766ca66d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-sud-ouest/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/le-sud-ouest/fr/le-sud-ouest-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/le-sud-ouest/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "930ad9f622cd135ff994cbfbb636f50f0ec07a9e2ebb3fdd06b4c29f2c402dc4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-sud-ouest/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/le-sud-ouest/maison-04m44/20261125-fr-dde058f3bc/1080p.mp4"
+      ],
+      "poster": "/assets/video/le-sud-ouest/maison-04m44/20261125-fr-dde058f3bc/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d4831fd252adefdd25e5cd7a25c4035bf0f3c96d96f897714302fdddbc2512ee",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "le-sud-ouest/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/le-sud-ouest/condo-05c55/20261125/condo-05c55-le-sud-ouest-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/le-sud-ouest/condo-05c55/20261125/condo-05c55-le-sud-ouest-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7697e7dad09bf8f3c1fa3e9d4d7d69e50c22523e77dc8e00f275bb54451ba6f0",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/longueuil/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-longueuil-fr-st-a3cc0da86f72.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "b6700a647eb3bc2582f3a3708a10ce76229d42b37c92ed81803653f31d2d414e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "longueuil/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/longueuil-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/longueuil/hero-longueuil-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "cb781cc85cc258bc177bb15c2a58170d76952ca9f0c0ba0ccd5de4e6bc826fb5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "longueuil/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/longueuil/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/longueuil/hero-longueuil-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "287517b96ed6d5a051d415c6e9aaad6761c7135565f5e640f1f839897322f06d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "longueuil/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/longueuil/fr/longueuil-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/longueuil/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "a898d0e337ca5e39fdf200f26186602c97f2526a0ab36c67635eb7db1544167b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "longueuil/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/longueuil/maison-04m44/20261125-fr-f25171e20c/1080p.mp4"
+      ],
+      "poster": "/assets/video/longueuil/maison-04m44/20261125-fr-f25171e20c/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "b1da8e79dd31f91fbb8976ffbf4ad44fda1616d0ee7e8219ab5e86a1ebf6f7a9",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "longueuil/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/longueuil/condo-05c55/20261125/condo-05c55-longueuil-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/longueuil/condo-05c55/20261125/condo-05c55-longueuil-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "5dcb4db86d35a63f01ca561b34d3031db5a7d83b7f7692d3c5b4711da4352af4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/mercier-hochelaga-maisonneuve/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-mercier-hochelaga-maisonneuve-fr-st-cf1526eaaaf6.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "b8cfc76e52b913b1e6aeb0b75460e2a6307898823b8cec9bb8ab8847d4f663e6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "mercier-hochelaga-maisonneuve/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/mercier-hochelaga-maisonneuve-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/mercier-hochelaga-maisonneuve/hero-mercier-hochelaga-maisonneuve-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "b11c6421e5c9fdf47aaeabfcebf7c905ead286b2d16999871e5faa5e001a897e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "mercier-hochelaga-maisonneuve/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/mercier-hochelaga-maisonneuve/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/mercier-hochelaga-maisonneuve/hero-mercier-hochelaga-maisonneuve-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "e64f847cb91d9346f1e87faf40b702fc8d406f72787f858ff53ea6f4f3ae97c7",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "mercier-hochelaga-maisonneuve/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/mercier-hochelaga-maisonneuve/fr/mercier-hochelaga-maisonneuve-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/mercier-hochelaga-maisonneuve/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "8d48fb6be14162c9fb76d84c029f322c724522e0c2d16b3d457d0b4c4bd014a5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "mercier-hochelaga-maisonneuve/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/mercier-hochelaga-maisonneuve/maison-04m44/20261125-fr-ae690bfb55/1080p.mp4"
+      ],
+      "poster": "/assets/video/mercier-hochelaga-maisonneuve/maison-04m44/20261125-fr-ae690bfb55/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "455b96876e1a880a2f7d97264fad70673a139e39180e5b4b81e449a07d1ece7a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "mercier-hochelaga-maisonneuve/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/mercier-hochelaga-maisonneuve/condo-05c55/20261125/condo-05c55-mercier-hochelaga-maisonneuve-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/mercier-hochelaga-maisonneuve/condo-05c55/20261125/condo-05c55-mercier-hochelaga-maisonneuve-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d3e2352ce8b1ad96dfbfccb636cbe640bcd661ccf0f091e97e9f36daf393a802",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/ndg-montreal-ouest/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-ndg-montreal-ouest-fr-st-cccbdcb27c32.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "514f46e0be150874fec1d2faa8326fb948b70b3b060bd1f87df0388f1cde17f6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ndg-montreal-ouest/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ndg-montreal-ouest-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/ndg-montreal-ouest/hero-ndg-montreal-ouest-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "ee3ee1d255c9218dca9bcca9311b9fca47e96ae13b6684408b430d16f4df9406",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ndg-montreal-ouest/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ndg-montreal-ouest/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/ndg-montreal-ouest/hero-ndg-montreal-ouest-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "25630666c16fa88605b66280b61dc9e6ae2a857a1b1e276de860183a344bb99d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ndg-montreal-ouest/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ndg-montreal-ouest/fr/ndg-montreal-ouest-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ndg-montreal-ouest/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "fc41942c389bb2dd1436cfd6afe7db01ff8bd447aa7d3f7316fdbc639c929caa",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ndg-montreal-ouest/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ndg-montreal-ouest/maison-04m44/20261125-fr-c662a2dd64/1080p.mp4"
+      ],
+      "poster": "/assets/video/ndg-montreal-ouest/maison-04m44/20261125-fr-c662a2dd64/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7251f5c446934af401bba52c1d3b23ede97512e9561c44b67d54e20d98cd5ca1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ndg-montreal-ouest/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ndg-montreal-ouest/condo-05c55/20261125/condo-05c55-ndg-montreal-ouest-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/ndg-montreal-ouest/condo-05c55/20261125/condo-05c55-ndg-montreal-ouest-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "8249882fd205078cc9da01971dee7add905a7e268ef1d9e593b0fecd3bb23c47",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/ouest-de-lile/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-ouest-de-lile-fr-st-8c2f20601b83.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "2011e959d477fa2d6858022ff289fd61489ffb9596989148919d1389398df1a5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ouest-de-lile/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ouest-de-lile-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/ouest-de-lile/hero-ouest-de-lile-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "8db105bcade71afda146cd3bc6f1091c5088d82945a95f1ba342a8239ec3b542",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ouest-de-lile/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ouest-de-lile/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/ouest-de-lile/hero-ouest-de-lile-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "a1cf4a0049281b7d4af42f30a415348a6b5925bcb1b1ecbbe22d5953cfbf5ac5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ouest-de-lile/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ouest-de-lile/fr/ouest-de-lile-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ouest-de-lile/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "f28e0e763860b0c1da16b81a87153db49b449d7f7b2aaeb8816453c02f620bc3",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ouest-de-lile/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ouest-de-lile/maison-04m44/20261125-fr-43d3f447b7/1080p.mp4"
+      ],
+      "poster": "/assets/video/ouest-de-lile/maison-04m44/20261125-fr-43d3f447b7/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "140747b316d39059fa02a6d8f5f9eff9c4e7de92ea03b90395018e254d044fc8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ouest-de-lile/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ouest-de-lile/condo-05c55/20261125/condo-05c55-ouest-de-lile-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/ouest-de-lile/condo-05c55/20261125/condo-05c55-ouest-de-lile-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "54785a9e4214e6881760d1800c50cbd8b594e1b6ac34a62e1ef8d08692fe6e62",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/outremont-westmount-vmr/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-outremont-westmount-vmr-fr-st-248de7a0b956.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "1dc137b3d0492db844053f809b82a7a0f862b06f630b03fb801734971d5ae328",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "outremont-westmount-vmr/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/outremont-westmount-vmr-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/outremont-westmount-vmr/hero-outremont-westmount-vmr-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7cc5f00e4bd405afe794ba7c33b47ad37a696221ac4cc7cc197ab96791230722",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "outremont-westmount-vmr/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/outremont-westmount-vmr/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/outremont-westmount-vmr/hero-outremont-westmount-vmr-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "30843a353b0fd5f0705359de244e5f52b029490d6893b9222188db4845d4ce56",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "outremont-westmount-vmr/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/outremont-westmount-vmr/fr/outremont-westmount-vmr-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/outremont-westmount-vmr/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "71d57288c7900159829330afca5fccf87d1eb6f937f9504b7e5e98fa10e5f6d2",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "outremont-westmount-vmr/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/outremont-westmount-vmr/maison-04m44/20261125-fr-427adbc3f2/1080p.mp4"
+      ],
+      "poster": "/assets/video/outremont-westmount-vmr/maison-04m44/20261125-fr-427adbc3f2/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "ff8785d58e62d2831b8e341010e0a808a33eda9b84e1b4dc591b66642deaf65a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "outremont-westmount-vmr/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/outremont-westmount-vmr/condo-05c55/20261125/condo-05c55-outremont-westmount-vmr-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/outremont-westmount-vmr/condo-05c55/20261125/condo-05c55-outremont-westmount-vmr-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d61769d13048a07c3bd039b8a32c2d9ebc2980cb0afb870f2d566372cc952893",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/repentigny/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-repentigny-fr-st-824070052dfd.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "90bd8813cd2ac96724eb387c204f377d29cca5d716b8bf900947dab53364ece4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "repentigny/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/repentigny-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/repentigny/hero-repentigny-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7f62bf49b4a548612b622b318c5afdcce501b52d628c6830e303323ec5190987",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "repentigny/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/repentigny/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/repentigny/hero-repentigny-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "5c42b37d88519de15ee2c89165cdd186bd517ac5e8e3e4a9d2cf4ddcdf34b63a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "repentigny/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/repentigny/fr/repentigny-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/repentigny/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "41fe6bcb85103f84642f2d5f4964246f7dac7b24c113620ce4db7e1d322286ba",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "repentigny/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/repentigny/maison-04m44/20261125-fr-89327a0e8e/1080p.mp4"
+      ],
+      "poster": "/assets/video/repentigny/maison-04m44/20261125-fr-89327a0e8e/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "054c2604534548f0686c6a00dd0007a6cbc21d1198358c8603fdf393e5b98d25",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "repentigny/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/repentigny/condo-05c55/20261125/condo-05c55-repentigny-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/repentigny/condo-05c55/20261125/condo-05c55-repentigny-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "94e7bf75640a31d47c071a676f913f6a785858e9d213561785372e9b079602cf",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/rosemont-la-petite-patrie/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-rosemont-la-petite-patrie-fr-st-6455e415c3c6.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg?v=84bedfa1f095",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "2458a43e71d8ddc5dbd338bbd0b50cca9f37e01fbd16e7c18437185b56c45fa6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "rosemont-la-petite-patrie/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/rosemont-la-petite-patrie-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont/options/o1a11/v7/rosemont-options-o1a11-v7-poster.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "242ef59e66ff4269beef07bc77bd5ba72382578d99365acc7176d30a2b05cd37",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "rosemont-la-petite-patrie/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/rosemont-la-petite-patrie/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont/succession-02a22/rosemont-succession-02a22-v08-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d063d770736a868f21915bf63f2af65cbab965722897b176415a82d4d3bf55ff",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "rosemont-la-petite-patrie/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01-rosemont-web/rosemont-la-petite-patrie/fr/rosemont-la-petite-patrie-patrimoine-03i33-fr-web-v02-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01-rosemont-web/rosemont-la-petite-patrie/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "8fa3ae60ada307b67e421f7bfde6fd391eb51993df026ad392f87e3a9996a20f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "rosemont-la-petite-patrie/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-fr-54987cc24d/1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-fr-54987cc24d/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "0489f766238c140a40094d5de4029a7de53b1a52abc7f2e95117a2b8c82afaa1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [
+        "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-fr-54987cc24d/credits.html"
+      ],
+      "pdf_links": [],
+      "required_attribution": {
+        "footer_link": "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-fr-54987cc24d/credits.html",
+        "credit_sha256": "3f40211ba2874ebb492a324fc0f79e611118dbf18384543ad23bb4842d6e2016",
+        "author": "Guerinf",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maison_shoebox_%C3%A0_Montr%C3%A9al_dans_Rosemont_10.jpg"
+      }
+    },
+    "rosemont-la-petite-patrie/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/rosemont-la-petite-patrie/condo-05c55/20261125/condo-05c55-rosemont-la-petite-patrie-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont-la-petite-patrie/condo-05c55/20261125/condo-05c55-rosemont-la-petite-patrie-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "e4c45eae6af53de34a5044c6a0eb4706848354229d2fb940a64449b9900e54cd",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/saint-laurent/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-saint-laurent-fr-st-f98b931b3460.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "a700b35a8168b98e74bae255005c6fe17eaf228bc2319891fe4fb6a235f6afaa",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "saint-laurent/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/saint-laurent-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/saint-laurent/hero-saint-laurent-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "04c15c13471fc67210828fbd9575af396dea833cbe94e2fd9758a0b863abb18c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "saint-laurent/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/saint-laurent/succession-02a22/succession-02a22-fr-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/saint-laurent/succession-02a22/succession-02a22-fr-lanceur-20261125-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "e850c574488294c3ef53d71588acf786dfa28f7e9fde57a949dc49209727b619",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "saint-laurent/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/saint-laurent/fr/saint-laurent-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/saint-laurent/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "baf5ca6e1c767764a91adbbf03a6f181f7eb2f6e493d05a2fc45e68d163a8c97",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "saint-laurent/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/saint-laurent/maison-04m44/20261125-fr-e9dae4d309/1080p.mp4"
+      ],
+      "poster": "/assets/video/saint-laurent/maison-04m44/20261125-fr-e9dae4d309/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "c9c1ef69bfcb89b7a40e6df648e7a459d427ca495fa0ba7d83ca59df3cb9c434",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "saint-laurent/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/saint-laurent/condo-05c55/20261125/condo-05c55-saint-laurent-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/saint-laurent/condo-05c55/20261125/condo-05c55-saint-laurent-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7cfd2acc9ebbf3f35d7c7b4a22e664a682e635b0d9ab7bdaf57acc6a126a6b9d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/vaudreuil-soulanges/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-vaudreuil-soulanges-fr-st-9ade0f0f02dc.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "27b5f227e7cfda4489315fd1e9f7350f789bc3fb552930ff89d91964e61c503c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "vaudreuil-soulanges/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/vaudreuil-soulanges-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/vaudreuil-soulanges/hero-vaudreuil-soulanges-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7fdd8fa5656b81f8217deabcd8da3e605f986b4ea59439ec79db07be56d5a6ba",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "vaudreuil-soulanges/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/vaudreuil-soulanges/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/video/heroes/heroes-2026-08-31-v01/vaudreuil-soulanges/02a22/vaudreuil-soulanges-02a22-hero-desktop-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "e29a0da67133f174fa36dd9e858336f76e898f0f36d98b31f422e3403b2b830a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "vaudreuil-soulanges/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/vaudreuil-soulanges/fr/vaudreuil-soulanges-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/vaudreuil-soulanges/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "77d58bbc4df5d97266af9060bb4d4f713e7a5fad2c9423cbb4fe9be7b2214656",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "vaudreuil-soulanges/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/vaudreuil-soulanges/maison-04m44/20261125-fr-1f166a0b84/1080p.mp4"
+      ],
+      "poster": "/assets/video/vaudreuil-soulanges/maison-04m44/20261125-fr-1f166a0b84/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "0f2fd34a8e49ebc56c117f6ae7fff13c00e972882d3203a02b9a42a02ce398f7",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "vaudreuil-soulanges/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/vaudreuil-soulanges/condo-05c55/20261125/condo-05c55-vaudreuil-soulanges-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/vaudreuil-soulanges/condo-05c55/20261125/condo-05c55-vaudreuil-soulanges-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "04c88f87a997855dd4b83e6954f572bdc3d9d39b00046450866479d113ed7523",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/verdun-ile-des-soeurs/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-verdun-ile-des-soeurs-fr-st-40f1d36c91b5.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "58dab6b02d839829918c268948c7a67ff2b12f86049d7ce50fb5efd425bab7a5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "verdun-ile-des-soeurs/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/verdun-ile-des-soeurs-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/verdun-ile-des-soeurs/hero-verdun-ile-des-soeurs-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "c5de7e5d9ca1356315582cdd9df6dad4284078b95cb0f0f9cbe2e275c6de17f1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "verdun-ile-des-soeurs/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/verdun-ile-des-soeurs/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4"
+      ],
+      "poster": "/assets/verdun-ile-des-soeurs/hero-verdun-ile-des-soeurs-accompagnement.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "2d78b11824efd6a97794c1e15c4eda7c976b9c9f804346301258ca776be8b869",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "verdun-ile-des-soeurs/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/verdun-ile-des-soeurs/fr/verdun-ile-des-soeurs-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/verdun-ile-des-soeurs/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "46289375e34dd37b8a4a772d55d6b0a013b3c11bab466811c263a864875806de",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "verdun-ile-des-soeurs/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/verdun-ile-des-soeurs/maison-04m44/20261125-fr-db5d82fc9f/1080p.mp4"
+      ],
+      "poster": "/assets/video/verdun-ile-des-soeurs/maison-04m44/20261125-fr-db5d82fc9f/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "dbdf4cb84267eb2ef680562794c158b422d8955536f5970f17cd73eac52838da",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "verdun-ile-des-soeurs/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/verdun-ile-des-soeurs/condo-05c55/20261125/condo-05c55-verdun-ile-des-soeurs-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/verdun-ile-des-soeurs/condo-05c55/20261125/condo-05c55-verdun-ile-des-soeurs-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "d50f0417c55fba99df52a3271c44e27b542f21e3e8777242d7ff9a387b8f3b02",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/ville-marie/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-ville-marie-fr-st-31b1e115bbbc.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "b4bb2b0ba40222268e234d0ba5d689e8f2589d80116429689b32123df7395c48",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ville-marie/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ville-marie-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/ville-marie/hero-ville-marie-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "422439882a37a7b13d4f1cee78d62af4a3e79b4504b56b346da03fc32e02371b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ville-marie/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ville-marie/succession-02a22/succession-02a22-fr-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/ville-marie/succession-02a22/succession-02a22-fr-lanceur-20261125-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "16039b0b3b65046ed763780a20aacf64d0f6970f967b33f3ac88fc1909a5c9d7",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ville-marie/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ville-marie/fr/ville-marie-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ville-marie/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "656d5c0301b7999ca4a0ba9419a8a7016a65de5ae91d96b5b5050c3829eeff7e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ville-marie/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ville-marie/maison-04m44/20261125-fr-6889565350/1080p.mp4"
+      ],
+      "poster": "/assets/video/ville-marie/maison-04m44/20261125-fr-6889565350/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "c516f485c16592d67a021385bc7fa91dba25301e20c17524faa0f413fb163ab7",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "ville-marie/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ville-marie/condo-05c55/20261125/condo-05c55-ville-marie-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/ville-marie/condo-05c55/20261125/condo-05c55-ville-marie-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "f952baabe50dc5a2a4d01aeb937f06db8ab9dadb64497682f966cf55919c82cd",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "secteurs/villeray-saint-michel-parc-extension/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-fr/accueil-villeray-saint-michel-parc-extension-fr-st-47fb2e3a5270.mp4"
+      ],
+      "poster": "/assets/video/accueil-fr/pierre-dalpe-accueil.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "fd036a9b01719ebac064b975e576c170716476372e6af42b37a9bcd8c041b420",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "villeray-saint-michel-parc-extension/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/villeray-saint-michel-parc-extension-options-o1a11-fr-1080p.mp4"
+      ],
+      "poster": "/assets/villeray-saint-michel-parc-extension/hero-villeray-saint-michel-parc-extension-options.webp",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "a3921437328149657e69667fa85f44d6df55b0150572081c5f12a5342d167c11",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "villeray-saint-michel-parc-extension/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/villeray-saint-michel-parc-extension/succession-02a22/succession-02a22-fr-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/villeray-saint-michel-parc-extension/succession-02a22/succession-02a22-fr-lanceur-20261125-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "eb7ce260a3d20b26bae23b622e15adc78d2299adfd40aa385ff893c4a939d6be",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "villeray-saint-michel-parc-extension/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/villeray-saint-michel-parc-extension/fr/villeray-saint-michel-parc-extension-patrimoine-03i33-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/villeray-saint-michel-parc-extension/fr/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "abd3cc652de290cf8800b84294798eb29fdbcef7cdda50b8b2a13df9ab8f664b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "villeray-saint-michel-parc-extension/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/villeray-saint-michel-parc-extension/maison-04m44/20261125-fr-e977291ecb/1080p.mp4"
+      ],
+      "poster": "/assets/video/villeray-saint-michel-parc-extension/maison-04m44/20261125-fr-e977291ecb/poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "0d9df5ce8726dbf34997160e94277c9f0423e1e985a2ab2ed65f975e3ea1e4de",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "villeray-saint-michel-parc-extension/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/villeray-saint-michel-parc-extension/condo-05c55/20261125/condo-05c55-villeray-saint-michel-parc-extension-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/villeray-saint-michel-parc-extension/condo-05c55/20261125/condo-05c55-villeray-saint-michel-parc-extension-fr-1080p-poster.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "54df28c4767f1aa7c036e7052f901429b750ea50a968fc69f8d97341acb4f334",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "universelle/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/universelle/maison-04m44/20261209/maison-04m44-universelle-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/universelle/maison-04m44/20261209/affiche-fr-v2/poster-fr.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "f9750ed0a3ccaa298686aba9bcb03e92fdb22031b0b634ca2573c67a438c15f5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [
+        "/assets/video/universelle/maison-04m44/20261209/habillage/credits.html"
+      ],
+      "pdf_links": [
+        "/assets/guides-vendeur-general-20261125/Guide_du_vendeur_Courtier_du_coin_FR.pdf"
+      ]
+    },
+    "05c55/index.html": {
+      "video_sources": [
+        "/assets/video/condo-05c55/universel-v01/condo-05c55-universel-fr-1080p.mp4"
+      ],
+      "poster": "/assets/video/condo-05c55/universel-v01/condo-05c55-universel-fr-poster.jpg",
+      "heroes": [
+        "c6b7f8d7fb3486ea219aeae749f2f809181e8be50db4c1b3e27f426b1abbdbe0"
+      ],
+      "approved_html_sha256": "bef7641bfd3fd04d5ab1426a80bf4b9820d9a2b414e9f4eb4661b4a0d7eb988c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/courtier-du-coin/patrimoine-fr.mp4"
+      ],
+      "poster": "/03i33/visuels-v3/poster-fr.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a4d8c2a05d1c65759075640ec3693a0edad8da7853242589d5411db4e7970e29",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/ahuntsic-cartierville/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-ahuntsic-cartierville-en-st-efcb5844a468.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8911770254122b62d3986caaeff7e5d9b54a148aeba0837639c0fd69d413a2b2",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ahuntsic-cartierville/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ahuntsic-cartierville-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/ahuntsic-cartierville/hero-ahuntsic-cartierville-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "c95669d514c00b05fb2a512dc6c7c750d34211cb854eb769be29eeb98427c7f0",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ahuntsic-cartierville/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ahuntsic-cartierville/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/ahuntsic-cartierville/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "7e5f72e36062b3f20c09289b42e2aabfc66961ab882196f89db2a661cd437503",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ahuntsic-cartierville/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ahuntsic-cartierville/en/ahuntsic-cartierville-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ahuntsic-cartierville/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "d546e7d990ffbdaa118c9722a6963dcf80b6299ccc2102e6f803c64e3e9297a5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ahuntsic-cartierville/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ahuntsic-cartierville/maison-04m44/20261125-en-c1f566461c/1080p.mp4"
+      ],
+      "poster": "/assets/video/ahuntsic-cartierville/maison-04m44/20261125-en-c1f566461c/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a94b5f4a5782cc0b7ec30b8b260ad57b9242cca2a3605017ff413e2fe7172bad",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ahuntsic-cartierville/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ahuntsic-cartierville/condo-05c55/20261130-musique-finale/condo-05c55-ahuntsic-cartierville-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/ahuntsic-cartierville/condo-05c55/20261125/condo-05c55-ahuntsic-cartierville-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "76840c7cebc0e6ce22561eb754be5c463dd62775416eb88ca7e21c17c79efdc1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/anjou-saint-leonard/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-anjou-saint-leonard-en-st-e3acb1bc25d3.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "7606512fa771673b676d5a878af78ede6a3be65b93dd8e74666b4b02cc1f76fa",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/anjou-saint-leonard/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/anjou-saint-leonard-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/anjou-saint-leonard/hero-anjou-saint-leonard-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "062597e1e7b63050fa0e0249a1cbcb51122b76d8edcc4d3a36b840fe8720cb5a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/anjou-saint-leonard/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/anjou-saint-leonard/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/anjou-saint-leonard/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "4f85e19896f67f0dddbeff21c0d780430de733358c6d3238d6558aeca742b1ad",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/anjou-saint-leonard/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/anjou-saint-leonard/en/anjou-saint-leonard-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/anjou-saint-leonard/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "622fb66cae50da0b397ca1026fdfb98986c5fdd8c572d5f408cf4ec8bd7ab552",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/anjou-saint-leonard/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/anjou-saint-leonard/maison-04m44/20261125-en-37fe14b21d/1080p.mp4"
+      ],
+      "poster": "/assets/video/anjou-saint-leonard/maison-04m44/20261125-en-37fe14b21d/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "ed3bd10770a1a043755fcdb93e8ba3cf5cce8226bc3e749275d6eea05ff01a7d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/anjou-saint-leonard/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/anjou-saint-leonard/condo-05c55/20261130-musique-finale/condo-05c55-anjou-saint-leonard-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/anjou-saint-leonard/condo-05c55/20261125/condo-05c55-anjou-saint-leonard-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "1280c1807cb35ed665cdec86eb031bc70b40289ccec4c3cdbaae2b18603b2e31",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/cdn-cote-saint-luc/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-cdn-cote-saint-luc-en-st-59bb54fa3822.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "23f14c2756b2130a44482d6f61451ffddb1df7c20786f538833b895edcce256f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/cdn-cote-saint-luc/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/cdn-cote-saint-luc-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/cdn-cote-saint-luc/hero-cdn-cote-saint-luc-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "957f8fcb8052c1af8018e5d51ba4f5a4219d973ecef90da23eb82d55487fb0c3",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/cdn-cote-saint-luc/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/cdn-cote-saint-luc/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/cdn-cote-saint-luc/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "68b6e0b185dc40d1751805c022ae43a2e46d90f44739f191019b9e274c70882f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/cdn-cote-saint-luc/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/cdn-cote-saint-luc/en/cdn-cote-saint-luc-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/cdn-cote-saint-luc/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "f5bbdcf2c42c029da052cd4460caf89237648af9a5f76d3f9c050d37968da795",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/cdn-cote-saint-luc/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/cdn-cote-saint-luc/maison-04m44/20261125-en-3e1461e2e2/1080p.mp4"
+      ],
+      "poster": "/assets/video/cdn-cote-saint-luc/maison-04m44/20261125-en-3e1461e2e2/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "b41c1fc6b740319b57a870164232291b7295429035e5a57f49c865b00f5c3104",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/cdn-cote-saint-luc/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/cdn-cote-saint-luc/condo-05c55/20261130-musique-finale/condo-05c55-cdn-cote-saint-luc-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/cdn-cote-saint-luc/condo-05c55/20261125/condo-05c55-cdn-cote-saint-luc-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "6b439221911eae88d6e5beaa24d95c1dca18edf11efbd36f48021a20250b6d3d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/lachine-lasalle/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-lachine-lasalle-en-st-96e70bebc612.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "84c1f9cb169c02129eb1ccb64eb8a31e26cae25ce3f46a64be86b441432596ff",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/lachine-lasalle/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/lachine-lasalle-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/lachine-lasalle/hero-lachine-lasalle-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "90d6d485115140b26b606dff510407bfd14e8607c930212c24b4e7514d888b05",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/lachine-lasalle/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/lachine-lasalle/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/lachine-lasalle/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "56c7c973900ec1f9043934396886dd2182b9d9c28bdb6e9775b895632c2f11d3",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/lachine-lasalle/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/lachine-lasalle/en/lachine-lasalle-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/lachine-lasalle/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "9b02b3aa8b42ba24df3de51a2125333286ac3db62e6a16cbada68a3cf36984e1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/lachine-lasalle/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/lachine-lasalle/maison-04m44/20261125-en-78837e96fe/1080p.mp4"
+      ],
+      "poster": "/assets/video/lachine-lasalle/maison-04m44/20261125-en-78837e96fe/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "620a0881b33f1743bb082e2633a89d9f3218aecd6050da77ab5abfa453ff99dc",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/lachine-lasalle/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/lachine-lasalle/condo-05c55/20261130-musique-finale/condo-05c55-lachine-lasalle-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/lachine-lasalle/condo-05c55/20261125/condo-05c55-lachine-lasalle-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8712e28d9d9bb85e0f4d84271947707f717517be913e71708166a500d8a500b8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/laval/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-laval-en-st-953f0f98a42d.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "96bcb0feb5030ce0970082a9801e966470d889f6198bd4d0cc3789d65d247879",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/laval/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/laval-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/laval/hero-laval-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "72649397d37ddb607673e9aec598fa2fd7e0b7af5f1b1cda34a36316dec1d300",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/laval/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/laval/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/laval/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "d29966ddfc7066b433da3ee08379359498ef01679c3bd832b7b0912d268ec628",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/laval/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/laval/en/laval-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/laval/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "dca19872295e5932f6ad96e6c9eb6ca6ac5ae558f4d027c5af86a7ae111f0307",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/laval/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/laval/maison-04m44/20261125-en-953c43a2ff/1080p.mp4"
+      ],
+      "poster": "/assets/video/laval/maison-04m44/20261125-en-953c43a2ff/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "6b66f92bc9c28bec7c5fc398aa310d314279502ade1df626a3f84961d76e9d35",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/laval/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/laval/condo-05c55/20261130-musique-finale/condo-05c55-laval-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/laval/condo-05c55/20261125/condo-05c55-laval-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "cd9e4a4926cbe82aaaa47789b870197e7cdfd68dfd0d26f089498637add9e986",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/le-plateau-mont-royal/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-le-plateau-mont-royal-en-st-2b6da14ac45e.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "fd5fcedd82b7c85e12caa5e54e23bf91d153f9bf2c48ae6026a00f4ac1d8ae75",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-plateau-mont-royal/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/le-plateau-mont-royal-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/le-plateau-mont-royal/hero-le-plateau-mont-royal-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "3ab5c946d2eb52f7e937aa71d1a200982070b0136ca9089696eeb67a5200d09c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-plateau-mont-royal/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/le-plateau-mont-royal/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/le-plateau-mont-royal/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a98d3353556a3256c2385fa20b236ea6a09538d0c04e4922ffbc259a22394744",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-plateau-mont-royal/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/le-plateau-mont-royal/en/le-plateau-mont-royal-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/le-plateau-mont-royal/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "88a42e8e73308334f6f0b06066b3d6361cb4eac17162f1231fc38c72dd0a658e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-plateau-mont-royal/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/le-plateau-mont-royal/maison-04m44/20261125-en-3a1bfdfe6c/1080p.mp4"
+      ],
+      "poster": "/assets/video/le-plateau-mont-royal/maison-04m44/20261125-en-3a1bfdfe6c/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8b079c301d354f40b91bdd5f81cc08333e93a299076408aaf489a9649d702f3a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-plateau-mont-royal/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/le-plateau-mont-royal/condo-05c55/20261130-musique-finale/condo-05c55-le-plateau-mont-royal-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/le-plateau-mont-royal/condo-05c55/20261125/condo-05c55-le-plateau-mont-royal-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "d2801705a119374a0a8bae90fa6d291109579d28353c6e66803114c6008e1547",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/le-sud-ouest/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-le-sud-ouest-en-st-c5aed48dc8bf.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "66400f3c7b41b548e40233d0b0eb7c0c62cecdc3a08dcdf6ebd8d762056e5a68",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-sud-ouest/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/le-sud-ouest-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/le-sud-ouest/hero-le-sud-ouest-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "551ac345400d061bd8e5edaa42c5845056af756f4e05359f3832f165d9d82bc0",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-sud-ouest/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/le-sud-ouest/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/le-sud-ouest/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a09d18bc46f3e77bf53a1ac86f21a0ca58f6b3f0275f54c396d1b55314fb87e8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-sud-ouest/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/le-sud-ouest/en/le-sud-ouest-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/le-sud-ouest/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "1599f59a795bb79ea23246277008860f1dddaf266c067722559649a3e6e3ae0e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-sud-ouest/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/le-sud-ouest/maison-04m44/20261125-en-7a329cbd85/1080p.mp4"
+      ],
+      "poster": "/assets/video/le-sud-ouest/maison-04m44/20261125-en-7a329cbd85/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "c7b38399526f2e67e7083ad0b7544282d5684881b470775e01482f7396a8a84b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/le-sud-ouest/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/le-sud-ouest/condo-05c55/20261130-musique-finale/condo-05c55-le-sud-ouest-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/le-sud-ouest/condo-05c55/20261125/condo-05c55-le-sud-ouest-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a3dd93287b1f83c41be717bae620166706c66e98697e5dca237a54622206ba1e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/longueuil/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-longueuil-en-st-f06ceff410fa.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "73d8586a0aeb7c290b89f6fca72d252c0c2543d7fb2913c5f48615b8c72b262b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/longueuil/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/longueuil-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/longueuil/hero-longueuil-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "643f44519c9efc73a2b4af9748712b6fdfef2d43594f39f223e55e9a0dc61cf6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/longueuil/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/longueuil/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/longueuil/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "58d6ce587e2eeccecd80f62bd5b0aa3f2b7405d76431264717d4207c51d35acc",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/longueuil/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/longueuil/en/longueuil-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/longueuil/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "f4f1441ae1f631be0cfe80267701bf65f313c6e2f934a089221aeaa05b577ca1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/longueuil/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/longueuil/maison-04m44/20261125-en-890d392333/1080p.mp4"
+      ],
+      "poster": "/assets/video/longueuil/maison-04m44/20261125-en-890d392333/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "f5716a54050b2ff0d0011020ccd3456173c6395a326889a41bc692bfdc0531d1",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/longueuil/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/longueuil/condo-05c55/20261130-musique-finale/condo-05c55-longueuil-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/longueuil/condo-05c55/20261125/condo-05c55-longueuil-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8ac2a24749fe2dc82dbd4ccdcad00e3b97c3dc537e280e11107271400feac66b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/mercier-hochelaga-maisonneuve/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-mercier-hochelaga-maisonneuve-en-st-73414b526e59.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "938df7d0fa2385fadc8701c00ac8d37c95b788c998a3398713ea24b6871fd930",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/mercier-hochelaga-maisonneuve/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/mercier-hochelaga-maisonneuve-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/mercier-hochelaga-maisonneuve/hero-mercier-hochelaga-maisonneuve-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "366bc26b41eee06dcb2b9553edd9dfcdd8ffedc3f70758851e951a0d5ad88349",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/mercier-hochelaga-maisonneuve/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/mercier-hochelaga-maisonneuve/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/mercier-hochelaga-maisonneuve/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "b39d89446f462a4fcc29efbddd48d34bdddf156af50b627843cd31f563ff0fae",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/mercier-hochelaga-maisonneuve/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/mercier-hochelaga-maisonneuve/en/mercier-hochelaga-maisonneuve-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/mercier-hochelaga-maisonneuve/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "1a69439c7998e54ca28db38efb2f31b695efdc8623a7afb6951b5fe5fd20279c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/mercier-hochelaga-maisonneuve/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/mercier-hochelaga-maisonneuve/maison-04m44/20261125-en-26d43bbb08/1080p.mp4"
+      ],
+      "poster": "/assets/video/mercier-hochelaga-maisonneuve/maison-04m44/20261125-en-26d43bbb08/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "cc31df9d18f907bf5c1142a6f69470688a05356d11ac4ca6d17f7efa145a15c5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/mercier-hochelaga-maisonneuve/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/mercier-hochelaga-maisonneuve/condo-05c55/20261130-musique-finale/condo-05c55-mercier-hochelaga-maisonneuve-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/mercier-hochelaga-maisonneuve/condo-05c55/20261125/condo-05c55-mercier-hochelaga-maisonneuve-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "f5fd4605631e2c3300b07d5c36349c6818063195ac3d247d83a311c82491546a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/ndg-montreal-ouest/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-ndg-montreal-ouest-en-st-55733acf4de1.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "3a343b28c2fe0e0560c8b8fb3f69ba746e7262793b2cab0b10a3037f895fdb88",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ndg-montreal-ouest/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ndg-montreal-ouest-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/ndg-montreal-ouest/hero-ndg-montreal-ouest-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "53e60d4b4ee8fc836393aed6dd840da0bcb2b079b27c7f1fa0988242fa37d90d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ndg-montreal-ouest/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ndg-montreal-ouest/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/ndg-montreal-ouest/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "737c79ce53715e2b0fb891a646af153cf3bd0d165574a03ce0d770bfa8add944",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ndg-montreal-ouest/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ndg-montreal-ouest/en/ndg-montreal-ouest-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ndg-montreal-ouest/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "6a31a5455b1ec43b5795f8b7f46701c8d3f3da2c06b046668a58dd7a2cdea3df",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ndg-montreal-ouest/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ndg-montreal-ouest/maison-04m44/20261125-en-2d0f460d34/1080p.mp4"
+      ],
+      "poster": "/assets/video/ndg-montreal-ouest/maison-04m44/20261125-en-2d0f460d34/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "63df3f77a464724ff4b07f5d79d00d58c7bab828e456359ee612ee6bafd57af4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ndg-montreal-ouest/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ndg-montreal-ouest/condo-05c55/20261130-musique-finale/condo-05c55-ndg-montreal-ouest-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/ndg-montreal-ouest/condo-05c55/20261125/condo-05c55-ndg-montreal-ouest-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "f45fe137e856955caf494e8a89068425c610e796d3bab3527ad45df00f0a5471",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/ouest-de-lile/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-ouest-de-lile-en-st-5e91c500f5c7.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "fe7f665a3d702357e7b127171905944bd4b6a90355fb8301c7ba7ff21f620427",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ouest-de-lile/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ouest-de-lile-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/ouest-de-lile/hero-ouest-de-lile-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "1f0f78ee8dddcf9434d7cfd38a9b40a4358f3d474d86b8901f0e58c928aa4e19",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ouest-de-lile/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ouest-de-lile/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/ouest-de-lile/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "d494eb5eb2d3677a2dfd2616173bb12722980a766ed62a355a94e14e0fbc16e8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ouest-de-lile/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ouest-de-lile/en/ouest-de-lile-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ouest-de-lile/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a722b0c075bab1a321b2d33e6c3223fd8ace92344b1802e235623364abcfe0a3",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ouest-de-lile/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ouest-de-lile/maison-04m44/20261125-en-0f0a957d2e/1080p.mp4"
+      ],
+      "poster": "/assets/video/ouest-de-lile/maison-04m44/20261125-en-0f0a957d2e/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "fc739b74f6c2ffade1f1f914dadbc12cb3900a1678a7c852407b2d6a8b7e0808",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ouest-de-lile/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ouest-de-lile/condo-05c55/20261130-musique-finale/condo-05c55-ouest-de-lile-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/ouest-de-lile/condo-05c55/20261125/condo-05c55-ouest-de-lile-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "b3d5e79a55f685566f90819d1fdf6b5d0c0d855ae5e3fb85b1ec01005220b44b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/outremont-westmount-vmr/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-outremont-westmount-vmr-en-st-97956c327e9a.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "1adaf1686820c785aa0ba21661659827fd7d3c4bcafe47c61c1a19f4caa1752c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/outremont-westmount-vmr/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/outremont-westmount-vmr-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/outremont-westmount-vmr/hero-outremont-westmount-vmr-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "a8925b42a3b4f205a1612faba89f941f08662b8bb55545bebb14c16cb36866b4",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/outremont-westmount-vmr/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/outremont-westmount-vmr/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/outremont-westmount-vmr/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "dcaa894cc68ecee25c15916f87a91581fb2e951166d7d754182454d7f546ec94",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/outremont-westmount-vmr/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/outremont-westmount-vmr/en/outremont-westmount-vmr-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/outremont-westmount-vmr/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "55bbcf00f9d5a12dd6f93199bfa3dc01b95590962e6512418774df9f0af3dfa2",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/outremont-westmount-vmr/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/outremont-westmount-vmr/maison-04m44/20261125-en-fe4b4018c7/1080p.mp4"
+      ],
+      "poster": "/assets/video/outremont-westmount-vmr/maison-04m44/20261125-en-fe4b4018c7/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "ec93ed73455fba219c86c8da6c933b905e8f7d5b012f4c6f87bc770fefe89f33",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/outremont-westmount-vmr/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/outremont-westmount-vmr/condo-05c55/20261130-musique-finale/condo-05c55-outremont-westmount-vmr-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/outremont-westmount-vmr/condo-05c55/20261125/condo-05c55-outremont-westmount-vmr-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "54ba65e8da1eb91e5ca32d9caf721b4f378987502fea531df0b350a8e4ad641e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/repentigny/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-repentigny-en-st-d374edb5311a.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "369a2ef677c7fbb0b63d8c553611d2e8adff517ee0cd838a46e94972e9055a4d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/repentigny/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/repentigny-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/repentigny/hero-repentigny-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "3581bab13eac3112b88ff46beb7c000892bdf77eea444a047bc0dd47ade87b35",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/repentigny/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/repentigny/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/repentigny/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "80b8ec3d366c8961340a6f03c1b7e9157d85037f0751bdd7d03fe18c39fb7394",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/repentigny/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/repentigny/en/repentigny-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/repentigny/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "43aff5ae879a7238db7166302fe94430ae338e3c64b0e76de3bd47e25666df49",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/repentigny/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/repentigny/maison-04m44/20261125-en-9e31484042/1080p.mp4"
+      ],
+      "poster": "/assets/video/repentigny/maison-04m44/20261125-en-9e31484042/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "7d9d4ec717107e1dba8517a4680a5682548468c9939ed774914c500dde7128a6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/repentigny/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/repentigny/condo-05c55/20261130-musique-finale/condo-05c55-repentigny-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/repentigny/condo-05c55/20261125/condo-05c55-repentigny-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "9ebd44fca3e251c880aaf01f4312a374df769f3b6d08d5b29f05b12f8fdc4f08",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/rosemont-la-petite-patrie/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-rosemont-la-petite-patrie-en-st-aacf8267938f.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "3082ec88d0dd2650865274db44266e08285f09b751686722b7379870f00dd384",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": [
+        "/assets/guides-vendeur-en-20261125/Sellers_guide_rosemont-la-petite-patrie.pdf"
+      ]
+    },
+    "en/rosemont-la-petite-patrie/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/rosemont-la-petite-patrie-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": null,
+      "heroes": [],
+      "approved_html_sha256": "6223e2032abcd8ba08f36b111d237fd3b9328b0e263db24a7b6c92c55e611ffa",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/rosemont-la-petite-patrie/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/rosemont-la-petite-patrie/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont-la-petite-patrie/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8746990def7a35d57a98a4902385536aac2302172bb6f5d420cf263dd5d2c66d",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/rosemont-la-petite-patrie/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/rosemont-la-petite-patrie/en/rosemont-la-petite-patrie-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/rosemont-la-petite-patrie/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "3e30bedba4067885b43b718e4394237e4e4c76ad2122c362e9c5d1aa1a59c1c7",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/rosemont-la-petite-patrie/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-en-62332e38bb/1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-en-62332e38bb/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a36d28539898eef5ef572387ee8073f67182e25e8f5cf38c11fa2bf555b46ad8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [
+        "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-en-62332e38bb/credits.html"
+      ],
+      "pdf_links": [],
+      "required_attribution": {
+        "footer_link": "/assets/video/rosemont-la-petite-patrie/maison-04m44/20261125-en-62332e38bb/credits.html",
+        "credit_sha256": "b73aa067f1f5c2507f18b3ca318f2dd694b7eba2e98eb65a73e37150fe87a769",
+        "author": "Guerinf",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maison_shoebox_%C3%A0_Montr%C3%A9al_dans_Rosemont_10.jpg"
+      }
+    },
+    "en/rosemont-la-petite-patrie/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/rosemont-la-petite-patrie/condo-05c55/20261130-musique-finale/condo-05c55-rosemont-la-petite-patrie-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/rosemont-la-petite-patrie/condo-05c55/20261125/condo-05c55-rosemont-la-petite-patrie-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "398d6a5a413fcf322f33d5d752420cf6f08880f26dbbd97a70dfa13ee7a0b1b8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/saint-laurent/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-saint-laurent-en-st-336a35511ba4.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "b4778fb0d452f6c328343278150c814ef2a4193513e7fd9dddd45350da0efb58",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/saint-laurent/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/saint-laurent-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/saint-laurent/hero-saint-laurent-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "42443c8c8b15e9c2755ed438370e534eb12ea9d5d8db2cda78e4d7bd9e488252",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/saint-laurent/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/saint-laurent/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/saint-laurent/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "9f24dd9369dc4e3a4210c8a26b799b3cd3c81f027cc2f391c03c883f86cea3df",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/saint-laurent/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/saint-laurent/en/saint-laurent-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/saint-laurent/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "a859c00aed85025eaf1acacdef58445df823e436f64204cf3651b4cb0f1cbf9b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/saint-laurent/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/saint-laurent/maison-04m44/20261125-en-b9208096c7/1080p.mp4"
+      ],
+      "poster": "/assets/video/saint-laurent/maison-04m44/20261125-en-b9208096c7/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8ada68e49b1b527d7927c971de5b7c99e50bb7887a82aad5d013b58a4c5ad23a",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/saint-laurent/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/saint-laurent/condo-05c55/20261130-musique-finale/condo-05c55-saint-laurent-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/saint-laurent/condo-05c55/20261125/condo-05c55-saint-laurent-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "0db5d1289e0907ae4544d16ce1d2f29ea8f847649b3eb3772480602458b2169c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/vaudreuil-soulanges/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-vaudreuil-soulanges-en-st-098ddc871170.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "383542ef16814706a26d9693653a839070667394644a1a4ffd3370d6d8367e0c",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/vaudreuil-soulanges/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/vaudreuil-soulanges-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/vaudreuil-soulanges/hero-vaudreuil-soulanges-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "7d79d0c2adc54816928e8092077e777c590048cbf0619225e74f93c256556bbe",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/vaudreuil-soulanges/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/vaudreuil-soulanges/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/vaudreuil-soulanges/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "220bfb5060a415e9dfd612744952693cfd166c8cee6cb18fc28e26869d485520",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/vaudreuil-soulanges/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/vaudreuil-soulanges/en/vaudreuil-soulanges-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/vaudreuil-soulanges/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "27d49d91a42cea3acadb2b79a628fdc2e4b138b84e8d0c7b124c1d6af0c5845f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/vaudreuil-soulanges/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/vaudreuil-soulanges/maison-04m44/20261125-en-f9ad507e74/1080p.mp4"
+      ],
+      "poster": "/assets/video/vaudreuil-soulanges/maison-04m44/20261125-en-f9ad507e74/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "af0d3a5966e3c9a557f6a77777b3fb1f75cf3178f298baddc8df8d48bf4f5e58",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/vaudreuil-soulanges/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/vaudreuil-soulanges/condo-05c55/20261130-musique-finale/condo-05c55-vaudreuil-soulanges-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/vaudreuil-soulanges/condo-05c55/20261125/condo-05c55-vaudreuil-soulanges-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "97ddf2ae86af5ab17f19d95093161a93d331fac2d6cfad42306cac3e6d65ae32",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/verdun-ile-des-soeurs/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-verdun-ile-des-soeurs-en-st-36ba83452f6a.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "de9c7d8920c39e94b9adbf0b2607eb945c7bf099c896f202c32e6c0df38013cc",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/verdun-ile-des-soeurs/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/verdun-ile-des-soeurs-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/verdun-ile-des-soeurs/hero-verdun-ile-des-soeurs-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "bb3156f98f6fee37e21aeeb7463fba4e6bb5f064190265478586d5e8b1fb10f6",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/verdun-ile-des-soeurs/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/verdun-ile-des-soeurs/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/verdun-ile-des-soeurs/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "5f1d3b2204b2b853287bd84c1705729a31d66891400c83f21f381a1febdda923",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/verdun-ile-des-soeurs/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/verdun-ile-des-soeurs/en/verdun-ile-des-soeurs-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/verdun-ile-des-soeurs/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "de4af8bbe9a60a57356e5c58efe4c4d78cd4e6e8596a7d60c9508e2477e98d16",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/verdun-ile-des-soeurs/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/verdun-ile-des-soeurs/maison-04m44/20261125-en-94f78ac490/1080p.mp4"
+      ],
+      "poster": "/assets/video/verdun-ile-des-soeurs/maison-04m44/20261125-en-94f78ac490/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "f789215544973d1b1529679212b8779576de86683dd8ecbf6d606e378ec5423b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/verdun-ile-des-soeurs/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/verdun-ile-des-soeurs/condo-05c55/20261130-musique-finale/condo-05c55-verdun-ile-des-soeurs-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/verdun-ile-des-soeurs/condo-05c55/20261125/condo-05c55-verdun-ile-des-soeurs-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "4a6e0cedb7ef339e207e9f98e2be51b02b88212a609825a3bc4f0817e4079d11",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/ville-marie/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-ville-marie-en-st-fe4c0723dfef.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "5faf87b73ad6ac813a076d54fd9149f8ebb56f96c2433fe852afb962bf9289db",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ville-marie/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/ville-marie-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/ville-marie/hero-ville-marie-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "1d6ffd03946f0b957865b46074716679349f1029245269d1d30fbd8002501c7f",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ville-marie/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/ville-marie/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/ville-marie/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "27c6ee40d11f9763444d261dbc43eaf1a375d92c5d892ccb2f56cdd561676520",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ville-marie/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/ville-marie/en/ville-marie-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/ville-marie/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "787b2216cd858bd12b4fc1923fb732a3fd3208b90e92060f231ba2b9fc256991",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ville-marie/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/ville-marie/maison-04m44/20261125-en-0c68e235b3/1080p.mp4"
+      ],
+      "poster": "/assets/video/ville-marie/maison-04m44/20261125-en-0c68e235b3/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "bbe87a8bb29ad259ae78096cd640a2f630bd030472c851d04f013141bdba1829",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/ville-marie/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/ville-marie/condo-05c55/20261130-musique-finale/condo-05c55-ville-marie-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/ville-marie/condo-05c55/20261125/condo-05c55-ville-marie-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "26921812c880de8e2a20d911c26cda2e2f572f5c89218edd4cc5c8b8cd598d91",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/secteurs/villeray-saint-michel-parc-extension/index.html": {
+      "video_sources": [
+        "/assets/video/accueil-en/accueil-villeray-saint-michel-parc-extension-en-st-fa2047cf7bae.mp4"
+      ],
+      "poster": "/assets/video/accueil-en/pierre-dalpe-accueil-en-st-b06ab541beff.jpg",
+      "heroes": [],
+      "approved_html_sha256": "74c4c43d337c5d997ba6bcd96ad6c1dbf197e64b356276a96cdad89b72948c0b",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/villeray-saint-michel-parc-extension/o1a11/index.html": {
+      "video_sources": [
+        "/assets/video/options/o1a11/2026-12-01/villeray-saint-michel-parc-extension-options-o1a11-en-1080p.mp4"
+      ],
+      "poster": "/assets/villeray-saint-michel-parc-extension/hero-villeray-saint-michel-parc-extension-options.webp",
+      "heroes": [],
+      "approved_html_sha256": "aac0837f0f464f7ee7e479d04889e99b106ac0cbdbe591d43f52accedd68c1b7",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/villeray-saint-michel-parc-extension/02a22/index.html": {
+      "video_sources": [
+        "/assets/video/villeray-saint-michel-parc-extension/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4"
+      ],
+      "poster": "/assets/video/villeray-saint-michel-parc-extension/succession-02a22/en/succession-02a22-en-lanceur-20261125-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "5205a007d512de9c82370f30b6f207f75427960f3de9b31be2f67c6eb853a84e",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/villeray-saint-michel-parc-extension/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/2026-12-01/villeray-saint-michel-parc-extension/en/villeray-saint-michel-parc-extension-patrimoine-03i33-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/patrimoine/03i33/2026-12-01/villeray-saint-michel-parc-extension/en/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "2b5804762fb83ac00e789fffa7e1bcde1f720c63338dabdd98fa4949edcde3f5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/villeray-saint-michel-parc-extension/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/villeray-saint-michel-parc-extension/maison-04m44/20261125-en-e18e0b1105/1080p.mp4"
+      ],
+      "poster": "/assets/video/villeray-saint-michel-parc-extension/maison-04m44/20261125-en-e18e0b1105/poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8988594cc648355a9654f57c7d351c5ec6ac779e840f6fb7e48a0ec1230fa626",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/villeray-saint-michel-parc-extension/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/villeray-saint-michel-parc-extension/condo-05c55/20261130-musique-finale/condo-05c55-villeray-saint-michel-parc-extension-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/villeray-saint-michel-parc-extension/condo-05c55/20261125/condo-05c55-villeray-saint-michel-parc-extension-en-1080p-poster.jpg",
+      "heroes": [],
+      "approved_html_sha256": "3fa53a4d1b370b83bdacfbea50fec31b9a90037b665ed255eaf48fd512276640",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/universelle/04m44/index.html": {
+      "video_sources": [
+        "/assets/video/universelle/maison-04m44/20261209/maison-04m44-universelle-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/universelle/maison-04m44/20261209/affiche-v2/poster-en.jpg",
+      "heroes": [
+        "3c9026621946449be328010bba9c23119e97ecab0651c3d4d1fa83c118f03f71"
+      ],
+      "approved_html_sha256": "7bdcaaa6d91327d09271c9df7d8faaf51cf1c7fe4409df1f823b7fe5cac6dcd5",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": [
+        "/assets/guides-vendeur-general-20261125/Sellers_guide_Courtier_du_coin_EN.pdf"
+      ]
+    },
+    "en/05c55/index.html": {
+      "video_sources": [
+        "/assets/video/condo-05c55/universel-v01/condo-05c55-universel-en-1080p.mp4"
+      ],
+      "poster": "/assets/video/condo-05c55/universel-v01/condo-05c55-universel-en-poster.jpg",
+      "heroes": [
+        "c6b7f8d7fb3486ea219aeae749f2f809181e8be50db4c1b3e27f426b1abbdbe0"
+      ],
+      "approved_html_sha256": "6bbf02eec1f5aff01e1ae4d684d78a845b30d07b9b91c3e69b4427cd4e961ec9",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    },
+    "en/03i33/index.html": {
+      "video_sources": [
+        "/assets/video/patrimoine/03i33/courtier-du-coin/patrimoine-en.mp4"
+      ],
+      "poster": "/03i33/visuels-v3/poster-en.jpg",
+      "heroes": [],
+      "approved_html_sha256": "8c19f8b8d520fc1b14eb7b6218e4735653aa41114a5cb711b8c45e3231be65a8",
+      "caption_mode": "burned",
+      "allowed_media_credit_links": [],
+      "pdf_links": []
+    }
+  }
+}
