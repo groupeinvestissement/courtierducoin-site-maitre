@@ -1,5 +1,10 @@
 {
-  "asset_release": "production-2026-12-13",
+  "asset_release": "production-2026-12-23",
+  "base_asset_release": "production-2026-12-13",
+  "asset_releases": [
+    "production-2026-12-13",
+    "production-2026-12-23"
+  ],
   "files": [
     {
       "path": ".htaccess",
@@ -77,8 +82,8 @@
     },
     {
       "path": "a-propos-pierre-dalpe/index.html",
-      "size": 9495,
-      "sha256": "d50448972cbc54c2f441c7820a3c84db17bef0336c2e32b428d50bec2957c7a8",
+      "size": 11828,
+      "sha256": "9352d73e6bab712e6f27d83062a291bdf09a2310fb4a0cceca58d24568f09029",
       "storage": "git"
     },
     {
@@ -5088,6 +5093,13 @@
       "bundle": "public-assets-04.tar"
     },
     {
+      "path": "assets/video/lachine-lasalle/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 59291443,
+      "sha256": "9803c32dd3d020773d6c9cefe7ae81e70bea0859634a397d69e527aed04ff992",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/laval/condo-05c55/20261125/condo-05c55-laval-en-1080p-poster.jpg",
       "size": 95013,
       "sha256": "406d9d317a294e6ca778104ec8074b6df9d1d6445e284eb46cabfe8de7587274",
@@ -5332,6 +5344,13 @@
       "bundle": "public-assets-05.tar"
     },
     {
+      "path": "assets/video/le-plateau-mont-royal/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 57362914,
+      "sha256": "4ec10dd79a1ca02fe87f13c1a87d7d126bac7474413c5f33169db73ae7c8a85c",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/le-sud-ouest/condo-05c55/20261125/condo-05c55-le-sud-ouest-en-1080p-poster.jpg",
       "size": 100874,
       "sha256": "249deeb0a683392826e207c88fecc471817d2366cc3626c78459ed214811f0a9",
@@ -5442,6 +5461,13 @@
       "sha256": "f1cb0e05419567071af31746cc1ca5661249ca39c91c8a495e1d709312b3347c",
       "storage": "release",
       "bundle": "public-assets-05.tar"
+    },
+    {
+      "path": "assets/video/le-sud-ouest/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 57664871,
+      "sha256": "7e8c55c70387ea5871f0a521b29a35eb63f37e2943a227ec1d7cc78aad4bd729",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
     },
     {
       "path": "assets/video/longueuil/condo-05c55/20261125/condo-05c55-longueuil-en-1080p-poster.jpg",
@@ -5556,6 +5582,13 @@
       "bundle": "public-assets-05.tar"
     },
     {
+      "path": "assets/video/longueuil/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 58441480,
+      "sha256": "a3efcad0d733b170c6386aeda3fa1d0a54186f9f5ae31e3b16c2cca671492cc3",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/mercier-hochelaga-maisonneuve/condo-05c55/20261125/condo-05c55-mercier-hochelaga-maisonneuve-en-1080p-poster.jpg",
       "size": 124737,
       "sha256": "58aae25516f7bcad84c84e89a3f1f27df5d9db56d8e988dc247285aa4c28b005",
@@ -5668,6 +5701,13 @@
       "bundle": "public-assets-05.tar"
     },
     {
+      "path": "assets/video/mercier-hochelaga-maisonneuve/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 58163127,
+      "sha256": "5ac0bfc2812e6ef9001b5acb6b7b644c3e1f2ac68e0f7b3fd48b0fa401dec12a",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/ndg-montreal-ouest/condo-05c55/20261125/condo-05c55-ndg-montreal-ouest-en-1080p-poster.jpg",
       "size": 97055,
       "sha256": "6febdbe7e055aa9dadf264cd1c10ca43e3a665363dec3105ef20b263e0b07110",
@@ -5778,6 +5818,13 @@
       "sha256": "247097670051b10f5beadf1bdf5a27fdc6401be635f4c874201b700ef5e67ce9",
       "storage": "release",
       "bundle": "public-assets-06.tar"
+    },
+    {
+      "path": "assets/video/ndg-montreal-ouest/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 57208125,
+      "sha256": "5fe894e9c817a8d81cffc89bb2a3f10cfae8ef9a6ce55b26f6b9c9f14fce8f27",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
     },
     {
       "path": "assets/video/options/o1a11/2026-12-01/ahuntsic-cartierville-options-o1a11-en-1080p.mp4",
@@ -6268,6 +6315,13 @@
       "bundle": "public-assets-08.tar"
     },
     {
+      "path": "assets/video/ouest-de-lile/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 59298106,
+      "sha256": "a367d71ccb3a1691b9d5e74b7eb088de4568375379e1ce1cf1d010b64ba1ee9d",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/outremont-westmount-vmr/condo-05c55/20261125/condo-05c55-outremont-westmount-vmr-en-1080p-poster.jpg",
       "size": 91215,
       "sha256": "c935437591ee244d53e714581a75ba5b1f02a0c5d3bf48d1dced4f44470e6331",
@@ -6378,6 +6432,13 @@
       "sha256": "ca96581e6867ba618958bbed0a695f5bc31ff32b9ba7e9c6d83676b59533425f",
       "storage": "release",
       "bundle": "public-assets-08.tar"
+    },
+    {
+      "path": "assets/video/outremont-westmount-vmr/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 59044703,
+      "sha256": "fa02c5ce2134484faa1e4956af53cb8b5c86d6e82439d1aa58072a43700662a3",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
     },
     {
       "path": "assets/video/patrimoine/03i33/2026-12-01-rosemont-web/rosemont-la-petite-patrie/fr/poster.jpg",
@@ -7285,6 +7346,13 @@
       "bundle": "public-assets-10.tar"
     },
     {
+      "path": "assets/video/repentigny/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 55442241,
+      "sha256": "22ed4e5fcc565eb6b6fbb40ece448ab8828cc083625f4130614ecdececf2adcc",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/rosemont-la-petite-patrie/condo-05c55/20261125/condo-05c55-rosemont-la-petite-patrie-en-1080p-poster.jpg",
       "size": 103527,
       "sha256": "5d1e46df269267d5710a1a2788986c09bef901641a95c3205d7704488d3b2f1a",
@@ -7845,6 +7913,13 @@
       "bundle": "public-assets-11.tar"
     },
     {
+      "path": "assets/video/vaudreuil-soulanges/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 48336850,
+      "sha256": "5507033189769c03640251ec687acd67007dcc8693904c5f1583c1b10beedef4",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
+    },
+    {
       "path": "assets/video/verdun-ile-des-soeurs/condo-05c55/20261125/condo-05c55-verdun-ile-des-soeurs-en-1080p-poster.jpg",
       "size": 84158,
       "sha256": "267e99c28bf61e57315a851399018d41b2a4b7f7f125a1d4aad13556394c1214",
@@ -7955,6 +8030,13 @@
       "sha256": "39eadbff9176b00945f964a30715206ea5b8c63b6cf790b2ac6b279b1507afd3",
       "storage": "release",
       "bundle": "public-assets-11.tar"
+    },
+    {
+      "path": "assets/video/verdun-ile-des-soeurs/succession-02a22/succession-02a22-fr-lanceur-20261124-1080p.mp4",
+      "size": 57002463,
+      "sha256": "7d2844c842a09d6e36264f71b1c0614e3a1dc041504a6471a0e54188359bb57d",
+      "storage": "release",
+      "bundle": "public-assets-13.tar"
     },
     {
       "path": "assets/video/ville-marie/condo-05c55/20261125/condo-05c55-ville-marie-en-1080p-poster.jpg",
@@ -8500,8 +8582,8 @@
     },
     {
       "path": "en/a-propos-pierre-dalpe/index.html",
-      "size": 9340,
-      "sha256": "7159fd72017cca36f14e44bd524406b7bdcb71de461ebcc392899a8e41bd55ea",
+      "size": 11503,
+      "sha256": "d01b3aef18c4571fdee3c0886f356628c881e3f5049199eeecacf3873a27e28a",
       "storage": "git"
     },
     {
@@ -8608,8 +8690,8 @@
     },
     {
       "path": "en/index.html",
-      "size": 20062,
-      "sha256": "f858bcdda7e0cbd43c361d45a356d686ae69203614e1998f89ad6ebb742f9852",
+      "size": 20186,
+      "sha256": "7892349d1d0c3abc94d43d837dfbd5743d9d9e1e6bf90418adc988a10185942e",
       "storage": "git"
     },
     {
@@ -9287,7 +9369,7 @@
     {
       "path": "go/qr-entry.php",
       "size": 1319,
-      "sha256": "0cf1167e546c0350d897a6933244a924b6a3df3614105c08a0b41916f584a8e6",
+      "sha256": "2c2982bf53504a3ce303e4a86a959161e152fb3ce97ca9ead7db8b06bdc5ab0f",
       "storage": "git"
     },
     {
@@ -9311,8 +9393,8 @@
     },
     {
       "path": "index.html",
-      "size": 21042,
-      "sha256": "9639b7a1b8e96a254c6613a8d154dfbc030d63e891231a3f91d7d53295eb5881",
+      "size": 21167,
+      "sha256": "1425b76d840ee334a0e22e075f483fe84de5f5cb36121c68541559d107cfc8e6",
       "storage": "git"
     },
     {
@@ -9335,8 +9417,8 @@
     },
     {
       "path": "lachine-lasalle/02a22/index.html",
-      "size": 20458,
-      "sha256": "9e07750e332e26b56097df80b3a0389c50c7602ca68f813e759af829c63d08f0",
+      "size": 20481,
+      "sha256": "40e0a9522230c147107adb2341249a73b1c24bb16a039d2772968123f36a9db6",
       "storage": "git"
     },
     {
@@ -9407,8 +9489,8 @@
     },
     {
       "path": "le-plateau-mont-royal/02a22/index.html",
-      "size": 20990,
-      "sha256": "d7ab2c93d0aaa9f42b3831987c9fbf1e85ef715b59575a413700624e257e9d33",
+      "size": 21057,
+      "sha256": "5e7e08ec1f6a86eebea675760d03d6530f685bdaa510fa91edf3f0b1e8f31e14",
       "storage": "git"
     },
     {
@@ -9437,8 +9519,8 @@
     },
     {
       "path": "le-sud-ouest/02a22/index.html",
-      "size": 20494,
-      "sha256": "ff1086c64d66586402a9c89bb9ea6d67923522b0afd3feaf6b51dc0ba9878b21",
+      "size": 20554,
+      "sha256": "f6f8cd8ad583ce647e08a6b3982d071d042c3004ecd6ffe310cfe0d416ea8c35",
       "storage": "git"
     },
     {
@@ -9467,8 +9549,8 @@
     },
     {
       "path": "longueuil/02a22/index.html",
-      "size": 20381,
-      "sha256": "611953ca867639dac6751b41cf87627105f3b180c7e9eaae5a1f71e5d60e5b53",
+      "size": 20435,
+      "sha256": "b95d86d41912c6d2ce609d8b01fc789ead1abd01f8acfde3e33d261d39d833db",
       "storage": "git"
     },
     {
@@ -9503,8 +9585,8 @@
     },
     {
       "path": "mercier-hochelaga-maisonneuve/02a22/index.html",
-      "size": 21508,
-      "sha256": "8d6a93eae0727c7c68a05a4090e9319ee53403d5487107d671aa1a9ab053fb4f",
+      "size": 21576,
+      "sha256": "d8e631409f8afd1e9dad7211dd278dbf47cd455cfd086623ab69e94a719eaecd",
       "storage": "git"
     },
     {
@@ -9533,8 +9615,8 @@
     },
     {
       "path": "ndg-montreal-ouest/02a22/index.html",
-      "size": 20995,
-      "sha256": "a0ab95f86dd44a2c23501cacae290ec1628e418a2373f8cec2127539dc103e15",
+      "size": 21070,
+      "sha256": "7dd456d03cd3f0cc94a8e9a2585a45ddf2878dc2e1604f653d27d66436a38390",
       "storage": "git"
     },
     {
@@ -9581,8 +9663,8 @@
     },
     {
       "path": "ouest-de-lile/02a22/index.html",
-      "size": 21445,
-      "sha256": "0c4d6bbefd5dc89a888692dade719d532f8d93c1c49c4c0554f78d2e251772b2",
+      "size": 21511,
+      "sha256": "379ccde95b0b194ed0b4f1fd40bcaa7d3f7cbddf97db31dc3fc7b59378d39d9e",
       "storage": "git"
     },
     {
@@ -9611,8 +9693,8 @@
     },
     {
       "path": "outremont-westmount-vmr/02a22/index.html",
-      "size": 21271,
-      "sha256": "104c91766c87c922daf5419568cdbb643dd6c2d3cacea66672f27d7e0bf86842",
+      "size": 21357,
+      "sha256": "047e2b8329305c6981521614a377f6e2e8c6a1391094cdd735d5ee5788d7265b",
       "storage": "git"
     },
     {
@@ -9641,8 +9723,8 @@
     },
     {
       "path": "repentigny/02a22/index.html",
-      "size": 20425,
-      "sha256": "fdd6831c2a106ec2150468b57a9d2eb653ff19ba00aaf7d917df21df7f9c3d91",
+      "size": 20481,
+      "sha256": "a46932b325b00a6c5f2d89a6ad60cbd039bdda1989ffa0760149ab5965b2b7ad",
       "storage": "git"
     },
     {
@@ -9865,8 +9947,8 @@
     },
     {
       "path": "secteurs/rosemont-la-petite-patrie/index.html",
-      "size": 25137,
-      "sha256": "a957ea673792190ab28a8a254944f299773779b7f78b4357ff5c2e43bf455fb5",
+      "size": 24505,
+      "sha256": "138310aa1590ecdd8151a698a5d468fbac89f188938800854b86f5e1a1f71c4b",
       "storage": "git"
     },
     {
@@ -9979,8 +10061,8 @@
     },
     {
       "path": "vaudreuil-soulanges/02a22/index.html",
-      "size": 28473,
-      "sha256": "93dcbd0a48877ca434214822ae050b154e27044387de7d143335d004ed6e9f6e",
+      "size": 28847,
+      "sha256": "9c37296746057aa385ee65fca4fd9810b9f33bd5290671d4e8cf13c781237bc1",
       "storage": "git"
     },
     {
@@ -10027,8 +10109,8 @@
     },
     {
       "path": "verdun-ile-des-soeurs/02a22/index.html",
-      "size": 21481,
-      "sha256": "bb9cbb84977beee5352041d1cf3c20fb922b09834fd864aa8b1abbbfa4e11c61",
+      "size": 21566,
+      "sha256": "063983e062501f42e2388b5feea17009f934e14b9ded88c19a97625c76e6ad4d",
       "storage": "git"
     },
     {
