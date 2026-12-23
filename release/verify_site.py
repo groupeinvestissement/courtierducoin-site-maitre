@@ -266,6 +266,22 @@ def main():
         print(f'Manifeste public invalide : {error}', file=sys.stderr)
         return 1
     issues = check_files(root, files, tracked) + check_pages(root, files)
+    from validate_video_ux import validate
+    from test_video_ux_guard import run_negative_tests
+    approval = json.loads((TOOLS / 'approved_video_ux.json').read_text(encoding='utf-8'))
+    guard = validate(root, approval)
+    if guard['status'] != 'PASS':
+        issues.append('Video UX guard failed')
+        issues.extend(item['path'] + ': ' + item['error'] for item in guard['errors'])
+    else:
+        print(f"Video UX: {guard['passed']} / {guard['expected']} approved pages.")
+        try:
+            tested = run_negative_tests(root, approval)
+            print(f"Video UX regression tests: {len(tested)} / 9 mutations rejected.")
+            if len(tested) != 9:
+                issues.append('Video UX negative test count mismatch')
+        except Exception as exc:
+            issues.append(f'Video UX negative test failed: {exc}')
     if args.bundles:
         issues.extend(check_bundles(args.bundles, files))
     if issues:
