@@ -10,5 +10,14 @@
   "rosemont_source_media_sha256_matched": 12,
   "actual_form_submissions": 0,
   "hostinger_git_autodeployment": "unchanged; keep disabled",
-  "reference_note": "Targeted release backup; no Hostinger deployment from Git."
+  "reference_note": "Targeted release backup; no Hostinger deployment from Git. Previous releases preserved.",
+  "video_ux_public_html_sha256_verified": 234,
+  "embedded_captions_kept": 234,
+  "redundant_caption_tracks_removed": 147,
+  "ahuntsic_fr_new_media": {
+    "path": "assets/video/ahuntsic-cartierville/maison-04m44/20261223-fr-2325ddb91c65/1080p.mp4",
+    "sha256": "2325ddb91c655156792a3c07010cd4603390f76a58b8778b4b391fcc171df5c0",
+    "size": 54880477
+  },
+  "asset_bundle_14_sha256": "3f9229fb06241d259ae82457bb8f917106dc238246a32ffed567a5a838195182"
 }
