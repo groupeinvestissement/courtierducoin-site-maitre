@@ -1,14 +1,15 @@
 # Courtier du Coin
 
-Ce dépôt contient la version publique de référence de Courtier du Coin mise à jour le 23 décembre 2026 (UTC). Le manifeste `release/public-files.json` identifie chaque fichier, son empreinte SHA-256 et son emplacement. Les médias qui dépasseraient la taille utile du dépôt sont regroupés dans les versions GitHub `production-2026-12-13` (socle) et `production-2026-12-23` (delta Succession).
+Ce dépôt contient la version publique de référence de Courtier du Coin mise à jour le 23 décembre 2026 (UTC). Le manifeste `release/public-files.json` identifie chaque fichier, son empreinte SHA-256 et son emplacement. Les médias qui dépasseraient la taille utile du dépôt sont regroupés dans les versions GitHub `production-2026-12-13` (socle) , `production-2026-12-23` (delta Succession) et `production-2026-12-23-video-ux` (delta audio et lecteurs).
 
 ## Reconstituer le site public
 
-Depuis le dépôt Git au tag `production-2026-12-23`, télécharger les douze archives du socle et l’archive delta dans le même dossier, puis créer une arborescence de vérification. Ne pas utiliser le tag du 13 décembre pour restaurer les nouvelles pages.
+Depuis le dépôt Git au tag `production-2026-12-23-video-ux`, télécharger les douze archives du socle et l’archive delta dans le même dossier, puis créer une arborescence de vérification. Ne pas utiliser le tag du 13 décembre pour restaurer les nouvelles pages.
 
 ```shell
 gh release download production-2026-12-13 --pattern 'public-assets-*.tar' --dir archives-production
 gh release download production-2026-12-23 --pattern 'public-assets-13.tar' --dir archives-production
+gh release download production-2026-12-23-video-ux --pattern 'public-assets-14.tar' --dir archives-production
 python3 tools/materialiser-production.py archives-production site-production-a-verifier
 ```
 

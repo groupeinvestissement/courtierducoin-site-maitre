@@ -1,9 +1,10 @@
 {
-  "asset_release": "production-2026-12-23",
+  "asset_release": "production-2026-12-23-video-ux",
   "base_asset_release": "production-2026-12-13",
   "asset_releases": [
     "production-2026-12-13",
-    "production-2026-12-23"
+    "production-2026-12-23",
+    "production-2026-12-23-video-ux"
   ],
   "files": [
     {
@@ -14,8 +15,8 @@
     },
     {
       "path": "03i33/index.html",
-      "size": 18356,
-      "sha256": "64a05504330ae9d1f615b6a9c70f68e896700d7992c0cc40fd97aff4a18b2ec8",
+      "size": 18145,
+      "sha256": "a4d8c2a05d1c65759075640ec3693a0edad8da7853242589d5411db4e7970e29",
       "storage": "git"
     },
     {
@@ -70,8 +71,8 @@
     },
     {
       "path": "05c55/index.html",
-      "size": 22719,
-      "sha256": "0d98c5aadb310c0f6f927435f5752f047d9177cf2a626e80c037b30212fe8008",
+      "size": 22457,
+      "sha256": "bef7641bfd3fd04d5ab1426a80bf4b9820d9a2b414e9f4eb4661b4a0d7eb988c",
       "storage": "git"
     },
     {
@@ -94,62 +95,62 @@
     },
     {
       "path": "ahuntsic-cartierville/02a22/index.html",
-      "size": 21214,
-      "sha256": "95960368b96d083d5c8452e4fc41e3f17b339173bfb0fb098085f924875aaecb",
+      "size": 20923,
+      "sha256": "e588427a97e43ddd98e38de9d0ec072c18eea982f7dc94b8da447358d195b447",
       "storage": "git"
     },
     {
       "path": "ahuntsic-cartierville/03i33/index.html",
-      "size": 23883,
-      "sha256": "c94fa39c7b360f3c9e56b37757f991aec2c3e3a0672151d35ced936c2fd7ad81",
+      "size": 23574,
+      "sha256": "e766c4b6d972164e7a921ff55eb655cce5e92619c50d7c9ab526cf078138d832",
       "storage": "git"
     },
     {
       "path": "ahuntsic-cartierville/04m44/index.html",
-      "size": 21436,
-      "sha256": "d10af6bc25491daa6626860b28b33a4cb62efba61652b6f1b364b571161ccec4",
+      "size": 20824,
+      "sha256": "47110284ca48b9291a29cac9dd0acbffb67a61f0a7ce0e1b20dc05e9f11e51b6",
       "storage": "git"
     },
     {
       "path": "ahuntsic-cartierville/05c55/index.html",
-      "size": 21079,
-      "sha256": "850ab5c48935d4040dab9081eab673fbf6451d5213a2e5ff6947f7fea97b9dfb",
+      "size": 20788,
+      "sha256": "9a74e3f526b4c941febc65e1eaa8deb24ea6798e31ecda9f0e1792ed3b2ec250",
       "storage": "git"
     },
     {
       "path": "ahuntsic-cartierville/o1a11/index.html",
       "size": 20799,
-      "sha256": "73a73f5550b14bb8bf95a26afefa254661319aa7e7838e6fb0298a5a5f3307b7",
+      "sha256": "dfba635ee24a63b318476a1f0c1e12cfdd5654df5f3b2e8f42f59c50ed58ccf4",
       "storage": "git"
     },
     {
       "path": "anjou-saint-leonard/02a22/index.html",
-      "size": 21104,
-      "sha256": "3d292b9ea74fc1995ca47bc90c6badd67461c95ab54e9f6f59d547b682306cb0",
+      "size": 20817,
+      "sha256": "55143121b4bcb1d42971539914b1d9f22a13d0cb26b753fb13c06124d3eafcb2",
       "storage": "git"
     },
     {
       "path": "anjou-saint-leonard/03i33/index.html",
-      "size": 23427,
-      "sha256": "af4ce6ec5a94f503c4d85fcbca1cda7597f3d4ae775afdadf307a2c237ed56af",
+      "size": 23126,
+      "sha256": "0ffbb2170ff331757fb0a8fec673e7d472dc051f30d7e9e2d59d67e3cbb1b4ec",
       "storage": "git"
     },
     {
       "path": "anjou-saint-leonard/04m44/index.html",
-      "size": 21322,
-      "sha256": "fff5df765b0e1cf8fb22bc7f81fe7bfb56029f3f4fa93a29a6544391257d3cbc",
+      "size": 20718,
+      "sha256": "d067abb4e177d2c44bf2a9f68fd7a2ed2bef325aa68851d09eaac8de5cbaae0c",
       "storage": "git"
     },
     {
       "path": "anjou-saint-leonard/05c55/index.html",
-      "size": 20963,
-      "sha256": "9493177a1bdfee86489719740ca68a57db16b684309317b54eb29d8cdc8a0ea3",
+      "size": 20680,
+      "sha256": "0031c8dc17476006618c78f0ace0de2e6a00b0945b9d8dd0af2457dfe1c15576",
       "storage": "git"
     },
     {
       "path": "anjou-saint-leonard/o1a11/index.html",
       "size": 20687,
-      "sha256": "764c41199355615eae128a66268abf88f536ca8f14bf29aa86510b3002ceaffb",
+      "sha256": "fa340aaafb49bf5954dd5bb82aaac25c7e65473d21c8413dc3f66b24bf6c58c0",
       "storage": "git"
     },
     {
@@ -1839,6 +1840,13 @@
       "sha256": "a7b9293aecada568a0efbb8e7ba740b62809a824c1cf5fcf723648bc0a3e0f9f",
       "storage": "release",
       "bundle": "public-assets-03.tar"
+    },
+    {
+      "path": "assets/video/ahuntsic-cartierville/maison-04m44/20261223-fr-2325ddb91c65/1080p.mp4",
+      "size": 54880477,
+      "sha256": "2325ddb91c655156792a3c07010cd4603390f76a58b8778b4b391fcc171df5c0",
+      "storage": "release",
+      "bundle": "public-assets-14.tar"
     },
     {
       "path": "assets/video/ahuntsic-cartierville/succession-02a22/en/succession-02a22-en-lanceur-20261125-1080p.mp4",
@@ -8376,32 +8384,32 @@
     },
     {
       "path": "cdn-cote-saint-luc/02a22/index.html",
-      "size": 21013,
-      "sha256": "1dcc7ef0af5db6df4aac9370101bc24fd0e5218d434e754f6b661fb389fe144b",
+      "size": 20728,
+      "sha256": "29c51458255d37eb46c7562fe6d7553fb68d4ebeb4876e02220250dd99a9834f",
       "storage": "git"
     },
     {
       "path": "cdn-cote-saint-luc/03i33/index.html",
-      "size": 23331,
-      "sha256": "cb3c95092459667f20cd44cbb6423d37dc8ba5532fe2e28e74d16d4361da79c8",
+      "size": 23034,
+      "sha256": "4f6b077bf2f8bedd30bc06a8af1be208e5089218f15230438bffa1679f45473c",
       "storage": "git"
     },
     {
       "path": "cdn-cote-saint-luc/04m44/index.html",
-      "size": 21226,
-      "sha256": "df3a4566b0f5aaaf781bdaf515fd0377b2cf469ce6fc687a32de723769baf8ee",
+      "size": 20627,
+      "sha256": "740ea2a06114350e9ce810e03d3ca1f9950de629100078e0cdda593aff3bac31",
       "storage": "git"
     },
     {
       "path": "cdn-cote-saint-luc/05c55/index.html",
-      "size": 20866,
-      "sha256": "6f95fcf2f9f71c0fdea95633ce8365095c019e65b3bb3697f8ecf9d469b99703",
+      "size": 20587,
+      "sha256": "1505229d50ec621f6978835ed2f260f9cd71a769588f826cedcaf5d4f75e4049",
       "storage": "git"
     },
     {
       "path": "cdn-cote-saint-luc/o1a11/index.html",
       "size": 20595,
-      "sha256": "8cdf1fc82e6f04ba164e45a92be9478982f332625fe9b2ebb44de4c43219e65e",
+      "sha256": "554821f840228726caab76019be847b91bcd1d4eddafdaf8189c2b59b29347bf",
       "storage": "git"
     },
     {
@@ -8570,14 +8578,14 @@
     },
     {
       "path": "en/03i33/index.html",
-      "size": 17365,
-      "sha256": "37406f6b53282630038677b604bae67275575301abdaed14bb169d26b8ba96b4",
+      "size": 17161,
+      "sha256": "8c19f8b8d520fc1b14eb7b6218e4735653aa41114a5cb711b8c45e3231be65a8",
       "storage": "git"
     },
     {
       "path": "en/05c55/index.html",
-      "size": 21509,
-      "sha256": "9d15658c3eafb60a33996ec5c5d70d56957a452e10399aaba08a7feb18412cd0",
+      "size": 21254,
+      "sha256": "6bbf02eec1f5aff01e1ae4d684d78a845b30d07b9b91c3e69b4427cd4e961ec9",
       "storage": "git"
     },
     {
@@ -8594,92 +8602,92 @@
     },
     {
       "path": "en/ahuntsic-cartierville/02a22/index.html",
-      "size": 18732,
-      "sha256": "89f9f3acdd57583af624e02086454a06fc106c3c900016201ed43bf5d13e9381",
+      "size": 18435,
+      "sha256": "7e5f72e36062b3f20c09289b42e2aabfc66961ab882196f89db2a661cd437503",
       "storage": "git"
     },
     {
       "path": "en/ahuntsic-cartierville/03i33/index.html",
-      "size": 21372,
-      "sha256": "39ceb6add9e7b98a3cf27fa8ce74219007d672b64ecc700681972e47bea7b622",
+      "size": 21070,
+      "sha256": "d546e7d990ffbdaa118c9722a6963dcf80b6299ccc2102e6f803c64e3e9297a5",
       "storage": "git"
     },
     {
       "path": "en/ahuntsic-cartierville/04m44/index.html",
-      "size": 19247,
-      "sha256": "0259bbb67f2ee1c64f5d40aa5bfe2127a46165fc8a8da9091010e8439cd5a65a",
+      "size": 18650,
+      "sha256": "a94b5f4a5782cc0b7ec30b8b260ad57b9242cca2a3605017ff413e2fe7172bad",
       "storage": "git"
     },
     {
       "path": "en/ahuntsic-cartierville/05c55/index.html",
-      "size": 18878,
-      "sha256": "ef7340c20c550d4a61670ce40aa2bbef3d2e1e1fd9ba3a26768706078f17c2fe",
+      "size": 18579,
+      "sha256": "76840c7cebc0e6ce22561eb754be5c463dd62775416eb88ca7e21c17c79efdc1",
       "storage": "git"
     },
     {
       "path": "en/ahuntsic-cartierville/o1a11/index.html",
       "size": 18378,
-      "sha256": "d09d17bd176906ec5f744c16e5709348a15c91e5864e8a7c984f72f509eee5e0",
+      "sha256": "c95669d514c00b05fb2a512dc6c7c750d34211cb854eb769be29eeb98427c7f0",
       "storage": "git"
     },
     {
       "path": "en/anjou-saint-leonard/02a22/index.html",
-      "size": 18611,
-      "sha256": "1aa7452fcc3311024123f7d16c2a0e64d583606b3b240095e33542d40b2d7231",
+      "size": 18318,
+      "sha256": "4f85e19896f67f0dddbeff21c0d780430de733358c6d3238d6558aeca742b1ad",
       "storage": "git"
     },
     {
       "path": "en/anjou-saint-leonard/03i33/index.html",
-      "size": 20868,
-      "sha256": "e11f90252dc87616f1640ea100691b372417b221baad97f8831572cb9367f8ce",
+      "size": 20574,
+      "sha256": "622fb66cae50da0b397ca1026fdfb98986c5fdd8c572d5f408cf4ec8bd7ab552",
       "storage": "git"
     },
     {
       "path": "en/anjou-saint-leonard/04m44/index.html",
-      "size": 19118,
-      "sha256": "64d6c1d837a945d1d0f22d94b013e07ae0b7311e6a349b8bca86c9d000dd3afa",
+      "size": 18531,
+      "sha256": "ed3bd10770a1a043755fcdb93e8ba3cf5cce8226bc3e749275d6eea05ff01a7d",
       "storage": "git"
     },
     {
       "path": "en/anjou-saint-leonard/05c55/index.html",
-      "size": 18746,
-      "sha256": "5c69957771b3e48aeaf958d46325c07b5a8ebd885a07131f89036dfe4893f14e",
+      "size": 18455,
+      "sha256": "1280c1807cb35ed665cdec86eb031bc70b40289ccec4c3cdbaae2b18603b2e31",
       "storage": "git"
     },
     {
       "path": "en/anjou-saint-leonard/o1a11/index.html",
       "size": 18254,
-      "sha256": "94714c7e5282a2b42a74168364983ce7b998a8e0d0a1ecc5b3994a3b78739d74",
+      "sha256": "062597e1e7b63050fa0e0249a1cbcb51122b76d8edcc4d3a36b840fe8720cb5a",
       "storage": "git"
     },
     {
       "path": "en/cdn-cote-saint-luc/02a22/index.html",
-      "size": 18572,
-      "sha256": "1a597b3250c4d509910ab30aefa965f0ecbbcf9701a24581ed2be0e4618caf76",
+      "size": 18281,
+      "sha256": "68b6e0b185dc40d1751805c022ae43a2e46d90f44739f191019b9e274c70882f",
       "storage": "git"
     },
     {
       "path": "en/cdn-cote-saint-luc/03i33/index.html",
-      "size": 20825,
-      "sha256": "52ca13e421f7096a0d6c5079091ee42105b21fd961f77097793651a9750c22e4",
+      "size": 20535,
+      "sha256": "f5bbdcf2c42c029da052cd4460caf89237648af9a5f76d3f9c050d37968da795",
       "storage": "git"
     },
     {
       "path": "en/cdn-cote-saint-luc/04m44/index.html",
-      "size": 19075,
-      "sha256": "85fcdad062b2425a34fee7371dd2ad14857574112d9f32d36949ab9469fb19b1",
+      "size": 18493,
+      "sha256": "b41c1fc6b740319b57a870164232291b7295429035e5a57f49c865b00f5c3104",
       "storage": "git"
     },
     {
       "path": "en/cdn-cote-saint-luc/05c55/index.html",
-      "size": 18700,
-      "sha256": "e6a05e3f00f9e375c870b23aa50f327cdeba82de17a43dbb8dfdab0d571a3004",
+      "size": 18413,
+      "sha256": "6b439221911eae88d6e5beaa24d95c1dca18edf11efbd36f48021a20250b6d3d",
       "storage": "git"
     },
     {
       "path": "en/cdn-cote-saint-luc/o1a11/index.html",
       "size": 18215,
-      "sha256": "3559dd838a9a95ec2b5777725b9ebf469529dcb87b1575b6b3811621c13a382e",
+      "sha256": "957f8fcb8052c1af8018e5d51ba4f5a4219d973ecef90da23eb82d55487fb0c3",
       "storage": "git"
     },
     {
@@ -8702,152 +8710,152 @@
     },
     {
       "path": "en/lachine-lasalle/02a22/index.html",
-      "size": 18424,
-      "sha256": "44ccae31623e877e9abebeb97e1bb1265b77652fcd0aff303de37ddde66c6069",
+      "size": 18139,
+      "sha256": "56c7c973900ec1f9043934396886dd2182b9d9c28bdb6e9775b895632c2f11d3",
       "storage": "git"
     },
     {
       "path": "en/lachine-lasalle/03i33/index.html",
-      "size": 20926,
-      "sha256": "f608ab09ee6e3a6122022630677fe305d82a826fd949b102a3c2be64c97461e2",
+      "size": 20648,
+      "sha256": "9b02b3aa8b42ba24df3de51a2125333286ac3db62e6a16cbada68a3cf36984e1",
       "storage": "git"
     },
     {
       "path": "en/lachine-lasalle/04m44/index.html",
-      "size": 18915,
-      "sha256": "321b918c2c13776d4381f1626d9c2cb47935e017872f90df4e24d4845d35a831",
+      "size": 18348,
+      "sha256": "620a0881b33f1743bb082e2633a89d9f3218aecd6050da77ab5abfa453ff99dc",
       "storage": "git"
     },
     {
       "path": "en/lachine-lasalle/05c55/index.html",
-      "size": 18530,
-      "sha256": "9041c8e63fc8dfb0aaac486e8cab6e0e73f83a3d7135367a1713f5aaf73dbb91",
+      "size": 18255,
+      "sha256": "8712e28d9d9bb85e0f4d84271947707f717517be913e71708166a500d8a500b8",
       "storage": "git"
     },
     {
       "path": "en/lachine-lasalle/o1a11/index.html",
       "size": 18068,
-      "sha256": "74a75596a94862683fb6fa808c73e80612e04b17fc2f640c2b9c481e3e927cf2",
+      "sha256": "90d6d485115140b26b606dff510407bfd14e8607c930212c24b4e7514d888b05",
       "storage": "git"
     },
     {
       "path": "en/laval/02a22/index.html",
-      "size": 19779,
-      "sha256": "e0f215d0b13615cbba7622d5a56af2f963a40e91646cfc7ab8bbc89bd42d7fbc",
+      "size": 19514,
+      "sha256": "d29966ddfc7066b433da3ee08379359498ef01679c3bd832b7b0912d268ec628",
       "storage": "git"
     },
     {
       "path": "en/laval/03i33/index.html",
-      "size": 21945,
-      "sha256": "4d60d7d5bda69e43342ab139d65e8622b849f23a7bab16d3585bf0f64b6c43d9",
+      "size": 21707,
+      "sha256": "dca19872295e5932f6ad96e6c9eb6ca6ac5ae558f4d027c5af86a7ae111f0307",
       "storage": "git"
     },
     {
       "path": "en/laval/04m44/index.html",
-      "size": 19880,
-      "sha256": "8ffc21b2850b8439818d3f34f153a94c76a1e0188d75886c9db9b1e08cf0c20b",
+      "size": 19363,
+      "sha256": "6b66f92bc9c28bec7c5fc398aa310d314279502ade1df626a3f84961d76e9d35",
       "storage": "git"
     },
     {
       "path": "en/laval/05c55/index.html",
-      "size": 19596,
-      "sha256": "f47cd8ef1445b1dd265ff6a74681ccc86f0d339080c81281d78c4dccfb9a9cba",
+      "size": 19361,
+      "sha256": "cd9e4a4926cbe82aaaa47789b870197e7cdfd68dfd0d26f089498637add9e986",
       "storage": "git"
     },
     {
       "path": "en/laval/o1a11/index.html",
       "size": 20769,
-      "sha256": "14487941c2605ab1664f3916a5001a3dea759b610e3ff8e8c3ff0bdc51defd2a",
+      "sha256": "72649397d37ddb607673e9aec598fa2fd7e0b7af5f1b1cda34a36316dec1d300",
       "storage": "git"
     },
     {
       "path": "en/le-plateau-mont-royal/02a22/index.html",
-      "size": 19411,
-      "sha256": "1f1eef08e078e0498eedaf713c4908ed15c4bb01a8114d0c290e065842e245a6",
+      "size": 19114,
+      "sha256": "a98d3353556a3256c2385fa20b236ea6a09538d0c04e4922ffbc259a22394744",
       "storage": "git"
     },
     {
       "path": "en/le-plateau-mont-royal/03i33/index.html",
-      "size": 21809,
-      "sha256": "80d87c2833bf38282664d0a99a4f635e825bc616530988360cb64ce41b62757e",
+      "size": 21507,
+      "sha256": "88a42e8e73308334f6f0b06066b3d6361cb4eac17162f1231fc38c72dd0a658e",
       "storage": "git"
     },
     {
       "path": "en/le-plateau-mont-royal/04m44/index.html",
-      "size": 19882,
-      "sha256": "da94835a7f4b589157c29c5ed76f62b3d117307a7d5b801c583e4a3e1e137ac7",
+      "size": 19285,
+      "sha256": "8b079c301d354f40b91bdd5f81cc08333e93a299076408aaf489a9649d702f3a",
       "storage": "git"
     },
     {
       "path": "en/le-plateau-mont-royal/05c55/index.html",
-      "size": 19396,
-      "sha256": "b09f843e56e9773292a7aba7fe048c9bd2e41f37f8ffd64fc80541c57e4300fb",
+      "size": 19097,
+      "sha256": "d2801705a119374a0a8bae90fa6d291109579d28353c6e66803114c6008e1547",
       "storage": "git"
     },
     {
       "path": "en/le-plateau-mont-royal/o1a11/index.html",
       "size": 20283,
-      "sha256": "79980d572ba4fadeb7dad23f713326b062baa6f4cac0d597309197d489178857",
+      "sha256": "3ab5c946d2eb52f7e937aa71d1a200982070b0136ca9089696eeb67a5200d09c",
       "storage": "git"
     },
     {
       "path": "en/le-sud-ouest/02a22/index.html",
-      "size": 18991,
-      "sha256": "10621324e6f21d05ac79345544d8580ab060326b09156b6ea2405d5f5d21ab62",
+      "size": 18712,
+      "sha256": "a09d18bc46f3e77bf53a1ac86f21a0ca58f6b3f0275f54c396d1b55314fb87e8",
       "storage": "git"
     },
     {
       "path": "en/le-sud-ouest/03i33/index.html",
-      "size": 21335,
-      "sha256": "f374b32389db0948e23babf44eee1525188b1377e5f6bd79d572ce15d9286b3d",
+      "size": 21069,
+      "sha256": "1599f59a795bb79ea23246277008860f1dddaf266c067722559649a3e6e3ae0e",
       "storage": "git"
     },
     {
       "path": "en/le-sud-ouest/04m44/index.html",
-      "size": 19439,
-      "sha256": "30c377fd9fdcd68828ce60af4a9d1038567e375587be8fb192299e2f617fd40d",
+      "size": 18887,
+      "sha256": "c7b38399526f2e67e7083ad0b7544282d5684881b470775e01482f7396a8a84b",
       "storage": "git"
     },
     {
       "path": "en/le-sud-ouest/05c55/index.html",
-      "size": 18924,
-      "sha256": "735c69623789591d1b2335e8309ce4cfff19197779eb73f18a71048e70fe5063",
+      "size": 18661,
+      "sha256": "a3dd93287b1f83c41be717bae620166706c66e98697e5dca237a54622206ba1e",
       "storage": "git"
     },
     {
       "path": "en/le-sud-ouest/o1a11/index.html",
       "size": 19863,
-      "sha256": "205e3a130d954a7b551c0fe9e3a67d98d94e4b369182cad1be573b8ad8b9c5b3",
+      "sha256": "551ac345400d061bd8e5edaa42c5845056af756f4e05359f3832f165d9d82bc0",
       "storage": "git"
     },
     {
       "path": "en/longueuil/02a22/index.html",
-      "size": 18873,
-      "sha256": "0c1f1fec0b5762f97284cba8ee1eae839f390491431568969b948499dd28d9d8",
+      "size": 18600,
+      "sha256": "58d6ce587e2eeccecd80f62bd5b0aa3f2b7405d76431264717d4207c51d35acc",
       "storage": "git"
     },
     {
       "path": "en/longueuil/03i33/index.html",
-      "size": 21226,
-      "sha256": "860ad626e90afb9a5710ee594583761eb2980cb1d0d884370085e5ef6a4dfccd",
+      "size": 20972,
+      "sha256": "f4f1441ae1f631be0cfe80267701bf65f313c6e2f934a089221aeaa05b577ca1",
       "storage": "git"
     },
     {
       "path": "en/longueuil/04m44/index.html",
-      "size": 19312,
-      "sha256": "f53081553e762445f62964943ded92f06935a855d88b650a99c00d88c7bdf4bd",
+      "size": 18775,
+      "sha256": "f5716a54050b2ff0d0011020ccd3456173c6395a326889a41bc692bfdc0531d1",
       "storage": "git"
     },
     {
       "path": "en/longueuil/05c55/index.html",
-      "size": 18786,
-      "sha256": "ff365907a00d80f16a0571455aaee367a08d25cff26fe3149624609c4077dbc8",
+      "size": 18535,
+      "sha256": "8ac2a24749fe2dc82dbd4ccdcad00e3b97c3dc537e280e11107271400feac66b",
       "storage": "git"
     },
     {
       "path": "en/longueuil/o1a11/index.html",
       "size": 19741,
-      "sha256": "fe522ae370a8212ac24fd391f8e1d4ee060e919f9cda3e432f06d905ab55ce93",
+      "sha256": "643f44519c9efc73a2b4af9748712b6fdfef2d43594f39f223e55e9a0dc61cf6",
       "storage": "git"
     },
     {
@@ -8858,62 +8866,62 @@
     },
     {
       "path": "en/mercier-hochelaga-maisonneuve/02a22/index.html",
-      "size": 19837,
-      "sha256": "618d446fa73120c6a2d11591330458b8c61a0dff47fa2b4a76ac8b1637c12d88",
+      "size": 19524,
+      "sha256": "b39d89446f462a4fcc29efbddd48d34bdddf156af50b627843cd31f563ff0fae",
       "storage": "git"
     },
     {
       "path": "en/mercier-hochelaga-maisonneuve/03i33/index.html",
-      "size": 22300,
-      "sha256": "7d718d2ea84bc5e6fbfb3314c5fe1c70e2b06166de0ad6a5031ad59ea2800012",
+      "size": 21966,
+      "sha256": "1a69439c7998e54ca28db38efb2f31b695efdc8623a7afb6951b5fe5fd20279c",
       "storage": "git"
     },
     {
       "path": "en/mercier-hochelaga-maisonneuve/04m44/index.html",
-      "size": 20317,
-      "sha256": "1dc8aaed00bebe5b4234b5f663bb27b3f0cf496d3f12d6250332b29c8f99d238",
+      "size": 19680,
+      "sha256": "cc31df9d18f907bf5c1142a6f69470688a05356d11ac4ca6d17f7efa145a15c5",
       "storage": "git"
     },
     {
       "path": "en/mercier-hochelaga-maisonneuve/05c55/index.html",
-      "size": 19875,
-      "sha256": "3f1b7b7afad37e43d183e0ff5932eb9961e23166149e65dedb52c4faee2b2f1b",
+      "size": 19544,
+      "sha256": "f5fd4605631e2c3300b07d5c36349c6818063195ac3d247d83a311c82491546a",
       "storage": "git"
     },
     {
       "path": "en/mercier-hochelaga-maisonneuve/o1a11/index.html",
       "size": 20702,
-      "sha256": "f52736a9d0e5e692e507619994f20fe9f40829570198182de26595e9bef0f2ae",
+      "sha256": "366bc26b41eee06dcb2b9553edd9dfcdd8ffedc3f70758851e951a0d5ad88349",
       "storage": "git"
     },
     {
       "path": "en/ndg-montreal-ouest/02a22/index.html",
-      "size": 19436,
-      "sha256": "38dcafeba8955a92fb304c091094d0fd6a15d3606c210be07008301371935c80",
+      "size": 19145,
+      "sha256": "737c79ce53715e2b0fb891a646af153cf3bd0d165574a03ce0d770bfa8add944",
       "storage": "git"
     },
     {
       "path": "en/ndg-montreal-ouest/03i33/index.html",
-      "size": 21849,
-      "sha256": "1eb09b1513c0c235b2055e18210e1b72d9a363832530c1b1c02c4e2e8865d469",
+      "size": 21559,
+      "sha256": "6a31a5455b1ec43b5795f8b7f46701c8d3f3da2c06b046668a58dd7a2cdea3df",
       "storage": "git"
     },
     {
       "path": "en/ndg-montreal-ouest/04m44/index.html",
-      "size": 19912,
-      "sha256": "af324fac2da4e218d0c1f75bc295eb3f4c2b625acee0bcf4051615466a1ccec1",
+      "size": 19330,
+      "sha256": "63df3f77a464724ff4b07f5d79d00d58c7bab828e456359ee612ee6bafd57af4",
       "storage": "git"
     },
     {
       "path": "en/ndg-montreal-ouest/05c55/index.html",
-      "size": 19428,
-      "sha256": "bd8aa5c4c4ddb298be62eb4b0bd6f9299c26c4445eb82b5b36a2912233c90a5d",
+      "size": 19141,
+      "sha256": "f45fe137e856955caf494e8a89068425c610e796d3bab3527ad45df00f0a5471",
       "storage": "git"
     },
     {
       "path": "en/ndg-montreal-ouest/o1a11/index.html",
       "size": 20298,
-      "sha256": "0e01d7f413f72d69eed44bad484e6e48d5a114b1b429116f963207f345533349",
+      "sha256": "53e60d4b4ee8fc836393aed6dd840da0bcb2b079b27c7f1fa0988242fa37d90d",
       "storage": "git"
     },
     {
@@ -8924,170 +8932,170 @@
     },
     {
       "path": "en/ouest-de-lile/02a22/index.html",
-      "size": 19751,
-      "sha256": "2d6681ddfcf4c353789023f00025025689b8e0a15381b7fed4f4aff5aa21d770",
+      "size": 19470,
+      "sha256": "d494eb5eb2d3677a2dfd2616173bb12722980a766ed62a355a94e14e0fbc16e8",
       "storage": "git"
     },
     {
       "path": "en/ouest-de-lile/03i33/index.html",
-      "size": 22080,
-      "sha256": "171aae526ea748cff24a7f691df5a21b7e5292b9202f720f6ecb8656cc74c485",
+      "size": 21810,
+      "sha256": "a722b0c075bab1a321b2d33e6c3223fd8ace92344b1802e235623364abcfe0a3",
       "storage": "git"
     },
     {
       "path": "en/ouest-de-lile/04m44/index.html",
-      "size": 20248,
-      "sha256": "ec40e62bb9d310e40c1dcf2ad8b93b02db3bbe59ad599f544c1856221f539a0e",
+      "size": 19691,
+      "sha256": "fc739b74f6c2ffade1f1f914dadbc12cb3900a1678a7c852407b2d6a8b7e0808",
       "storage": "git"
     },
     {
       "path": "en/ouest-de-lile/05c55/index.html",
-      "size": 19732,
-      "sha256": "eb69419fc6bfc67cf91453e79f9f47223b380082f7a45a51ed86f1386277317b",
+      "size": 19465,
+      "sha256": "b3d5e79a55f685566f90819d1fdf6b5d0c0d855ae5e3fb85b1ec01005220b44b",
       "storage": "git"
     },
     {
       "path": "en/ouest-de-lile/o1a11/index.html",
       "size": 19377,
-      "sha256": "b4e66aa4258c5e2caa958777f976ca6ceb4a1cc0dae860040299410fa7c50322",
+      "sha256": "1f0f78ee8dddcf9434d7cfd38a9b40a4358f3d474d86b8901f0e58c928aa4e19",
       "storage": "git"
     },
     {
       "path": "en/outremont-westmount-vmr/02a22/index.html",
-      "size": 19727,
-      "sha256": "82d22f168827f368e7b9236c2a093a80e1cd3e8660ceee2b783642129f62dfe6",
+      "size": 19426,
+      "sha256": "dcaa894cc68ecee25c15916f87a91581fb2e951166d7d754182454d7f546ec94",
       "storage": "git"
     },
     {
       "path": "en/outremont-westmount-vmr/03i33/index.html",
-      "size": 22406,
-      "sha256": "dc159473aa324e9d46cb587f2d59633b1524d1726f07c54354c0c5e987ec2554",
+      "size": 22096,
+      "sha256": "55bbcf00f9d5a12dd6f93199bfa3dc01b95590962e6512418774df9f0af3dfa2",
       "storage": "git"
     },
     {
       "path": "en/outremont-westmount-vmr/04m44/index.html",
-      "size": 20258,
-      "sha256": "eb97b90f69777ffeef173d5f7991690fbb265d4e42fee4a5434f052cf65d950d",
+      "size": 19651,
+      "sha256": "ec93ed73455fba219c86c8da6c933b905e8f7d5b012f4c6f87bc770fefe89f33",
       "storage": "git"
     },
     {
       "path": "en/outremont-westmount-vmr/05c55/index.html",
-      "size": 19754,
-      "sha256": "e3ae1a5ef1d47f85efc3eb14de4d5da3142748271bc0816778da678259f5bc12",
+      "size": 19447,
+      "sha256": "54ba65e8da1eb91e5ca32d9caf721b4f378987502fea531df0b350a8e4ad641e",
       "storage": "git"
     },
     {
       "path": "en/outremont-westmount-vmr/o1a11/index.html",
       "size": 20601,
-      "sha256": "8cbc450730c7f91f31ad25febcfba91ef913ee20ee261c40850824d5d7b9e58e",
+      "sha256": "a8925b42a3b4f205a1612faba89f941f08662b8bb55545bebb14c16cb36866b4",
       "storage": "git"
     },
     {
       "path": "en/repentigny/02a22/index.html",
-      "size": 18950,
-      "sha256": "0c50478a846a50341dbb2931822f3c571aa2a2f778d277401f4d73d90110c0fb",
+      "size": 18675,
+      "sha256": "80b8ec3d366c8961340a6f03c1b7e9157d85037f0751bdd7d03fe18c39fb7394",
       "storage": "git"
     },
     {
       "path": "en/repentigny/03i33/index.html",
-      "size": 21398,
-      "sha256": "88a10b52f7308c1d68a263f3f39ec0188040c8c4e52cce6af29357d51ada7a6f",
+      "size": 21140,
+      "sha256": "43aff5ae879a7238db7166302fe94430ae338e3c64b0e76de3bd47e25666df49",
       "storage": "git"
     },
     {
       "path": "en/repentigny/04m44/index.html",
-      "size": 19389,
-      "sha256": "f8ea55dc85f603118de32ae129fc842d3f5163510406a3c1784b5267e3bf2fdc",
+      "size": 18847,
+      "sha256": "7d9d4ec717107e1dba8517a4680a5682548468c9939ed774914c500dde7128a6",
       "storage": "git"
     },
     {
       "path": "en/repentigny/05c55/index.html",
-      "size": 18869,
-      "sha256": "071be9d11e49fbdc1bc90f9fe9619d93bd4637cac36f6d4edb5041bd35398870",
+      "size": 18614,
+      "sha256": "9ebd44fca3e251c880aaf01f4312a374df769f3b6d08d5b29f05b12f8fdc4f08",
       "storage": "git"
     },
     {
       "path": "en/repentigny/o1a11/index.html",
       "size": 19815,
-      "sha256": "7bb7c1594a6e7e561824e2ac0903a7ec3dc26412ee52356a2e4bd85378e6be7b",
+      "sha256": "3581bab13eac3112b88ff46beb7c000892bdf77eea444a047bc0dd47ade87b35",
       "storage": "git"
     },
     {
       "path": "en/rosemont-la-petite-patrie/02a22/index.html",
-      "size": 10970,
-      "sha256": "374a46d2db2c7b66444f28b6707bf3bcaa5f03621628c3c28a898891bc8ba701",
+      "size": 10665,
+      "sha256": "8746990def7a35d57a98a4902385536aac2302172bb6f5d420cf263dd5d2c66d",
       "storage": "git"
     },
     {
       "path": "en/rosemont-la-petite-patrie/03i33/index.html",
-      "size": 13082,
-      "sha256": "dcf2d3a2a475bffe3e2e2453a72d5019e339030ed0d487b01e3636b07aa229e0",
+      "size": 12764,
+      "sha256": "3e30bedba4067885b43b718e4394237e4e4c76ad2122c362e9c5d1aa1a59c1c7",
       "storage": "git"
     },
     {
       "path": "en/rosemont-la-petite-patrie/04m44/index.html",
-      "size": 10914,
-      "sha256": "e7b48a5931d1269ded564674d646dead48fbb3fe9c4a954b4d83c7edbee674ed",
+      "size": 10456,
+      "sha256": "a36d28539898eef5ef572387ee8073f67182e25e8f5cf38c11fa2bf555b46ad8",
       "storage": "git"
     },
     {
       "path": "en/rosemont-la-petite-patrie/05c55/index.html",
-      "size": 10746,
-      "sha256": "c220f5f4c075f05e04c26cc5c7badb04316093bc228cedb48833c3ace5cfe04b",
+      "size": 10431,
+      "sha256": "398d6a5a413fcf322f33d5d752420cf6f08880f26dbbd97a70dfa13ee7a0b1b8",
       "storage": "git"
     },
     {
       "path": "en/rosemont-la-petite-patrie/o1a11/index.html",
       "size": 10769,
-      "sha256": "458e5eff12c1f3c49baa1959a84a68fa8136b9566bd86d57b66b2f3f6b12a270",
+      "sha256": "6223e2032abcd8ba08f36b111d237fd3b9328b0e263db24a7b6c92c55e611ffa",
       "storage": "git"
     },
     {
       "path": "en/saint-laurent/02a22/index.html",
-      "size": 19112,
-      "sha256": "dd6ec2ff4e0128754459b556762850fdd6d793c6767a140e050a4895c962528b",
+      "size": 18831,
+      "sha256": "9f24dd9369dc4e3a4210c8a26b799b3cd3c81f027cc2f391c03c883f86cea3df",
       "storage": "git"
     },
     {
       "path": "en/saint-laurent/03i33/index.html",
-      "size": 21435,
-      "sha256": "30cb7ded9a964f21a1fe0105f2399ef41939ebdf4ce8f2f5f4386195ad08b5f5",
+      "size": 21165,
+      "sha256": "a859c00aed85025eaf1acacdef58445df823e436f64204cf3651b4cb0f1cbf9b",
       "storage": "git"
     },
     {
       "path": "en/saint-laurent/04m44/index.html",
-      "size": 19574,
-      "sha256": "045194a8b180f39b721567e6069a8c60c4938e4bbbb81c2476d1bf937d847958",
+      "size": 19017,
+      "sha256": "8ada68e49b1b527d7927c971de5b7c99e50bb7887a82aad5d013b58a4c5ad23a",
       "storage": "git"
     },
     {
       "path": "en/saint-laurent/05c55/index.html",
-      "size": 19047,
-      "sha256": "79c60fc5d6c6285f7b320f108556bebcea31f8ae8748ad7c57209dfe7f14b95d",
+      "size": 18780,
+      "sha256": "0db5d1289e0907ae4544d16ce1d2f29ea8f847649b3eb3772480602458b2169c",
       "storage": "git"
     },
     {
       "path": "en/saint-laurent/o1a11/index.html",
       "size": 19982,
-      "sha256": "e4a3f3f057ea57c5c1b5232c1548c1f96da08f3588de1f856b6f1099264100ce",
+      "sha256": "42443c8c8b15e9c2755ed438370e534eb12ea9d5d8db2cda78e4d7bd9e488252",
       "storage": "git"
     },
     {
       "path": "en/secteurs/ahuntsic-cartierville/index.html",
-      "size": 20249,
-      "sha256": "ff0768e591c7e7f66be8388e1217e0dcc4d59ec026cc3e61f45af56999ba2b92",
+      "size": 20147,
+      "sha256": "8911770254122b62d3986caaeff7e5d9b54a148aeba0837639c0fd69d413a2b2",
       "storage": "git"
     },
     {
       "path": "en/secteurs/anjou-saint-leonard/index.html",
-      "size": 20127,
-      "sha256": "455788cada6e4b075b9c1b6e06764b7004864c0538090d540bcba25f3144d382",
+      "size": 20027,
+      "sha256": "7606512fa771673b676d5a878af78ede6a3be65b93dd8e74666b4b02cc1f76fa",
       "storage": "git"
     },
     {
       "path": "en/secteurs/cdn-cote-saint-luc/index.html",
-      "size": 20105,
-      "sha256": "061ff75cbb27b13fd83a956d295d063277f71f614e3e1e4a230e9ff6fd25e50c",
+      "size": 20006,
+      "sha256": "23f14c2756b2130a44482d6f61451ffddb1df7c20786f538833b895edcce256f",
       "storage": "git"
     },
     {
@@ -9098,98 +9106,98 @@
     },
     {
       "path": "en/secteurs/lachine-lasalle/index.html",
-      "size": 19897,
-      "sha256": "1749f8c1cb8d3718f869111c110f766a9808bf3f74ad2fa563bcdbecd4bb1124",
+      "size": 19801,
+      "sha256": "84c1f9cb169c02129eb1ccb64eb8a31e26cae25ce3f46a64be86b441432596ff",
       "storage": "git"
     },
     {
       "path": "en/secteurs/laval/index.html",
-      "size": 22092,
-      "sha256": "7f41fadad52e07451ab89607c31b424c0a25df7469e7ae47aad8d80b0fd021f6",
+      "size": 22006,
+      "sha256": "96bcb0feb5030ce0970082a9801e966470d889f6198bd4d0cc3789d65d247879",
       "storage": "git"
     },
     {
       "path": "en/secteurs/le-plateau-mont-royal/index.html",
-      "size": 22135,
-      "sha256": "19c094d014389551b191dba8437f6c26d3e6bdc67c056655a783bde12b89dd4d",
+      "size": 22033,
+      "sha256": "fd5fcedd82b7c85e12caa5e54e23bf91d153f9bf2c48ae6026a00f4ac1d8ae75",
       "storage": "git"
     },
     {
       "path": "en/secteurs/le-sud-ouest/index.html",
-      "size": 21674,
-      "sha256": "50411672c5aa0388c139e5696ab5d6a4466acdd1fccd2dc98ace853154b643a5",
+      "size": 21581,
+      "sha256": "66400f3c7b41b548e40233d0b0eb7c0c62cecdc3a08dcdf6ebd8d762056e5a68",
       "storage": "git"
     },
     {
       "path": "en/secteurs/longueuil/index.html",
-      "size": 21487,
-      "sha256": "57fae72de8b33e2a88f769529dcd5fe88c65c150f6b312b74cde7635774562bb",
+      "size": 21397,
+      "sha256": "73d8586a0aeb7c290b89f6fca72d252c0c2543d7fb2913c5f48615b8c72b262b",
       "storage": "git"
     },
     {
       "path": "en/secteurs/mercier-hochelaga-maisonneuve/index.html",
-      "size": 22767,
-      "sha256": "83e19368351e6de4c90ab57b5c2b82810d188cdec4044bcb047b75f6ac7c5e6e",
+      "size": 22657,
+      "sha256": "938df7d0fa2385fadc8701c00ac8d37c95b788c998a3398713ea24b6871fd930",
       "storage": "git"
     },
     {
       "path": "en/secteurs/ndg-montreal-ouest/index.html",
-      "size": 22189,
-      "sha256": "3dec7eccaead271c2524846e05af254c6a7a7ceb34765f622ced3855d3335177",
+      "size": 22090,
+      "sha256": "3a343b28c2fe0e0560c8b8fb3f69ba746e7262793b2cab0b10a3037f895fdb88",
       "storage": "git"
     },
     {
       "path": "en/secteurs/ouest-de-lile/index.html",
-      "size": 21347,
-      "sha256": "b5e3bc046b79b2837de6e2de24ff5dec84abc6cc9b2fdc478c0eec5992f5d556",
+      "size": 21253,
+      "sha256": "fe7f665a3d702357e7b127171905944bd4b6a90355fb8301c7ba7ff21f620427",
       "storage": "git"
     },
     {
       "path": "en/secteurs/outremont-westmount-vmr/index.html",
-      "size": 22695,
-      "sha256": "3c87237e9f19803b7c8cd318619a5da24fcade0b60cc2f4430b060add4a85379",
+      "size": 22591,
+      "sha256": "1adaf1686820c785aa0ba21661659827fd7d3c4bcafe47c61c1a19f4caa1752c",
       "storage": "git"
     },
     {
       "path": "en/secteurs/repentigny/index.html",
-      "size": 21585,
-      "sha256": "21b29fbf1db92b927b3c23044daea1571a1bcab28f13180b8b33d33b61bd0272",
+      "size": 21494,
+      "sha256": "369a2ef677c7fbb0b63d8c553611d2e8adff517ee0cd838a46e94972e9055a4d",
       "storage": "git"
     },
     {
       "path": "en/secteurs/rosemont-la-petite-patrie/index.html",
-      "size": 12883,
-      "sha256": "e5c82ec24480199bc433bc3ecf84f218e1fd6f8965a02feb203d29435c75c74e",
+      "size": 12777,
+      "sha256": "3082ec88d0dd2650865274db44266e08285f09b751686722b7379870f00dd384",
       "storage": "git"
     },
     {
       "path": "en/secteurs/saint-laurent/index.html",
-      "size": 21843,
-      "sha256": "480c85459dae7cd2a25f1efd609bad72fcd0e990cecfa7e6d32a156b2f3bd952",
+      "size": 21749,
+      "sha256": "b4778fb0d452f6c328343278150c814ef2a4193513e7fd9dddd45350da0efb58",
       "storage": "git"
     },
     {
       "path": "en/secteurs/vaudreuil-soulanges/index.html",
-      "size": 16491,
-      "sha256": "64e9a4965cc0e4be54508321928f1f4692c91d22bd6a1af17197f63614ca7f50",
+      "size": 16391,
+      "sha256": "383542ef16814706a26d9693653a839070667394644a1a4ffd3370d6d8367e0c",
       "storage": "git"
     },
     {
       "path": "en/secteurs/verdun-ile-des-soeurs/index.html",
-      "size": 22673,
-      "sha256": "df2f59672e5eefdefa52f7bd34c72fa0377ca1e62cebc426fec44981725579eb",
+      "size": 22571,
+      "sha256": "de9c7d8920c39e94b9adbf0b2607eb945c7bf099c896f202c32e6c0df38013cc",
       "storage": "git"
     },
     {
       "path": "en/secteurs/ville-marie/index.html",
-      "size": 21719,
-      "sha256": "e6592eef9aabc16e21bf4afce10e7a98785a8503f55d970280209ffc5b9b16ea",
+      "size": 21627,
+      "sha256": "5faf87b73ad6ac813a076d54fd9149f8ebb56f96c2433fe852afb962bf9289db",
       "storage": "git"
     },
     {
       "path": "en/secteurs/villeray-saint-michel-parc-extension/index.html",
-      "size": 23478,
-      "sha256": "6b27ae651734f3b20e3841e9e03f0e1061bebd1eee196abf6a77b92479c66244",
+      "size": 23361,
+      "sha256": "74c4c43d337c5d997ba6bcd96ad6c1dbf197e64b356276a96cdad89b72948c0b",
       "storage": "git"
     },
     {
@@ -9206,38 +9214,38 @@
     },
     {
       "path": "en/universelle/04m44/index.html",
-      "size": 18249,
-      "sha256": "a2fd21d294e60acb35f048cef9fba1d56f88adbc3ecb30dba287952de43a63d6",
+      "size": 18010,
+      "sha256": "7bdcaaa6d91327d09271c9df7d8faaf51cf1c7fe4409df1f823b7fe5cac6dcd5",
       "storage": "git"
     },
     {
       "path": "en/vaudreuil-soulanges/02a22/index.html",
-      "size": 15242,
-      "sha256": "5f60cb50ccb78ed25a0a264e7b358a1c1f085eb9b8af1402b6ca4d0e585c97e0",
+      "size": 14949,
+      "sha256": "220bfb5060a415e9dfd612744952693cfd166c8cee6cb18fc28e26869d485520",
       "storage": "git"
     },
     {
       "path": "en/vaudreuil-soulanges/03i33/index.html",
-      "size": 17818,
-      "sha256": "b298d03c03c957df8aabd09131fe9a8e9019f9db82275e3251d09e52a15829a4",
+      "size": 17524,
+      "sha256": "27d49d91a42cea3acadb2b79a628fdc2e4b138b84e8d0c7b124c1d6af0c5845f",
       "storage": "git"
     },
     {
       "path": "en/vaudreuil-soulanges/04m44/index.html",
-      "size": 15771,
-      "sha256": "698b177d3a001222fbad63eb503f18c0a9f859a253965877412ded06f8a1472e",
+      "size": 15184,
+      "sha256": "af0d3a5966e3c9a557f6a77777b3fb1f75cf3178f298baddc8df8d48bf4f5e58",
       "storage": "git"
     },
     {
       "path": "en/vaudreuil-soulanges/05c55/index.html",
-      "size": 15262,
-      "sha256": "6027fdaecba019908a044aef9cc297ffa9b39445888c62f4e143de0969adae48",
+      "size": 14971,
+      "sha256": "97ddf2ae86af5ab17f19d95093161a93d331fac2d6cfad42306cac3e6d65ae32",
       "storage": "git"
     },
     {
       "path": "en/vaudreuil-soulanges/o1a11/index.html",
       "size": 15001,
-      "sha256": "eee4469270e52b49404fe6b0f5f6e5c805ecb8c33341e5a9fc39e0be8b467d52",
+      "sha256": "7d79d0c2adc54816928e8092077e777c590048cbf0619225e74f93c256556bbe",
       "storage": "git"
     },
     {
@@ -9254,92 +9262,92 @@
     },
     {
       "path": "en/verdun-ile-des-soeurs/02a22/index.html",
-      "size": 19812,
-      "sha256": "ea4577cd0e115948bc79ab64ec2df8e3ba0cd395572439aea0bb8ee76bdb91ee",
+      "size": 19515,
+      "sha256": "5f1d3b2204b2b853287bd84c1705729a31d66891400c83f21f381a1febdda923",
       "storage": "git"
     },
     {
       "path": "en/verdun-ile-des-soeurs/03i33/index.html",
-      "size": 22571,
-      "sha256": "545639a9e99e78d2f9080bcb5a6643fcedc08258c1b101440a55a91ebdd5692c",
+      "size": 22269,
+      "sha256": "de4af8bbe9a60a57356e5c58efe4c4d78cd4e6e8596a7d60c9508e2477e98d16",
       "storage": "git"
     },
     {
       "path": "en/verdun-ile-des-soeurs/04m44/index.html",
-      "size": 20306,
-      "sha256": "6a5d5fda791ab2031ae78ad09f02d5e9defc219ff6a1add3bc7759c9141ad5bf",
+      "size": 19709,
+      "sha256": "f789215544973d1b1529679212b8779576de86683dd8ecbf6d606e378ec5423b",
       "storage": "git"
     },
     {
       "path": "en/verdun-ile-des-soeurs/05c55/index.html",
-      "size": 19798,
-      "sha256": "a7cc7cc07ce1cd400a29183c9cc4d0c397592b8d39f21d3bc0328b26baf9d0ea",
+      "size": 19499,
+      "sha256": "4a6e0cedb7ef339e207e9f98e2be51b02b88212a609825a3bc4f0817e4079d11",
       "storage": "git"
     },
     {
       "path": "en/verdun-ile-des-soeurs/o1a11/index.html",
       "size": 20709,
-      "sha256": "d4f35476dc90182fa2a6f4f759902c23b7494a4c880790ad5561c14fb70765ac",
+      "sha256": "bb3156f98f6fee37e21aeeb7463fba4e6bb5f064190265478586d5e8b1fb10f6",
       "storage": "git"
     },
     {
       "path": "en/ville-marie/02a22/index.html",
-      "size": 19007,
-      "sha256": "c07a8c97a3054041a52d577456a10059ad4defde8153e18fb8d6814e69cf5734",
+      "size": 18730,
+      "sha256": "27c6ee40d11f9763444d261dbc43eaf1a375d92c5d892ccb2f56cdd561676520",
       "storage": "git"
     },
     {
       "path": "en/ville-marie/03i33/index.html",
-      "size": 21487,
-      "sha256": "1499c53b70a3d91e995dbd01b768e618de8e57796bf0ed94057b20f5520d1a6d",
+      "size": 21225,
+      "sha256": "787b2216cd858bd12b4fc1923fb732a3fd3208b90e92060f231ba2b9fc256991",
       "storage": "git"
     },
     {
       "path": "en/ville-marie/04m44/index.html",
-      "size": 19460,
-      "sha256": "5fd6b4b5cf2a51d4a3b4fa86a5856b4687fdb4811c6e62591407124d0155cdc5",
+      "size": 18913,
+      "sha256": "bbe87a8bb29ad259ae78096cd640a2f630bd030472c851d04f013141bdba1829",
       "storage": "git"
     },
     {
       "path": "en/ville-marie/05c55/index.html",
-      "size": 18944,
-      "sha256": "206b5ebc41a3ca3746a1f729aedb9a8364ff7638e18897a6d205a3ffa6992df2",
+      "size": 18685,
+      "sha256": "26921812c880de8e2a20d911c26cda2e2f572f5c89218edd4cc5c8b8cd598d91",
       "storage": "git"
     },
     {
       "path": "en/ville-marie/o1a11/index.html",
       "size": 19899,
-      "sha256": "613fedd9ca7347074962356b6d7296b7dce1195e040cb3e1c36a586f039dc57e",
+      "sha256": "1d6ffd03946f0b957865b46074716679349f1029245269d1d30fbd8002501c7f",
       "storage": "git"
     },
     {
       "path": "en/villeray-saint-michel-parc-extension/02a22/index.html",
-      "size": 20350,
-      "sha256": "5dacaff5fcbf321a03769c52eff3883d9f4cbd093543cb9c66cbb923c908d018",
+      "size": 20023,
+      "sha256": "5205a007d512de9c82370f30b6f207f75427960f3de9b31be2f67c6eb853a84e",
       "storage": "git"
     },
     {
       "path": "en/villeray-saint-michel-parc-extension/03i33/index.html",
-      "size": 22841,
-      "sha256": "d715f6f262a8359fc26936f14d159f94833f670074166b25f183ae7bf5cfd71a",
+      "size": 22479,
+      "sha256": "2b5804762fb83ac00e789fffa7e1bcde1f720c63338dabdd98fa4949edcde3f5",
       "storage": "git"
     },
     {
       "path": "en/villeray-saint-michel-parc-extension/04m44/index.html",
-      "size": 20904,
-      "sha256": "d50627f912bc88ee13e5ee4ff01d0a5b0ae55ee1078f50d2dd0bc3d2501c1140",
+      "size": 20232,
+      "sha256": "8988594cc648355a9654f57c7d351c5ec6ac779e840f6fb7e48a0ec1230fa626",
       "storage": "git"
     },
     {
       "path": "en/villeray-saint-michel-parc-extension/05c55/index.html",
-      "size": 20487,
-      "sha256": "dfc07910c59c6d8cc4c0a17f474a6b2d21f8152856f972187b42a80f688c5483",
+      "size": 20128,
+      "sha256": "3fa53a4d1b370b83bdacfbea50fec31b9a90037b665ed255eaf48fd512276640",
       "storage": "git"
     },
     {
       "path": "en/villeray-saint-michel-parc-extension/o1a11/index.html",
       "size": 21242,
-      "sha256": "c6e5ead127e77727952750a57f1956b6c69c056067cfff2498209f56a6855ed0",
+      "sha256": "aac0837f0f464f7ee7e479d04889e99b106ac0cbdbe591d43f52accedd68c1b7",
       "storage": "git"
     },
     {
@@ -9417,32 +9425,32 @@
     },
     {
       "path": "lachine-lasalle/02a22/index.html",
-      "size": 20481,
-      "sha256": "40e0a9522230c147107adb2341249a73b1c24bb16a039d2772968123f36a9db6",
+      "size": 20507,
+      "sha256": "9f90efc832d8917f6f5f6ee76d4d277f3fc2863345ea4593970c7eefc15cdca0",
       "storage": "git"
     },
     {
       "path": "lachine-lasalle/03i33/index.html",
-      "size": 23360,
-      "sha256": "a822c528132d5b6b2eaeb2a63b7941b25d644a979bf276def75a7040fd65f491",
+      "size": 23075,
+      "sha256": "bde6257dff9aadee7c192bf8ca80e4a1e8c9286b2a36926ecae0366acd4f9d3c",
       "storage": "git"
     },
     {
       "path": "lachine-lasalle/04m44/index.html",
-      "size": 21029,
-      "sha256": "d84c953647559382d956e5a98bf78a456e0e250050122889cdf779bd384dea80",
+      "size": 20445,
+      "sha256": "1645390e88f0a8fe0ae6fc162a22909dfbfef486a7c4f184d75441e85b16c21c",
       "storage": "git"
     },
     {
       "path": "lachine-lasalle/05c55/index.html",
-      "size": 20666,
-      "sha256": "f64bebaa6535f84f5cfc454def83d39ce78a1c8d263c4f13531bb3b281167912",
+      "size": 20399,
+      "sha256": "0f362a37434716810dc9e480f82a30ba07d3ac93ea7f2cbc6835ce217fb5ad91",
       "storage": "git"
     },
     {
       "path": "lachine-lasalle/o1a11/index.html",
       "size": 20412,
-      "sha256": "5f3d53c5e03e3d474f238ab98cef8e30d3a6c0968f7ba434f0f7507edd2de4f0",
+      "sha256": "abdac7bf448537e6e99b2599fe6a3779a7aff6e91b42b3ff5aa56c804931a56f",
       "storage": "git"
     },
     {
@@ -9459,122 +9467,122 @@
     },
     {
       "path": "laval/02a22/index.html",
-      "size": 23722,
-      "sha256": "c9455928acaab383c70364e5bcbc59bb617e3de1e10ebf9522d461cbaf148adc",
+      "size": 23459,
+      "sha256": "b4edde0ef6361a3c347c983116116b872ce517b28c0d3f829b0eef7c538a45b3",
       "storage": "git"
     },
     {
       "path": "laval/03i33/index.html",
-      "size": 24010,
-      "sha256": "72cfcef133d8ec2b03ef497ae33e40af9124c204ccf213dce251bc06c7a0cef8",
+      "size": 23765,
+      "sha256": "406224f50333fffdfb6e0e2ce6f6dd094ab2fed5e52da9326b37c17a82da1c02",
       "storage": "git"
     },
     {
       "path": "laval/04m44/index.html",
-      "size": 21488,
-      "sha256": "4752733ecf6947cf4454dae88da8c83866523976273d8bc92af63afb05e2f028",
+      "size": 20954,
+      "sha256": "38d9e3d1a63efbd1d0e1847ca9e0a576f52ee1a95bd22c6a634333c9a817d363",
       "storage": "git"
     },
     {
       "path": "laval/05c55/index.html",
-      "size": 21292,
-      "sha256": "dd41cf094339d0f110eacf4ef5398dd1f7f7c1937256ad09b033f492fc2771ea",
+      "size": 21065,
+      "sha256": "3183a0801d384faf29fc39467c997f71e6964b236e8a419e8d918a94e80bf2b9",
       "storage": "git"
     },
     {
       "path": "laval/o1a11/index.html",
       "size": 22787,
-      "sha256": "a71729d7dd7304de9001f54210a752b42b29b1794f7bbb7f0cf4f9c8f0351a05",
+      "sha256": "4e5389795177907a15738e9cd23eb4d3e31a3b895609e3a0e501162e735e724c",
       "storage": "git"
     },
     {
       "path": "le-plateau-mont-royal/02a22/index.html",
-      "size": 21057,
-      "sha256": "5e7e08ec1f6a86eebea675760d03d6530f685bdaa510fa91edf3f0b1e8f31e14",
+      "size": 21083,
+      "sha256": "f81dde4da9628570a037d8331f8c6ac093c9e69cff32bc7e675fbf445df347f9",
       "storage": "git"
     },
     {
       "path": "le-plateau-mont-royal/03i33/index.html",
-      "size": 23851,
-      "sha256": "95a0ac211f6715a0dbc601b2b983ec263ee17c88494e468b79034d6af05c2fd6",
+      "size": 23542,
+      "sha256": "33f56ab7f617b14bcd01ff1de7d818b5b197660fe3ca9ee7523380c75e0a8289",
       "storage": "git"
     },
     {
       "path": "le-plateau-mont-royal/04m44/index.html",
-      "size": 21600,
-      "sha256": "3db006ecc7f61bba998ec575a6d4f2ea3d476c922e330c75b0b7bbc1debde520",
+      "size": 20986,
+      "sha256": "c37314251b150e1187612ce9a161ee5c90a8e2101cfccdceccbe81a2f46d7a83",
       "storage": "git"
     },
     {
       "path": "le-plateau-mont-royal/05c55/index.html",
-      "size": 21091,
-      "sha256": "46070ca7fce10075a8d2b2ec410f1d0e322923fa8b78d95c22c1f4e625c41b43",
+      "size": 20800,
+      "sha256": "6dd0aae4c9c4459fb889f16bd0e2ac08a7c2306feef9ac94aba9f8d0f1604e0a",
       "storage": "git"
     },
     {
       "path": "le-plateau-mont-royal/o1a11/index.html",
       "size": 22392,
-      "sha256": "a463e0fda24de8dd5825407caba6792beef917eec16adb6d0afa1036e8eeb74e",
+      "sha256": "8e59c573365278840b6828f550d28d85fa8149cb5a27c7f676b423b721f52859",
       "storage": "git"
     },
     {
       "path": "le-sud-ouest/02a22/index.html",
-      "size": 20554,
-      "sha256": "f6f8cd8ad583ce647e08a6b3982d071d042c3004ecd6ffe310cfe0d416ea8c35",
+      "size": 20580,
+      "sha256": "d68302a40a06db739a4ae677baa6e3f7d587a3ff006544598b0cef64766ca66d",
       "storage": "git"
     },
     {
       "path": "le-sud-ouest/03i33/index.html",
-      "size": 23274,
-      "sha256": "a935bb9340ea6e39c0edbd1a488f4e71136cbe8153f14c526bb404d05580ab4b",
+      "size": 23001,
+      "sha256": "930ad9f622cd135ff994cbfbb636f50f0ec07a9e2ebb3fdd06b4c29f2c402dc4",
       "storage": "git"
     },
     {
       "path": "le-sud-ouest/04m44/index.html",
-      "size": 21065,
-      "sha256": "0b083e82394708316e5bae078b3832f8b0c20408cdef1e938c9fb0d899dd9897",
+      "size": 20496,
+      "sha256": "d4831fd252adefdd25e5cd7a25c4035bf0f3c96d96f897714302fdddbc2512ee",
       "storage": "git"
     },
     {
       "path": "le-sud-ouest/05c55/index.html",
-      "size": 20534,
-      "sha256": "cdfe59a41f516ebb7cebeee21a519a995b868d8a28efc7871fb61831bbc0f5be",
+      "size": 20279,
+      "sha256": "7697e7dad09bf8f3c1fa3e9d4d7d69e50c22523e77dc8e00f275bb54451ba6f0",
       "storage": "git"
     },
     {
       "path": "le-sud-ouest/o1a11/index.html",
       "size": 21869,
-      "sha256": "de7578b6642c16ec782fa438391f4c19489f7565a0ca22b5658ad1e381676f9a",
+      "sha256": "7aab5bae206456584bfb3addab155dcdac9724fc31f43fa2d61478ec77a766c4",
       "storage": "git"
     },
     {
       "path": "longueuil/02a22/index.html",
-      "size": 20435,
-      "sha256": "b95d86d41912c6d2ce609d8b01fc789ead1abd01f8acfde3e33d261d39d833db",
+      "size": 20461,
+      "sha256": "287517b96ed6d5a051d415c6e9aaad6761c7135565f5e640f1f839897322f06d",
       "storage": "git"
     },
     {
       "path": "longueuil/03i33/index.html",
-      "size": 23160,
-      "sha256": "4d5f7dac07c693bb6ef0039a91912d5b28f3c0b97e8f88b17e59409754761ecf",
+      "size": 22899,
+      "sha256": "a898d0e337ca5e39fdf200f26186602c97f2526a0ab36c67635eb7db1544167b",
       "storage": "git"
     },
     {
       "path": "longueuil/04m44/index.html",
-      "size": 20916,
-      "sha256": "5a934ba06f3fe7d62b74347c949c4a0a8fddc39e5c1fcba2e533801eac9a7c02",
+      "size": 20362,
+      "sha256": "b1da8e79dd31f91fbb8976ffbf4ad44fda1616d0ee7e8219ab5e86a1ebf6f7a9",
       "storage": "git"
     },
     {
       "path": "longueuil/05c55/index.html",
-      "size": 20392,
-      "sha256": "b8ea8a3a3840f6b9533831438772057fb5789383c64c80d245ed057bd7ad1b9c",
+      "size": 20149,
+      "sha256": "5dcb4db86d35a63f01ca561b34d3031db5a7d83b7f7692d3c5b4711da4352af4",
       "storage": "git"
     },
     {
       "path": "longueuil/o1a11/index.html",
       "size": 21742,
-      "sha256": "837ac96d01e5190a8cf8bebefb471d8b03c1f53a288cec49cdcbe6ce99458c6f",
+      "sha256": "cb781cc85cc258bc177bb15c2a58170d76952ca9f0c0ba0ccd5de4e6bc826fb5",
       "storage": "git"
     },
     {
@@ -9585,62 +9593,62 @@
     },
     {
       "path": "mercier-hochelaga-maisonneuve/02a22/index.html",
-      "size": 21576,
-      "sha256": "d8e631409f8afd1e9dad7211dd278dbf47cd455cfd086623ab69e94a719eaecd",
+      "size": 21602,
+      "sha256": "e64f847cb91d9346f1e87faf40b702fc8d406f72787f858ff53ea6f4f3ae97c7",
       "storage": "git"
     },
     {
       "path": "mercier-hochelaga-maisonneuve/03i33/index.html",
-      "size": 24452,
-      "sha256": "1cd4164447c1805d10f28fcfe2d3676ef25ece898fda85de82876998e7bef17a",
+      "size": 24111,
+      "sha256": "8d48fb6be14162c9fb76d84c029f322c724522e0c2d16b3d457d0b4c4bd014a5",
       "storage": "git"
     },
     {
       "path": "mercier-hochelaga-maisonneuve/04m44/index.html",
-      "size": 22128,
-      "sha256": "e294aa53af1921c60e41182bdd8e0140a79de09818a04e5f6da5e97dc358007d",
+      "size": 21474,
+      "sha256": "455b96876e1a880a2f7d97264fad70673a139e39180e5b4b81e449a07d1ece7a",
       "storage": "git"
     },
     {
       "path": "mercier-hochelaga-maisonneuve/05c55/index.html",
-      "size": 21648,
-      "sha256": "a073bf2e91eca62f98192171b7817087bd6baf0e9e67da5bc1f02a9d629df06c",
+      "size": 21325,
+      "sha256": "d3e2352ce8b1ad96dfbfccb636cbe640bcd661ccf0f091e97e9f36daf393a802",
       "storage": "git"
     },
     {
       "path": "mercier-hochelaga-maisonneuve/o1a11/index.html",
       "size": 22922,
-      "sha256": "9a3f69890b5775adc15da61a3855beabae595b310726f0a32371377434c44a03",
+      "sha256": "b11c6421e5c9fdf47aaeabfcebf7c905ead286b2d16999871e5faa5e001a897e",
       "storage": "git"
     },
     {
       "path": "ndg-montreal-ouest/02a22/index.html",
-      "size": 21070,
-      "sha256": "7dd456d03cd3f0cc94a8e9a2585a45ddf2878dc2e1604f653d27d66436a38390",
+      "size": 21096,
+      "sha256": "25630666c16fa88605b66280b61dc9e6ae2a857a1b1e276de860183a344bb99d",
       "storage": "git"
     },
     {
       "path": "ndg-montreal-ouest/03i33/index.html",
-      "size": 23860,
-      "sha256": "de6200b5f43520ad85b0f3311ac7482a9407adba40545448dd0c819f01e78a98",
+      "size": 23563,
+      "sha256": "fc41942c389bb2dd1436cfd6afe7db01ff8bd447aa7d3f7316fdbc639c929caa",
       "storage": "git"
     },
     {
       "path": "ndg-montreal-ouest/04m44/index.html",
-      "size": 21607,
-      "sha256": "3018206297869ca035a6dd99e5c945eecffe9aa940fd7e36df6e8a993fc0711a",
+      "size": 21008,
+      "sha256": "7251f5c446934af401bba52c1d3b23ede97512e9561c44b67d54e20d98cd5ca1",
       "storage": "git"
     },
     {
       "path": "ndg-montreal-ouest/05c55/index.html",
-      "size": 21070,
-      "sha256": "e926bebafce7b3f686e4ee4d8eb1d14c5a9b09aa8590deab560a794f7eb5ffc5",
+      "size": 20791,
+      "sha256": "8249882fd205078cc9da01971dee7add905a7e268ef1d9e593b0fecd3bb23c47",
       "storage": "git"
     },
     {
       "path": "ndg-montreal-ouest/o1a11/index.html",
       "size": 22369,
-      "sha256": "c99cf722d4a6daa1625f918be004fc358e7e0c37b7c9514e6901964d205b57c6",
+      "sha256": "ee3ee1d255c9218dca9bcca9311b9fca47e96ae13b6684408b430d16f4df9406",
       "storage": "git"
     },
     {
@@ -9663,92 +9671,92 @@
     },
     {
       "path": "ouest-de-lile/02a22/index.html",
-      "size": 21511,
-      "sha256": "379ccde95b0b194ed0b4f1fd40bcaa7d3f7cbddf97db31dc3fc7b59378d39d9e",
+      "size": 21537,
+      "sha256": "a1cf4a0049281b7d4af42f30a415348a6b5925bcb1b1ecbbe22d5953cfbf5ac5",
       "storage": "git"
     },
     {
       "path": "ouest-de-lile/03i33/index.html",
-      "size": 31563,
-      "sha256": "5d53509e6a5258fe7ab163121b8aa077efe01db22d74707686c700c1a9d0ee82",
+      "size": 31286,
+      "sha256": "f28e0e763860b0c1da16b81a87153db49b449d7f7b2aaeb8816453c02f620bc3",
       "storage": "git"
     },
     {
       "path": "ouest-de-lile/04m44/index.html",
-      "size": 22069,
-      "sha256": "ddb4ecfa47666f13ba85c1ea6c5758112aed9d343b77c9ec6ed3633e4fe824ea",
+      "size": 21495,
+      "sha256": "140747b316d39059fa02a6d8f5f9eff9c4e7de92ea03b90395018e254d044fc8",
       "storage": "git"
     },
     {
       "path": "ouest-de-lile/05c55/index.html",
-      "size": 21518,
-      "sha256": "bc83bb851473241a99338db31ca3fd900e3fd718c30f2103d1002a3816ccdd42",
+      "size": 21259,
+      "sha256": "54785a9e4214e6881760d1800c50cbd8b594e1b6ac34a62e1ef8d08692fe6e62",
       "storage": "git"
     },
     {
       "path": "ouest-de-lile/o1a11/index.html",
       "size": 21520,
-      "sha256": "9930c4913d9d464ccf2f9fa34abfb66eb7eae149db4df5724ba8bc43a89fa173",
+      "sha256": "8db105bcade71afda146cd3bc6f1091c5088d82945a95f1ba342a8239ec3b542",
       "storage": "git"
     },
     {
       "path": "outremont-westmount-vmr/02a22/index.html",
-      "size": 21357,
-      "sha256": "047e2b8329305c6981521614a377f6e2e8c6a1391094cdd735d5ee5788d7265b",
+      "size": 21383,
+      "sha256": "30843a353b0fd5f0705359de244e5f52b029490d6893b9222188db4845d4ce56",
       "storage": "git"
     },
     {
       "path": "outremont-westmount-vmr/03i33/index.html",
-      "size": 24294,
-      "sha256": "1e0ec44f1cc6650aff66ca63227a2de7f5848eb78f1a19264f240b2b15702e1f",
+      "size": 23977,
+      "sha256": "71d57288c7900159829330afca5fccf87d1eb6f937f9504b7e5e98fa10e5f6d2",
       "storage": "git"
     },
     {
       "path": "outremont-westmount-vmr/04m44/index.html",
-      "size": 21972,
-      "sha256": "28d120df827c152ed82cda2da753794fe86db1172c3d595fa6ccd96b8902a7ec",
+      "size": 21348,
+      "sha256": "ff8785d58e62d2831b8e341010e0a808a33eda9b84e1b4dc591b66642deaf65a",
       "storage": "git"
     },
     {
       "path": "outremont-westmount-vmr/05c55/index.html",
-      "size": 21426,
-      "sha256": "dfb6eed1136c40a58be7164c2dda4d49b726e758a29366b9cac9c2faff2a760c",
+      "size": 21127,
+      "sha256": "d61769d13048a07c3bd039b8a32c2d9ebc2980cb0afb870f2d566372cc952893",
       "storage": "git"
     },
     {
       "path": "outremont-westmount-vmr/o1a11/index.html",
       "size": 22683,
-      "sha256": "e8f28cd3b8d6dee576ff895c31614c4f051213b6cace1d46aba726d105a8331b",
+      "sha256": "7cc5f00e4bd405afe794ba7c33b47ad37a696221ac4cc7cc197ab96791230722",
       "storage": "git"
     },
     {
       "path": "repentigny/02a22/index.html",
-      "size": 20481,
-      "sha256": "a46932b325b00a6c5f2d89a6ad60cbd039bdda1989ffa0760149ab5965b2b7ad",
+      "size": 20507,
+      "sha256": "5c42b37d88519de15ee2c89165cdd186bd517ac5e8e3e4a9d2cf4ddcdf34b63a",
       "storage": "git"
     },
     {
       "path": "repentigny/03i33/index.html",
-      "size": 23328,
-      "sha256": "f060d4bac57be22924bc74fc1b231c72ad393d651391ef9425eb4e6af99e7906",
+      "size": 23063,
+      "sha256": "41fe6bcb85103f84642f2d5f4964246f7dac7b24c113620ce4db7e1d322286ba",
       "storage": "git"
     },
     {
       "path": "repentigny/04m44/index.html",
-      "size": 20966,
-      "sha256": "8d22fc2f54d6468ae62844e885b2f9738f687d9a3c4a26e25d462b7fb7ddde6e",
+      "size": 20407,
+      "sha256": "054c2604534548f0686c6a00dd0007a6cbc21d1198358c8603fdf393e5b98d25",
       "storage": "git"
     },
     {
       "path": "repentigny/05c55/index.html",
-      "size": 20441,
-      "sha256": "b20bc87c881e5c28514f8f27cafc605f67bc3cecc85df5d1db2c671b4c5466ba",
+      "size": 20194,
+      "sha256": "94e7bf75640a31d47c071a676f913f6a785858e9d213561785372e9b079602cf",
       "storage": "git"
     },
     {
       "path": "repentigny/o1a11/index.html",
       "size": 21788,
-      "sha256": "43d31a5b60da6acc537084807da57b53a9be51d176f708a3924b435fef244795",
+      "sha256": "7f62bf49b4a548612b622b318c5afdcce501b52d628c6830e303323ec5190987",
       "storage": "git"
     },
     {
@@ -9779,32 +9787,32 @@
     },
     {
       "path": "rosemont-la-petite-patrie/02a22/index.html",
-      "size": 29901,
-      "sha256": "22f72836daffc97ff43bc005af1a72c16dc43b837d72ce1740998e8ee23e1d5e",
+      "size": 29619,
+      "sha256": "d063d770736a868f21915bf63f2af65cbab965722897b176415a82d4d3bf55ff",
       "storage": "git"
     },
     {
       "path": "rosemont-la-petite-patrie/03i33/index.html",
-      "size": 28317,
-      "sha256": "cab82fdc28f95a68110a8c073eabf5e8a038a1421fd671a2343cc9df46ee18fd",
+      "size": 27950,
+      "sha256": "8fa3ae60ada307b67e421f7bfde6fd391eb51993df026ad392f87e3a9996a20f",
       "storage": "git"
     },
     {
       "path": "rosemont-la-petite-patrie/04m44/index.html",
-      "size": 25388,
-      "sha256": "5c03b1d54c10d7bcc6ed418b4c1b5e72a10fd27294f9cce4eb336794adb6bf00",
+      "size": 24916,
+      "sha256": "0489f766238c140a40094d5de4029a7de53b1a52abc7f2e95117a2b8c82afaa1",
       "storage": "git"
     },
     {
       "path": "rosemont-la-petite-patrie/05c55/index.html",
-      "size": 24321,
-      "sha256": "b3902953ded6fcc0df0089b5c725835f90f448ccd5140bdee7d55de67770b6c9",
+      "size": 24014,
+      "sha256": "e4c45eae6af53de34a5044c6a0eb4706848354229d2fb940a64449b9900e54cd",
       "storage": "git"
     },
     {
       "path": "rosemont-la-petite-patrie/o1a11/index.html",
       "size": 28479,
-      "sha256": "71c686f15d92f4c49e90a50395bdaa2fa6432d93891cc5bdba1099942c4d023a",
+      "sha256": "242ef59e66ff4269beef07bc77bd5ba72382578d99365acc7176d30a2b05cd37",
       "storage": "git"
     },
     {
@@ -9827,32 +9835,32 @@
     },
     {
       "path": "saint-laurent/02a22/index.html",
-      "size": 20998,
-      "sha256": "3b1448148b5e10e096e00faceae9522011a4d0c7964bd826939ed4f8053b1e29",
+      "size": 20716,
+      "sha256": "e850c574488294c3ef53d71588acf786dfa28f7e9fde57a949dc49209727b619",
       "storage": "git"
     },
     {
       "path": "saint-laurent/03i33/index.html",
-      "size": 23429,
-      "sha256": "9d3e84a58f74c9a5a2566a42f4e4b16a59d340a8f3f512098199be359cd19585",
+      "size": 23152,
+      "sha256": "baf5ca6e1c767764a91adbbf03a6f181f7eb2f6e493d05a2fc45e68d163a8c97",
       "storage": "git"
     },
     {
       "path": "saint-laurent/04m44/index.html",
-      "size": 21205,
-      "sha256": "ab1f870beb1a8273ef837de17add54d4a235f364a1f3fb8971e1103524e63544",
+      "size": 20631,
+      "sha256": "c9c1ef69bfcb89b7a40e6df648e7a459d427ca495fa0ba7d83ca59df3cb9c434",
       "storage": "git"
     },
     {
       "path": "saint-laurent/05c55/index.html",
-      "size": 20671,
-      "sha256": "18e25ae368b4ed72725a870d6cb09e2e697c1df57692e1c69416cb385d814e3a",
+      "size": 20412,
+      "sha256": "7cfd2acc9ebbf3f35d7c7b4a22e664a682e635b0d9ab7bdaf57acc6a126a6b9d",
       "storage": "git"
     },
     {
       "path": "saint-laurent/o1a11/index.html",
       "size": 22003,
-      "sha256": "090eb6fabf31d80653ca2e866b4d5208bd66859228508d29b9e9fc2ea4e0b251",
+      "sha256": "04c15c13471fc67210828fbd9575af396dea833cbe94e2fd9758a0b863abb18c",
       "storage": "git"
     },
     {
@@ -9863,20 +9871,20 @@
     },
     {
       "path": "secteurs/ahuntsic-cartierville/index.html",
-      "size": 22383,
-      "sha256": "c57ac6631082befa55dc37738d5638e3b99c789603652ecdff5c3998a98430fb",
+      "size": 22267,
+      "sha256": "d63c4285ef3c0ba84ab4577b55d9b46cc044a13c6e4820d5f0e42efc67840eb9",
       "storage": "git"
     },
     {
       "path": "secteurs/anjou-saint-leonard/index.html",
-      "size": 22276,
-      "sha256": "a01f081873c48dcce93fe6e689f18ff9f4128346fa251b781c5dbac8f46b0bb0",
+      "size": 22162,
+      "sha256": "eb364324aa932845e7001ea159c58a3e4e9e118995d69af2c5e1cb4cf527591c",
       "storage": "git"
     },
     {
       "path": "secteurs/cdn-cote-saint-luc/index.html",
-      "size": 22198,
-      "sha256": "abd24fd96e9afd517cf32dce8b3aa289cb6fa985d773d7d31509715216327a85",
+      "size": 22085,
+      "sha256": "952493ec7d5fac4990400a415eeeaad07f81a64b531ee483e921f9aaeae8acd0",
       "storage": "git"
     },
     {
@@ -9887,98 +9895,98 @@
     },
     {
       "path": "secteurs/lachine-lasalle/index.html",
-      "size": 21954,
-      "sha256": "530c6b61ea5a1c8c7f85cc3494999a078a76db78d0d345eed2ff9c81cf0ff78d",
+      "size": 21844,
+      "sha256": "c1956a54052cc0eef64ca1e45b822961f4108926dc3d7abd70ab37f420c1e682",
       "storage": "git"
     },
     {
       "path": "secteurs/laval/index.html",
-      "size": 23950,
-      "sha256": "48e03fbc2d0d5f6a51e25fab05e688f0f06e74c2da9f8a36febf938245147405",
+      "size": 23850,
+      "sha256": "55b939154a0696d71f1a854d7e92289301827c7bd7071f28b1070787f80d6564",
       "storage": "git"
     },
     {
       "path": "secteurs/le-plateau-mont-royal/index.html",
-      "size": 24151,
-      "sha256": "85d880ad44d822a08327f24604bbf4450f68432676b23c50f4152560983f3bdc",
+      "size": 24035,
+      "sha256": "fcd5f8ada56904975389eecc284e64c958d52c8277fbe5090c955aeff812c0e3",
       "storage": "git"
     },
     {
       "path": "secteurs/le-sud-ouest/index.html",
-      "size": 23574,
-      "sha256": "a5dc352abdb006a90e138cc5c9cf3a04c19901d36554cd0ff4c7b7c19e7586a9",
+      "size": 23467,
+      "sha256": "2087f63c3c64e04a7f4ee2816bdb108f30b44261e9ee536c85af40f245a2faa5",
       "storage": "git"
     },
     {
       "path": "secteurs/longueuil/index.html",
-      "size": 23346,
-      "sha256": "a0f4998509173a84e2b0742012b25927a9f576bcfeeee13b6500d481ee7d18cb",
+      "size": 23242,
+      "sha256": "b6700a647eb3bc2582f3a3708a10ce76229d42b37c92ed81803653f31d2d414e",
       "storage": "git"
     },
     {
       "path": "secteurs/mercier-hochelaga-maisonneuve/index.html",
-      "size": 24816,
-      "sha256": "febd0f9e82a14b3fc29da8387dd2b6e28178c2f953ea40d541ff5aeacdd79aec",
+      "size": 24692,
+      "sha256": "b8cfc76e52b913b1e6aeb0b75460e2a6307898823b8cec9bb8ab8847d4f663e6",
       "storage": "git"
     },
     {
       "path": "secteurs/ndg-montreal-ouest/index.html",
-      "size": 24238,
-      "sha256": "7b271305b040c620efe659987292303badb3c093504237c13ab97fd01f496533",
+      "size": 24125,
+      "sha256": "514f46e0be150874fec1d2faa8326fb948b70b3b060bd1f87df0388f1cde17f6",
       "storage": "git"
     },
     {
       "path": "secteurs/ouest-de-lile/index.html",
-      "size": 23275,
-      "sha256": "f9e48d8a67c6245c8bbfc875c94a0036346cd17291754d3c31c84b042ad7866a",
+      "size": 23167,
+      "sha256": "2011e959d477fa2d6858022ff289fd61489ffb9596989148919d1389398df1a5",
       "storage": "git"
     },
     {
       "path": "secteurs/outremont-westmount-vmr/index.html",
-      "size": 24655,
-      "sha256": "ede0e5889f7a6093983757d5d9cd8dc0bc870a370da23275238b89d15d7db2c6",
+      "size": 24537,
+      "sha256": "1dc137b3d0492db844053f809b82a7a0f862b06f630b03fb801734971d5ae328",
       "storage": "git"
     },
     {
       "path": "secteurs/repentigny/index.html",
-      "size": 23421,
-      "sha256": "3f7caf423b51a2b033f8562536b78f1776a95abf56cc850c2e462475855d38b6",
+      "size": 23316,
+      "sha256": "90bd8813cd2ac96724eb387c204f377d29cca5d716b8bf900947dab53364ece4",
       "storage": "git"
     },
     {
       "path": "secteurs/rosemont-la-petite-patrie/index.html",
-      "size": 24505,
-      "sha256": "138310aa1590ecdd8151a698a5d468fbac89f188938800854b86f5e1a1f71c4b",
+      "size": 24385,
+      "sha256": "2458a43e71d8ddc5dbd338bbd0b50cca9f37e01fbd16e7c18437185b56c45fa6",
       "storage": "git"
     },
     {
       "path": "secteurs/saint-laurent/index.html",
-      "size": 23704,
-      "sha256": "51619ffb6cd519eb3960a8035846bd9d58a6c56293a8a3acf36b5ceacccd02c5",
+      "size": 23596,
+      "sha256": "a700b35a8168b98e74bae255005c6fe17eaf228bc2319891fe4fb6a235f6afaa",
       "storage": "git"
     },
     {
       "path": "secteurs/vaudreuil-soulanges/index.html",
-      "size": 29536,
-      "sha256": "5052782682b3eef4fe51708187d943b6f9381e111687207cd4285bf7edaefb28",
+      "size": 29422,
+      "sha256": "27b5f227e7cfda4489315fd1e9f7350f789bc3fb552930ff89d91964e61c503c",
       "storage": "git"
     },
     {
       "path": "secteurs/verdun-ile-des-soeurs/index.html",
-      "size": 24754,
-      "sha256": "935ce1dbf6a6c40c7ec0dd9a93fea442a237bdf5363e270ecca4e549e0764c37",
+      "size": 24638,
+      "sha256": "58dab6b02d839829918c268948c7a67ff2b12f86049d7ce50fb5efd425bab7a5",
       "storage": "git"
     },
     {
       "path": "secteurs/ville-marie/index.html",
-      "size": 23590,
-      "sha256": "78e4aff4bf4baead6645a69499fd36b811a25a6507b96eb78f553b2d394aedcd",
+      "size": 23484,
+      "sha256": "b4bb2b0ba40222268e234d0ba5d689e8f2589d80116429689b32123df7395c48",
       "storage": "git"
     },
     {
       "path": "secteurs/villeray-saint-michel-parc-extension/index.html",
-      "size": 25598,
-      "sha256": "1ae742a0fca8d674c82acccf4ec82a242a1c2d89ddb64e395fcde24523047f6e",
+      "size": 25467,
+      "sha256": "fd036a9b01719ebac064b975e576c170716476372e6af42b37a9bcd8c041b420",
       "storage": "git"
     },
     {
@@ -10043,8 +10051,8 @@
     },
     {
       "path": "universelle/04m44/index.html",
-      "size": 18640,
-      "sha256": "b3867994f9d4e5261da83f58b3464621527faccae462b99ea2a6d00466a33120",
+      "size": 18394,
+      "sha256": "f9750ed0a3ccaa298686aba9bcb03e92fdb22031b0b634ca2573c67a438c15f5",
       "storage": "git"
     },
     {
@@ -10061,32 +10069,32 @@
     },
     {
       "path": "vaudreuil-soulanges/02a22/index.html",
-      "size": 28847,
-      "sha256": "9c37296746057aa385ee65fca4fd9810b9f33bd5290671d4e8cf13c781237bc1",
+      "size": 28873,
+      "sha256": "e29a0da67133f174fa36dd9e858336f76e898f0f36d98b31f422e3403b2b830a",
       "storage": "git"
     },
     {
       "path": "vaudreuil-soulanges/03i33/index.html",
-      "size": 28159,
-      "sha256": "b01141ff1878f08b56d0fd0dad1af59caf4ae37525d05e1aea286ce41ac71115",
+      "size": 27858,
+      "sha256": "77d58bbc4df5d97266af9060bb4d4f713e7a5fad2c9423cbb4fe9be7b2214656",
       "storage": "git"
     },
     {
       "path": "vaudreuil-soulanges/04m44/index.html",
-      "size": 28629,
-      "sha256": "6bec58c144404266c3362d5abde18a244f120343ce6481107e6e9c0e3b766947",
+      "size": 28025,
+      "sha256": "0f2fd34a8e49ebc56c117f6ae7fff13c00e972882d3203a02b9a42a02ce398f7",
       "storage": "git"
     },
     {
       "path": "vaudreuil-soulanges/05c55/index.html",
-      "size": 27940,
-      "sha256": "58c996735a0b112aefa370f713c0c6dac2c3c4167f4c98e9b8d3fc9fa25438a4",
+      "size": 27657,
+      "sha256": "04c88f87a997855dd4b83e6954f572bdc3d9d39b00046450866479d113ed7523",
       "storage": "git"
     },
     {
       "path": "vaudreuil-soulanges/o1a11/index.html",
       "size": 31183,
-      "sha256": "4be95811dedf34b4bd47dfe38471e1c7c2eddd014353637ed4a68867776a7def",
+      "sha256": "7fdd8fa5656b81f8217deabcd8da3e605f986b4ea59439ec79db07be56d5a6ba",
       "storage": "git"
     },
     {
@@ -10109,92 +10117,92 @@
     },
     {
       "path": "verdun-ile-des-soeurs/02a22/index.html",
-      "size": 21566,
-      "sha256": "063983e062501f42e2388b5feea17009f934e14b9ded88c19a97625c76e6ad4d",
+      "size": 21592,
+      "sha256": "2d78b11824efd6a97794c1e15c4eda7c976b9c9f804346301258ca776be8b869",
       "storage": "git"
     },
     {
       "path": "verdun-ile-des-soeurs/03i33/index.html",
-      "size": 24790,
-      "sha256": "a22a6590c647314db4a4e593c3a802e2949f350f2443f2db31ed67e215671190",
+      "size": 24481,
+      "sha256": "46289375e34dd37b8a4a772d55d6b0a013b3c11bab466811c263a864875806de",
       "storage": "git"
     },
     {
       "path": "verdun-ile-des-soeurs/04m44/index.html",
-      "size": 22056,
-      "sha256": "625beca0c4b1f60588d930ab9fac165c222d92bd6bcfd104c9e7a41a1ecdcb40",
+      "size": 21442,
+      "sha256": "dbdf4cb84267eb2ef680562794c158b422d8955536f5970f17cd73eac52838da",
       "storage": "git"
     },
     {
       "path": "verdun-ile-des-soeurs/05c55/index.html",
-      "size": 21582,
-      "sha256": "0452ca4b137c5ff58472a84ce1e1ffff7a23896bed6619a1627f7c751d998653",
+      "size": 21291,
+      "sha256": "d50f0417c55fba99df52a3271c44e27b542f21e3e8777242d7ff9a387b8f3b02",
       "storage": "git"
     },
     {
       "path": "verdun-ile-des-soeurs/o1a11/index.html",
       "size": 22856,
-      "sha256": "c0890e90196e2cf1c18013fdfd0af502ce32dba17810a22bf02376c3adea1c5b",
+      "sha256": "c5de7e5d9ca1356315582cdd9df6dad4284078b95cb0f0f9cbe2e275c6de17f1",
       "storage": "git"
     },
     {
       "path": "ville-marie/02a22/index.html",
-      "size": 20888,
-      "sha256": "8e78f6246a92ebb56e8d846d91d30c8b2fb78180a7d4105890f78c88e24e7dd1",
+      "size": 20610,
+      "sha256": "16039b0b3b65046ed763780a20aacf64d0f6970f967b33f3ac88fc1909a5c9d7",
       "storage": "git"
     },
     {
       "path": "ville-marie/03i33/index.html",
-      "size": 23447,
-      "sha256": "9eac6e185715d44fcfc19567b76599c574cc99723cdd631b6fc79340f60cf57d",
+      "size": 23178,
+      "sha256": "656d5c0301b7999ca4a0ba9419a8a7016a65de5ae91d96b5b5050c3829eeff7e",
       "storage": "git"
     },
     {
       "path": "ville-marie/04m44/index.html",
-      "size": 21098,
-      "sha256": "70f03be1e9bd780c5f4e572ddba4bf9a758b8b52f18d4e564d9e2005252a90ca",
+      "size": 20534,
+      "sha256": "c516f485c16592d67a021385bc7fa91dba25301e20c17524faa0f413fb163ab7",
       "storage": "git"
     },
     {
       "path": "ville-marie/05c55/index.html",
-      "size": 20556,
-      "sha256": "5e12390954a35182fb4ef51edc9129e7553c6b3bad299c96166777eebab3e8e1",
+      "size": 20305,
+      "sha256": "f952baabe50dc5a2a4d01aeb937f06db8ab9dadb64497682f966cf55919c82cd",
       "storage": "git"
     },
     {
       "path": "ville-marie/o1a11/index.html",
       "size": 21904,
-      "sha256": "e7a43e68506c4904f75c88fad31abe84ac37aeeb2dd8ff5b3c51b7e8cbce5219",
+      "sha256": "422439882a37a7b13d4f1cee78d62af4a3e79b4504b56b346da03fc32e02371b",
       "storage": "git"
     },
     {
       "path": "villeray-saint-michel-parc-extension/02a22/index.html",
-      "size": 22415,
-      "sha256": "5cc2a0d08cb5aeb7c555912842cd4e1a6e2ea94178dbc94adc389e89a18e0693",
+      "size": 22087,
+      "sha256": "eb7ce260a3d20b26bae23b622e15adc78d2299adfd40aa385ff893c4a939d6be",
       "storage": "git"
     },
     {
       "path": "villeray-saint-michel-parc-extension/03i33/index.html",
-      "size": 25032,
-      "sha256": "32adb20b59b9bdf2f0db5a2435d479d7232274a6aa1c65e58167b3f1911f0671",
+      "size": 24663,
+      "sha256": "abd3cc652de290cf8800b84294798eb29fdbcef7cdda50b8b2a13df9ab8f664b",
       "storage": "git"
     },
     {
       "path": "villeray-saint-michel-parc-extension/04m44/index.html",
-      "size": 22769,
-      "sha256": "1edc82a9cba371b29f252720dc7c57d70139acb1c19f4e5757c857f311d6c305",
+      "size": 22080,
+      "sha256": "0d9df5ce8726dbf34997160e94277c9f0423e1e985a2ab2ed65f975e3ea1e4de",
       "storage": "git"
     },
     {
       "path": "villeray-saint-michel-parc-extension/05c55/index.html",
-      "size": 22247,
-      "sha256": "ed3d2ee4280d7d506b158a6c1a9be12bd7c8806242a715ca3127277e6c918bcc",
+      "size": 21896,
+      "sha256": "54df28c4767f1aa7c036e7052f901429b750ea50a968fc69f8d97341acb4f334",
       "storage": "git"
     },
     {
       "path": "villeray-saint-michel-parc-extension/o1a11/index.html",
       "size": 23434,
-      "sha256": "a38534b605663dd53b99fb58f66b4bcef0947e995521d5ce15ee38872730590c",
+      "sha256": "a3921437328149657e69667fa85f44d6df55b0150572081c5f12a5342d167c11",
       "storage": "git"
     }
   ]
